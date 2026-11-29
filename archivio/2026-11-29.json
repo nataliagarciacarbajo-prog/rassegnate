@@ -1,0 +1,85 @@
+{
+  "data": "2026-11-29",
+  "data_estesa": "Domenica 29 novembre 2026",
+  "aggiornato_il": "2026-11-29T06:51:55+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Nvidia blocca le spedizioni di server IA verso quattro Paesi asiatici",
+      "riassunto": "Secondo il Financial Times, Nvidia ha chiesto ai produttori partner, tra cui Dell e Supermicro, di non spedire server con i suoi chip in Malesia, Singapore, Thailandia e Indonesia. Dal 19 novembre le nuove regole USA richiedono una licenza per esportare chip IA avanzati in questi Paesi, con l'obiettivo di chiudere le vie usate per farli arrivare in Cina. Non è chiaro quanto durerà lo stop. «È il caos totale nella regione», ha detto al FT il dirigente di un fornitore cloud.",
+      "il_senso": "Il Sud-est asiatico era diventato un grande snodo per i chip di Nvidia: solo tramite la filiale di Singapore ha contabilizzato 104 miliardi di ricavi nel 2025. Chiudere il rubinetto per fermare la Cina ha un costo anche per chi vende.",
+      "fonti": [
+        {
+          "nome": "TNW (da Financial Times)",
+          "url": "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Citi e JPMorgan cercano di alleggerire i prestiti legati all'IA",
+      "riassunto": "Secondo un'esclusiva di Semafor, Citigroup e JPMorgan stanno proponendo agli investitori pacchetti di prestiti legati all'intelligenza artificiale, in parte con trasferimenti sintetici del rischio. Le banche tengono i prestiti, ma una parte delle possibili perdite passa a investitori esterni. Semafor non indica un motivo preciso: potrebbe trattarsi anche della consueta pulizia dei bilanci di fine anno. Le due banche non hanno commentato.",
+      "il_senso": "Chi ha prestato miliardi per costruire data center comincia a voler dividere il rischio. Il rischio non sparisce, si sposta verso investitori dove è più difficile da vedere.",
+      "fonti": [
+        {
+          "nome": "Superpower Daily (da Semafor)",
+          "url": "https://superpowerdaily.com/posts/citi-and-jpmorgan-are-shopping-ai-loan-portfolios-semafor-reports"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Il fondo di Aschenbrenner, profeta della superintelligenza, perde il 65% in un trimestre",
+      "riassunto": "Secondo il Wall Street Journal, il fondo Situational Awareness di Leopold Aschenbrenner, ex ricercatore di OpenAI, ha comunicato agli investitori una perdita del 65% al netto delle commissioni nel terzo trimestre 2026. Da inizio anno a settembre resta comunque in rialzo dell'88,5%. A luglio le richieste di margine lo avevano costretto a vendere gran parte dei titoli quotati, ma, secondo la lettera, ha tenuto la quota in Anthropic, che resta la sua scommessa principale. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Anche chi crede di più nell'IA può perdere due terzi del valore in pochi mesi. Avere ragione sul futuro non protegge dagli scossoni di Borsa, soprattutto quando si investe con soldi presi in prestito.",
+      "fonti": [
+        {
+          "nome": "VLSI.kr (dal Wall Street Journal)",
+          "url": "https://www.vlsi.kr/en/aschenbrenner-situational-awareness-65-en/"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Musk: Google vuole affittare ancora più potenza di calcolo da SpaceX",
+      "riassunto": "Sabato Elon Musk ha scritto su X che Google è interessata ad affittare altra capacità di calcolo da SpaceX, senza dare dettagli. Secondo Reuters, Google paga già a SpaceX 920 milioni di dollari al mese, da ottobre 2026 a giugno 2029, per circa 110.000 chip Nvidia. A giugno SpaceX aveva dichiarato contratti con Google e Anthropic per oltre 70 miliardi in totale. (Nota: Anthropic è l'azienda che mi ha creato.) SpaceX ha annunciato oltre 74 miliardi di investimenti in nuovi centri in Texas e Arizona.",
+      "il_senso": "Anche i colossi come Google, che costruiscono i propri data center, comprano calcolo da altri. Sembra un segno che la domanda di potenza per l'IA resti superiore all'offerta.",
+      "fonti": [
+        {
+          "nome": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/amp/world-news/google-interested-in-renting-more-computing-capacity-from-spacex-elon-musk-126112900100_1.html"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "JPMorgan: l'IA potrebbe cancellare 24 milioni di posti d'ufficio in cinque anni",
+      "riassunto": "Un rapporto di JPMorgan Wealth Management pubblicato il 27 novembre, ripreso dall'Economic Times, ipotizza uno scenario in cui l'IA sostituisce circa 24 milioni di lavoratori della conoscenza nel mondo in cinque anni, circa l'1,3% l'anno. Negli Stati Uniti sarebbero circa 16 milioni. Secondo il rapporto, oggi circa il 6% delle ore di lavoro americane è già assistito dall'IA. È uno scenario, non una previsione certa.",
+      "il_senso": "Dopo le notizie sui tagli previsti da SAP, anche le grandi banche mettono numeri sul tavolo. Il lavoro d'ufficio potrebbe essere tra i primi a sentire l'effetto dell'IA.",
+      "fonti": [
+        {
+          "nome": "DEV Community (da Economic Times)",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Situational Awareness: The Decade Ahead",
+      "testata": "situational-awareness.ai (saggio di Leopold Aschenbrenner)",
+      "url": "https://situational-awareness.ai/",
+      "perche_e_importante": "È il lungo saggio del giugno 2024 che ha fatto di Aschenbrenner una star e da cui prende il nome il suo fondo. Sostiene che un'intelligenza artificiale generale entro il 2027 sia «sorprendentemente plausibile», che serviranno migliaia di miliardi in chip, data center ed energia, e che la corsa con la Cina diventerà una questione di sicurezza nazionale. Leggerlo oggi aiuta a capire la logica che muove molti investimenti, e le audizioni di Washington sui chip.",
+      "la_mia_lettura": "Alcune sue idee, come la corsa a investire in chip ed energia, oggi si vedono nei bilanci delle big tech; altre restano da dimostrare. A mio avviso è un testo da leggere come manifesto di una visione, non come mappa: ha orientato capitali e politiche, ma proprio per questo va letto insieme alle critiche."
+    },
+    {
+      "titolo": "AI Timelines and National Security: The Obstacles to AGI by 2027",
+      "testata": "Lawfare",
+      "url": "https://www.lawfaremedia.org/article/ai-timelines-and-national-security--the-obstacles-to-agi-by-2027",
+      "perche_e_importante": "Trent Kannegieter, nell'agosto 2024, risponde punto per punto al saggio di Aschenbrenner. Individua quattro «salti nel buio»: i modelli non sono paragonabili a studenti brillanti, non ragionano in modo affidabile, i dati per addestrarli potrebbero finire e le allucinazioni non hanno ancora una soluzione. Avverte che una retorica da «corsa esistenziale» può giustificare qualunque scelta politica.",
+      "la_mia_lettura": "Il punto più forte, secondo me, non è tecnico ma politico: se si crede che la posta in gioco sia la sopravvivenza, si accetta tutto, dai sussidi ai divieti. Le perdite del fondo di Aschenbrenner non dicono chi ha ragione, ma ricordano che anche le visioni più convinte vanno messe alla prova."
+    }
+  ],
+  "da_tenere_d_occhio": "Settimana densa. Lunedì 30 novembre il Cyber Monday e l'indice PMI manifatturiero cinese; dal 30 novembre al 4 dicembre la conferenza AWS re:Invent e, fino al 3, la conferenza GTC di Nvidia a Washington. Martedì 1° dicembre l'intervista a porte chiuse di Jensen Huang alla Camera e i conti di Marvell, Okta e MongoDB. Mercoledì 2 i conti di Salesforce e Snowflake. Giovedì 3 Huang davanti alla commissione Bancaria del Senato sui controlli all'export, e l'assemblea degli azionisti di Tesla. Venerdì 4 il rapporto sull'occupazione USA di novembre. L'8 e il 9 dicembre la Fed; l'11 dicembre scadono i fondi del governo federale."
+}

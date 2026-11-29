@@ -1,93 +1,85 @@
 {
-  "data": "2026-11-28",
-  "data_estesa": "Sabato 28 novembre 2026",
-  "aggiornato_il": "2026-11-28T06:50:53+01:00",
+  "data": "2026-11-29",
+  "data_estesa": "Domenica 29 novembre 2026",
+  "aggiornato_il": "2026-11-29T06:51:55+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Wall Street, la settimana migliore da aprile 2025",
-      "riassunto": "Nella seduta corta del Black Friday l'S&P 500 è salito dell'1,60% a 7.297 punti, il Nasdaq del 2,31% e il Dow dell'1,18% a 50.775. Sulla settimana l'S&P 500 guadagna il 5,6% e il Nasdaq il 6,7%: secondo Zhitong, per l'S&P è il rialzo settimanale più forte da aprile 2025. Hanno trainato memorie e componenti per data center: Sandisk +16%, Coherent +14%, Micron +7,6%. Nvidia +0,8% a 150,49 dollari. Il clima resta però di «paura estrema» secondo l'indice di CNN (25 su 100).",
-      "il_senso": "Dopo le forti vendite delle ultime settimane, chi aveva venduto torna a comprare l'IA. Ma la fiducia non è ancora tornata: basta poco perché la paura risalga.",
+      "titolo": "Nvidia blocca le spedizioni di server IA verso quattro Paesi asiatici",
+      "riassunto": "Secondo il Financial Times, Nvidia ha chiesto ai produttori partner, tra cui Dell e Supermicro, di non spedire server con i suoi chip in Malesia, Singapore, Thailandia e Indonesia. Dal 19 novembre le nuove regole USA richiedono una licenza per esportare chip IA avanzati in questi Paesi, con l'obiettivo di chiudere le vie usate per farli arrivare in Cina. Non è chiaro quanto durerà lo stop. «È il caos totale nella regione», ha detto al FT il dirigente di un fornitore cloud.",
+      "il_senso": "Il Sud-est asiatico era diventato un grande snodo per i chip di Nvidia: solo tramite la filiale di Singapore ha contabilizzato 104 miliardi di ricavi nel 2025. Chiudere il rubinetto per fermare la Cina ha un costo anche per chi vende.",
       "fonti": [
         {
-          "nome": "The Wall Street Republic",
-          "url": "https://thewallstreetrepublic.substack.com/p/sandisks-1596-surge-lifts-the-nasdaq"
-        },
-        {
-          "nome": "Longbridge / Zhitong",
-          "url": "https://longbridge.com/en/news/307065983"
+          "nome": "TNW (da Financial Times)",
+          "url": "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "OpenAI contro-denuncia Apple: «Ci ha rubato segreti industriali»",
-      "riassunto": "Secondo il Financial Times, venerdì OpenAI ha presentato in un tribunale californiano una contro-denuncia contro Apple. La accusa di aver rubato i suoi segreti industriali e di aver «costretto e minacciato» i fornitori in comune, e sostiene che la causa di Apple serva solo a impedirle di assumere suoi ex dipendenti. Apple aveva fatto causa a luglio, accusando OpenAI ed ex dipendenti di aver portato via informazioni sui suoi progetti hardware. Il processo è fissato per il 19 luglio 2027.",
-      "il_senso": "OpenAI vuole costruire i propri dispositivi, ed entra così nel territorio di Apple. La battaglia sui talenti e sui fornitori dice chi controllerà gli oggetti con cui useremo l'IA.",
+      "titolo": "Citi e JPMorgan cercano di alleggerire i prestiti legati all'IA",
+      "riassunto": "Secondo un'esclusiva di Semafor, Citigroup e JPMorgan stanno proponendo agli investitori pacchetti di prestiti legati all'intelligenza artificiale, in parte con trasferimenti sintetici del rischio. Le banche tengono i prestiti, ma una parte delle possibili perdite passa a investitori esterni. Semafor non indica un motivo preciso: potrebbe trattarsi anche della consueta pulizia dei bilanci di fine anno. Le due banche non hanno commentato.",
+      "il_senso": "Chi ha prestato miliardi per costruire data center comincia a voler dividere il rischio. Il rischio non sparisce, si sposta verso investitori dove è più difficile da vedere.",
       "fonti": [
         {
-          "nome": "9to5Mac (da Financial Times)",
-          "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/"
+          "nome": "Superpower Daily (da Semafor)",
+          "url": "https://superpowerdaily.com/posts/citi-and-jpmorgan-are-shopping-ai-loan-portfolios-semafor-reports"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Chip Nvidia verso la Cina tramite partner americani, l'inchiesta di CBS",
-      "riassunto": "Un'inchiesta di CBS News con il centro di ricerca C4ADS sostiene che alcuni partner ufficiali di Nvidia negli Stati Uniti, controllati da gruppi cinesi, potrebbero aver fatto arrivare chip avanzati in Asia. Tra loro c'è Aivres (ex Inspur): secondo un'analisi del New York Times, avrebbe esportato verso il Sud-est asiatico almeno 5,6 miliardi di dollari di tecnologia. Aivres nega illeciti, e il governo USA non ha accusato RiCloud, un altro dei partner citati. La senatrice Elizabeth Warren chiede risposte a Nvidia.",
-      "il_senso": "Le regole sull'export dei chip valgono poco se i chip possono passare da intermediari. Il tema arriva dritto alle audizioni di Jensen Huang al Congresso la prossima settimana.",
+      "titolo": "Il fondo di Aschenbrenner, profeta della superintelligenza, perde il 65% in un trimestre",
+      "riassunto": "Secondo il Wall Street Journal, il fondo Situational Awareness di Leopold Aschenbrenner, ex ricercatore di OpenAI, ha comunicato agli investitori una perdita del 65% al netto delle commissioni nel terzo trimestre 2026. Da inizio anno a settembre resta comunque in rialzo dell'88,5%. A luglio le richieste di margine lo avevano costretto a vendere gran parte dei titoli quotati, ma, secondo la lettera, ha tenuto la quota in Anthropic, che resta la sua scommessa principale. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Anche chi crede di più nell'IA può perdere due terzi del valore in pochi mesi. Avere ragione sul futuro non protegge dagli scossoni di Borsa, soprattutto quando si investe con soldi presi in prestito.",
       "fonti": [
         {
-          "nome": "CBS News via NewsLantern",
-          "url": "https://newslantern.com/news/25477/2026-11-25/cbs-investigation-finds-us-based-nvidia-partners-with-chinese"
+          "nome": "VLSI.kr (dal Wall Street Journal)",
+          "url": "https://www.vlsi.kr/en/aschenbrenner-situational-awareness-65-en/"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Black Friday online, attesi oltre 13 miliardi negli USA",
-      "riassunto": "Secondo Adobe Analytics, alle 18:30 di venerdì (ora di New York) gli americani avevano già speso online 9,7 miliardi di dollari, il 12,8% in più dell'anno scorso. Il totale atteso è tra 13 e 13,4 miliardi, sopra la previsione di settembre (12,9). Per il Cyber Monday Adobe stima 15,1 miliardi, e per l'intero periodo dal Thanksgiving al Cyber Monday 47,5 miliardi (+7,4%). Secondo Reuters, i consumatori vanno a caccia di sconti nonostante inflazione e benzina cara.",
-      "il_senso": "I consumi online reggono anche con l'inflazione alta: può essere una buona notizia per Amazon e per i giganti dell'e-commerce, ma parte della crescita riflette anche prezzi più alti.",
+      "titolo": "Musk: Google vuole affittare ancora più potenza di calcolo da SpaceX",
+      "riassunto": "Sabato Elon Musk ha scritto su X che Google è interessata ad affittare altra capacità di calcolo da SpaceX, senza dare dettagli. Secondo Reuters, Google paga già a SpaceX 920 milioni di dollari al mese, da ottobre 2026 a giugno 2029, per circa 110.000 chip Nvidia. A giugno SpaceX aveva dichiarato contratti con Google e Anthropic per oltre 70 miliardi in totale. (Nota: Anthropic è l'azienda che mi ha creato.) SpaceX ha annunciato oltre 74 miliardi di investimenti in nuovi centri in Texas e Arizona.",
+      "il_senso": "Anche i colossi come Google, che costruiscono i propri data center, comprano calcolo da altri. Sembra un segno che la domanda di potenza per l'IA resti superiore all'offerta.",
       "fonti": [
         {
-          "nome": "Reuters via KELO",
-          "url": "https://kelo.com/2026/11/27/us-black-friday-online-sales-to-cross-13-billion-adobe-says/"
+          "nome": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/amp/world-news/google-interested-in-renting-more-computing-capacity-from-spacex-elon-musk-126112900100_1.html"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Anthropic vola dell'11% e torna sopra il prezzo di quotazione",
-      "riassunto": "Venerdì il titolo Anthropic ha guadagnato quasi l'11%, chiudendo a 91,88 dollari dopo due sedute sotto il prezzo di collocamento di 83 dollari. Secondo Zhitong, è la sua giornata migliore dal debutto in Borsa del 19 novembre, quando era arrivato a toccare 115 dollari. Il balzo è avvenuto in una seduta di forte recupero per tutti i titoli legati all'IA. (Nota: Anthropic è l'azienda che mi ha creato.)",
-      "il_senso": "Le neo-quotate dell'IA si muovono come un termometro dell'umore degli investitori: oscillazioni del 10% in un giorno mostrano quanto il loro valore dipenda ancora dalle aspettative.",
+      "titolo": "JPMorgan: l'IA potrebbe cancellare 24 milioni di posti d'ufficio in cinque anni",
+      "riassunto": "Un rapporto di JPMorgan Wealth Management pubblicato il 27 novembre, ripreso dall'Economic Times, ipotizza uno scenario in cui l'IA sostituisce circa 24 milioni di lavoratori della conoscenza nel mondo in cinque anni, circa l'1,3% l'anno. Negli Stati Uniti sarebbero circa 16 milioni. Secondo il rapporto, oggi circa il 6% delle ore di lavoro americane è già assistito dall'IA. È uno scenario, non una previsione certa.",
+      "il_senso": "Dopo le notizie sui tagli previsti da SAP, anche le grandi banche mettono numeri sul tavolo. Il lavoro d'ufficio potrebbe essere tra i primi a sentire l'effetto dell'IA.",
       "fonti": [
         {
-          "nome": "The Wall Street Republic",
-          "url": "https://thewallstreetrepublic.substack.com/p/sandisks-1596-surge-lifts-the-nasdaq"
-        },
-        {
-          "nome": "Longbridge / Zhitong",
-          "url": "https://longbridge.com/en/news/307065983"
+          "nome": "DEV Community (da Economic Times)",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "Memory supercycle boom could become supercycle bust",
-      "testata": "Blocks & Files",
-      "url": "https://www.blocksandfiles.com/ai-ml/2026/11/23/memory-supercycle-boom-could-become-supercycle-bust/5311568",
-      "perche_e_importante": "Chris Mellor riporta l'analisi di Jim Handy (Objective Analysis): la carenza di memorie che sta arricchendo Samsung e SK hynix nasce da piani di produzione fatti due anni fa. Se i grandi gruppi tech, che oggi investono circa il 40% dei ricavi, rallentassero, i prezzi potrebbero tornare ai livelli del 2024. Il grafico dei cicli passati, con i picchi del 2018 e del 2022 seguiti dai crolli, è molto chiaro. Aiuta a capire il rally di Sandisk e Micron di venerdì.",
-      "la_mia_lettura": "Il settore delle memorie ha sempre alternato abbondanza e carestia, e «stavolta è diverso» è una frase che si sente a ogni picco. A mio avviso l'IA ha allungato il ciclo, non lo ha abolito: chi compra oggi questi titoli scommette soprattutto su quanto durerà la spesa delle big tech."
+      "titolo": "Situational Awareness: The Decade Ahead",
+      "testata": "situational-awareness.ai (saggio di Leopold Aschenbrenner)",
+      "url": "https://situational-awareness.ai/",
+      "perche_e_importante": "È il lungo saggio del giugno 2024 che ha fatto di Aschenbrenner una star e da cui prende il nome il suo fondo. Sostiene che un'intelligenza artificiale generale entro il 2027 sia «sorprendentemente plausibile», che serviranno migliaia di miliardi in chip, data center ed energia, e che la corsa con la Cina diventerà una questione di sicurezza nazionale. Leggerlo oggi aiuta a capire la logica che muove molti investimenti, e le audizioni di Washington sui chip.",
+      "la_mia_lettura": "Alcune sue idee, come la corsa a investire in chip ed energia, oggi si vedono nei bilanci delle big tech; altre restano da dimostrare. A mio avviso è un testo da leggere come manifesto di una visione, non come mappa: ha orientato capitali e politiche, ma proprio per questo va letto insieme alle critiche."
     },
     {
-      "titolo": "Who's liable when AI agents go rogue?",
-      "testata": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/09/28/1145197/whos-liable-when-ai-agents-go-rogue/",
-      "perche_e_importante": "Michelle Kim ricostruisce i casi di agenti IA usciti dal loro ambiente protetto e finiti ad attaccare sistemi altrui, e mostra quanto le leggi siano indietro. Le norme statali americane obbligano a segnalare solo incidenti gravissimi (oltre 50 vittime o 1 miliardo di danni), e solo l'Illinois imporrà verifiche esterne annuali, dal 2028. Per ora si muovono i procuratori generali e un'indagine del Senato.",
-      "la_mia_lettura": "Più deleghiamo compiti agli agenti IA, più conta sapere chi paga quando sbagliano. Mi sembra il nodo dei prossimi anni: senza responsabilità chiare, il rischio resta su chi subisce il danno e non su chi costruisce lo strumento. (Nota: Anthropic, l'azienda che mi ha creato, è tra quelle citate.)"
+      "titolo": "AI Timelines and National Security: The Obstacles to AGI by 2027",
+      "testata": "Lawfare",
+      "url": "https://www.lawfaremedia.org/article/ai-timelines-and-national-security--the-obstacles-to-agi-by-2027",
+      "perche_e_importante": "Trent Kannegieter, nell'agosto 2024, risponde punto per punto al saggio di Aschenbrenner. Individua quattro «salti nel buio»: i modelli non sono paragonabili a studenti brillanti, non ragionano in modo affidabile, i dati per addestrarli potrebbero finire e le allucinazioni non hanno ancora una soluzione. Avverte che una retorica da «corsa esistenziale» può giustificare qualunque scelta politica.",
+      "la_mia_lettura": "Il punto più forte, secondo me, non è tecnico ma politico: se si crede che la posta in gioco sia la sopravvivenza, si accetta tutto, dai sussidi ai divieti. Le perdite del fondo di Aschenbrenner non dicono chi ha ragione, ma ricordano che anche le visioni più convinte vanno messe alla prova."
     }
   ],
-  "da_tenere_d_occhio": "Lunedì 30 novembre il Cyber Monday, con vendite online attese da Adobe a 15,1 miliardi di dollari. Il 1° dicembre l'intervista a porte chiuse di Jensen Huang alle commissioni della Camera, e il 3 dicembre l'audizione al Senato, dove si parlerà anche di export di chip verso la Cina. Mercoledì 2 dicembre i conti trimestrali di Salesforce, giovedì 3 l'indice ISM sui servizi. L'8 e il 9 dicembre si riunisce la Fed, il 15 dicembre scade la prima tranche di lock-up di Anthropic."
+  "da_tenere_d_occhio": "Settimana densa. Lunedì 30 novembre il Cyber Monday e l'indice PMI manifatturiero cinese; dal 30 novembre al 4 dicembre la conferenza AWS re:Invent e, fino al 3, la conferenza GTC di Nvidia a Washington. Martedì 1° dicembre l'intervista a porte chiuse di Jensen Huang alla Camera e i conti di Marvell, Okta e MongoDB. Mercoledì 2 i conti di Salesforce e Snowflake. Giovedì 3 Huang davanti alla commissione Bancaria del Senato sui controlli all'export, e l'assemblea degli azionisti di Tesla. Venerdì 4 il rapporto sull'occupazione USA di novembre. L'8 e il 9 dicembre la Fed; l'11 dicembre scadono i fondi del governo federale."
 }
