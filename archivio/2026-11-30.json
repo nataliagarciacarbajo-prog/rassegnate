@@ -1,0 +1,93 @@
+{
+  "data": "2026-11-30",
+  "data_estesa": "Lunedì 30 novembre 2026",
+  "aggiornato_il": "2026-11-30T06:53:14+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Amazon pronta a vendere i suoi chip IA ai clienti esterni: sfida a Nvidia",
+      "riassunto": "Secondo Bloomberg, ripreso da TrendForce, Amazon si prepara a vendere i suoi chip IA Trainium anche fuori dai propri data center: li sta già provando in centri non costruiti da AWS e prevede sistemi pronti all'uso dalla fine del 2027. Secondo il rapporto, il business dei chip cresce di oltre il 100% l'anno e potrebbe arrivare a 100 miliardi di dollari entro fine 2027. Il nodo è la capacità produttiva di TSMC a 3 nanometri. Oggi i Trainium servono soprattutto Anthropic e OpenAI. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Finora chi voleva chip per l'IA doveva passare quasi solo da Nvidia. Se Amazon diventa un fornitore, i prezzi potrebbero scendere e il potere di Nvidia ridursi: ma tutti restano in fila davanti alle stesse fabbriche di TSMC.",
+      "fonti": [
+        {
+          "nome": "TrendForce (da Bloomberg)",
+          "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "La settimana di Huang al Congresso, Borse asiatiche in rialzo",
+      "riassunto": "Martedì Jensen Huang sarà ascoltato a porte chiuse da tre commissioni della Camera, giovedì in pubblico dalla commissione Bancaria del Senato: al centro i chip Nvidia finiti in Cina e la vicenda della dirigente che le autorità USA sospettano di spionaggio. Intanto i mercati partono bene: lunedì il Kospi coreano sale del 3,6%, il Nikkei dell'1,3%, e i futures sul Nasdaq 100 guadagnano lo 0,7%. Secondo Bloomberg, il fondo di sostegno della Borsa coreana potrebbe raddoppiare a 20.000 miliardi di won (15 miliardi di dollari).",
+      "il_senso": "Dopo la migliore settimana da aprile 2025, il rimbalzo dell'IA sembra continuare. Ma le audizioni di Huang possono riaccendere i dubbi: per Nvidia la partita politica conta ormai quanto i conti.",
+      "fonti": [
+        {
+          "nome": "Bloomberg via swissinfo",
+          "url": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-rise-with-ai-in-focus:-markets-wrap/92458630"
+        },
+        {
+          "nome": "AP via ClickOrlando",
+          "url": "https://www.clickorlando.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+        },
+        {
+          "nome": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/2026/11/29/nvidia-jensen-huang-congress-testimony-december-2026"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Black Friday: 13,1 miliardi online, chi arriva dall'IA compra di più",
+      "riassunto": "Secondo i dati definitivi di Adobe, venerdì gli americani hanno speso online 13,1 miliardi di dollari, l'11,1% in più del 2025 e sopra la previsione di 12,9 miliardi. Le visite arrivate da assistenti IA ai siti di vendita sono raddoppiate in un anno e hanno convertito in acquisti il 68% meglio delle altre. Oggi è il Cyber Monday: Adobe prevede un record di 15,1 miliardi (+6,2%). Adobe però non dice quanto pesi l'IA sul traffico totale.",
+      "il_senso": "L'assistente IA sta diventando la nuova vetrina dei negozi online. Chi controlla quegli assistenti, da Amazon a Google a Meta, potrebbe avere in mano una fetta crescente del commercio.",
+      "fonti": [
+        {
+          "nome": "CMSWire (dati Adobe)",
+          "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "AWS re:Invent, per Amazon è l'esame sui guadagni dell'IA",
+      "riassunto": "Si apre oggi a Las Vegas la conferenza annuale di Amazon Web Services, fino al 4 dicembre; il discorso del capo di AWS Matt Garman è previsto martedì. Secondo Zhitong, nel terzo trimestre AWS ha fatturato circa 46 miliardi di dollari (+39%), con ordini già firmati per 578 miliardi, ma Amazon prevede circa 220 miliardi di investimenti nel 2026. Goldman Sachs conferma il giudizio «buy». Attesi annunci sui chip Trainium.",
+      "il_senso": "Amazon spende cifre enormi per l'IA e ora deve mostrare che rendono. Da come andrà la settimana capiremo se gli investitori sono disposti ad aspettare.",
+      "fonti": [
+        {
+          "nome": "Longbridge / Zhitong",
+          "url": "https://longbridge.com/en/news/307032215"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Microchip separa la divisione data center e prepara la quotazione",
+      "riassunto": "Domenica l'americana Microchip Technology ha annunciato lo scorporo della sua divisione per i data center, che diventerà PMC Solutions e sarà indipendente dal 1° aprile 2027. La quotazione in Borsa è prevista entro 12-18 mesi, con Microchip che manterrà almeno l'80%. La divisione ha fatturato 302,7 milioni nel 2025 e prevede circa 500 milioni nel 2026. L'azienda ha anche alzato le previsioni sulle vendite del trimestre di dicembre.",
+      "il_senso": "Chi ha un pezzo di business legato all'IA prova a dargli un valore a parte in Borsa. È una strategia diffusa, che funziona finché gli investitori pagano caro tutto ciò che sa di data center.",
+      "fonti": [
+        {
+          "nome": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/microchip-to-spin-off-data-center-unit-as-pmc-solutions-targets-ipo"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Backlash against data centers could cost the US its AI edge",
+      "testata": "Atlantic Council",
+      "url": "https://www.atlanticcouncil.org/blogs/energysource/backlash-against-data-centers-could-cost-the-us-its-ai-edge/",
+      "perche_e_importante": "Jeannie Salo racconta come la protesta contro i data center, per bollette, acqua, rumore e sgravi fiscali, stia diventando un problema strategico per gli Stati Uniti. Cita la moratoria dello Stato di New York sui nuovi grandi data center e il patto sulle bollette promosso dalla Casa Bianca. Secondo Data Center Watch, solo nel primo trimestre 2026 la protesta ha bloccato o rallentato almeno 75 progetti per circa 130 miliardi di dollari.",
+      "la_mia_lettura": "A mio avviso è il punto meno raccontato della corsa all'IA: i chip si comprano, il consenso dei vicini no. Se le big tech non condividono i benefici con le comunità locali, il vero limite all'IA non sarà la tecnologia ma la politica locale."
+    },
+    {
+      "titolo": "Apple, Samsung turn to Chinese AI rivals to stay competitive",
+      "testata": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10930453",
+      "perche_e_importante": "Spiega perché in Cina Apple usa il modello Qwen di Alibaba e Samsung il modello Ernie di Baidu: per vendere servizi di IA lì servono registrazione e partner locali. Il lancio di Qwen su iPhone è previsto a dicembre con iOS 27.3. Secondo Counterpoint, nel terzo trimestre Huawei ha il 21,3% del mercato cinese degli smartphone e Apple il 19,5%.",
+      "la_mia_lettura": "La tecnologia si sta dividendo in due mondi: lo stesso telefono ha un cervello americano in Occidente e uno cinese in Cina. Mi pare un segnale che la cosiddetta guerra dei chip riguarda anche i software che usiamo ogni giorno."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi Cyber Monday e l'indice PMI manifatturiero cinese; da oggi al 4 dicembre AWS re:Invent e fino al 3 la conferenza GTC di Nvidia a Washington. Martedì 1° dicembre Huang alla Camera a porte chiuse e i conti di Marvell, Okta, MongoDB e Credo. Mercoledì 2 Salesforce e Snowflake. Giovedì 3 Huang alla commissione Bancaria del Senato e l'assemblea degli azionisti di Tesla. Venerdì 4 il rapporto sull'occupazione USA. L'8 e il 9 dicembre la Fed, l'11 la scadenza dei fondi del governo federale."
+}
