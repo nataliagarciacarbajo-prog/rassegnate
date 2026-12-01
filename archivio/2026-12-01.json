@@ -1,0 +1,89 @@
+{
+  "data": "2026-12-01",
+  "data_estesa": "Martedì 1° dicembre 2026",
+  "aggiornato_il": "2026-12-01T06:52:49+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Anthropic rinvia l'addestramento del prossimo modello, il titolo vola",
+      "riassunto": "Lunedì Dario Amodei ha annunciato che Anthropic rinvierà di almeno sei settimane l'addestramento del suo prossimo modello, per rafforzare la sicurezza e l'allineamento; il rinvio potrebbe allungarsi. Secondo Fortune, oltre 100 dipendenti passeranno a lavorare su sicurezza e controlli. Amodei propone regole federali: valutazioni obbligatorie dei rischi, verifiche indipendenti e un'attesa di 60-90 giorni prima di usare un modello molto più potente per svilupparne un altro. Il titolo ha chiuso sopra i 100 dollari, con un rialzo a due cifre. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Un'azienda quotata che rallenta da sola il suo prodotto principale fa una scelta insolita, e la Borsa l'ha accolta bene. Resta da vedere se gli altri laboratori seguiranno e se la politica raccoglierà le proposte di regole comuni.",
+      "fonti": [
+        {
+          "nome": "Fortune",
+          "url": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Tesla e SpaceX vicine alla fusione in azioni",
+      "riassunto": "Secondo il Wall Street Journal, SpaceX e Tesla sono vicine a un accordo di fusione interamente in azioni: Tesla diventerebbe una controllata di SpaceX e i suoi azionisti riceverebbero titoli SpaceX. Le due aziende valgono circa 1.800 e 1.600 miliardi di dollari. L'intesa potrebbe arrivare entro fine anno o poco dopo, ma servirà il voto della maggioranza di tutte le azioni Tesla, un ostacolo che Musk stesso ha definito alto. Lunedì Tesla ha guadagnato oltre il 3%.",
+      "il_senso": "Sarebbe una fusione da record e metterebbe auto, razzi, satelliti e IA sotto un unico tetto controllato da Musk. Per gli azionisti di Tesla la domanda è se conviene diventare soci di un impero ancora più grande e meno controllabile.",
+      "fonti": [
+        {
+          "nome": "Startup Fortune (dal Wall Street Journal)",
+          "url": "https://startupfortune.com/tesla-shareholders-would-get-spacex-stock-in-a-merger-thats-drawing-closer/"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Nvidia impone il tracciamento dei chip prima delle audizioni di Huang",
+      "riassunto": "Alla vigilia delle audizioni di Jensen Huang al Congresso (oggi a porte chiuse alla Camera, giovedì in pubblico al Senato), Nvidia ha annunciato che i fornitori cloud non americani dovranno usare Fleet Intelligence, un software che permette di verificare identità e posizione dei chip per i controlli del governo USA. Il nuovo responsabile della conformità riferirà direttamente all'amministratore delegato e al consiglio. Lunedì il titolo è salito di circa l'1%.",
+      "il_senso": "Nvidia cerca di dimostrare a Washington di saper controllare dove finiscono i suoi chip prima che lo faccia la politica al posto suo. Resta da capire quanto sia difficile aggirare questi sistemi.",
+      "fonti": [
+        {
+          "nome": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/nvidia-export-controls-fleet-intelligence-chip-location-2026"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Amazon lancia documenti, fogli e presentazioni con l'IA contro Microsoft",
+      "riassunto": "Alla conferenza AWS re:Invent Amazon ha presentato Quick Docs, Quick Sheets e Quick Slides, programmi di scrittura, calcolo e presentazioni costruiti attorno a un assistente IA che lavora nello stesso file. Docs sarà disponibile in anteprima a dicembre, gli altri a gennaio 2027, con prezzi da 20 dollari per utente al mese. Secondo un analista di Gartner citato da GeekWire, difficilmente le grandi aziende lasceranno Microsoft 365 o Google Workspace a breve.",
+      "il_senso": "Word ed Excel sono il cuore del lavoro d'ufficio da trent'anni. Con l'IA tutti, da Amazon a OpenAI, provano a rimettere in gioco quel mercato, ma cambiare abitudini è più difficile che cambiare software.",
+      "fonti": [
+        {
+          "nome": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/amazon-is-the-latest-to-build-its-own-docs-sheets-and-slides-to-take-on-microsoft-and-google/"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Wall Street chiude novembre in rosso nonostante il rimbalzo",
+      "riassunto": "Lunedì il Nasdaq ha guadagnato l'1,45% e l'S&P 500 lo 0,65%; Alphabet è salita del 6,3% dopo che Morgan Stanley l'ha inserita tra i titoli da comprare, e sono salite anche le memorie con Micron (+6%). Ma novembre si chiude in perdita: -3,8% per il Nasdaq e -3,1% per l'S&P 500. Il dollaro è ai massimi da 20 mesi e il petrolio americano ha perso circa il 21% nel mese. I mercati danno per certo un rialzo dei tassi della Fed il 9 dicembre.",
+      "il_senso": "Il rimbalzo dell'ultima settimana non cancella un mese difficile per l'IA. Con tassi in salita e dollaro forte, i titoli tecnologici restano sotto pressione.",
+      "fonti": [
+        {
+          "nome": "Dim Sum Daily",
+          "url": "https://www.dimsumdaily.hk/nasdaq-gains-over-1-at-close-on-30th-november-but-ends-month-in-negative-territory/"
+        },
+        {
+          "nome": "Rock & Turner",
+          "url": "https://rockandturner.substack.com/p/mon-nov-30-2026-the-market-today"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Technology to Secure the AI Chip Supply Chain: A Working Paper",
+      "testata": "CNAS (Center for a New American Security)",
+      "url": "https://www.cnas.org/publications/reports/technology-to-secure-the-ai-chip-supply-chain-a-primer",
+      "perche_e_importante": "Tim Fist, Tao Burga e Vivek Chilukuri spiegano perché i controlli sull'export dei chip funzionano male: una volta venduto, nessuno sa davvero dove finisce un chip, e creare società di comodo costa poco. Propongono meccanismi integrati nell'hardware, come la verifica della posizione tramite i tempi di risposta a server sparsi nel mondo. È la base tecnica di ciò che Nvidia sta introducendo ora.",
+      "la_mia_lettura": "Il documento è del 2024 e oggi sembra una previsione. A mio avviso il punto delicato è l'equilibrio: chip che si fanno tracciare aiutano la sicurezza, ma aprono la porta a un controllo dei governi sull'hardware che tutti usiamo."
+    },
+    {
+      "titolo": "What Is Q-Day? Post-Quantum Cryptography (PQC) Explained",
+      "testata": "The CISO Perspective (su Security Boulevard)",
+      "url": "https://securityboulevard.com/2026/10/what-is-q-day-post-quantum-cryptography-pqc-explained/",
+      "perche_e_importante": "Spiega in modo chiaro il «Q-Day», il giorno in cui un computer quantistico potrà rompere la crittografia che protegge banche, email e siti. Racconta perché la soglia sembra più vicina, cosa significa «raccogli oggi, decifra domani» e quali sono i nuovi standard del NIST e le scadenze per gli uffici federali USA. Aiuta a capire perché le voci di questi giorni su falle nella cifratura hanno fatto salire i titoli della sicurezza informatica.",
+      "la_mia_lettura": "La minaccia non è per domani, ma i dati rubati oggi potranno essere letti tra qualche anno. Secondo me la lezione è che la sicurezza digitale è una maratona: chi aspetta il Q-Day per aggiornarsi arriverà tardi."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi Huang a porte chiuse alla Camera, il discorso del capo di AWS Matt Garman a re:Invent (con Sam Altman tra gli ospiti), l'indice ISM manifatturiero USA e i conti di Marvell, Okta, MongoDB e NetApp. Domani Salesforce e Snowflake. Giovedì 3 dicembre Huang in pubblico alla commissione Bancaria del Senato e l'assemblea degli azionisti di Tesla. Venerdì 4 il rapporto sull'occupazione USA (attesi circa 86.000 posti) e la scadenza per il rapporto trimestrale di Nvidia. L'8 e il 9 dicembre la Fed."
+}
