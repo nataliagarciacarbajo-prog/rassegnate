@@ -1,0 +1,125 @@
+{
+  "data": "2026-12-02",
+  "data_estesa": "mercoledì 2 dicembre 2026",
+  "aggiornato_il": "2026-12-02T06:53:29+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Huang davanti alla Camera: «Non pensavo fosse una spia»",
+      "riassunto": "Martedì Jensen Huang ha risposto a porte chiuse, e secondo i deputati sotto giuramento, alle commissioni Esteri e Cina della Camera sul caso di Alice Huang, ex dirigente della singaporiana Megaspeed sospettata di legami con l'intelligence cinese. Secondo Reuters, Megaspeed ha ricevuto contratti Nvidia per 13,3 miliardi di dollari in hardware soggetto ai controlli sull'export. Nella dichiarazione d'apertura Huang ha detto di non aver creduto che fosse una spia e ha avvertito di non «cedere alla Cina» la leadership nelle infrastrutture AI. Oggi tocca al consigliere legale di Nvidia; giovedì Huang testimonierà in pubblico al Senato.",
+      "il_senso": "Per Nvidia il problema non è più solo personale: il Congresso vuole capire se i suoi chip sono finiti dove non dovevano, e giovedì sarà la prima risposta in pubblico.",
+      "fonti": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy"
+        },
+        {
+          "nome": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Trump pensa a una quota pubblica in Nvidia, Bessent frena",
+      "riassunto": "Al New York Post Trump ha detto di aver «pensato» a far entrare lo Stato nel capitale di Nvidia, come già fatto con Intel (circa il 10% per 8,9 miliardi). Secondo Semafor, alti funzionari della Casa Bianca dicono che l'idea va presa sul serio, ma Trump non ne avrebbe ancora parlato con l'azienda. Il segretario al Tesoro Scott Bessent ha obiettato che Nvidia non ha bisogno di aiuti pubblici. Motley Fool calcola che una quota del 10% costerebbe circa 375 miliardi; il titolo è arrivato a guadagnare fino al 5% durante la seduta.",
+      "il_senso": "Intel aveva bisogno di soldi, Nvidia no: un ingresso dello Stato sarebbe una scelta di controllo politico più che un salvataggio, ed è per questo che divide anche il governo.",
+      "fonti": [
+        {
+          "nome": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/01/did-president-trump-just-give-another-reason-to-buy-nvidia-stock/"
+        },
+        {
+          "nome": "Townhall",
+          "url": "https://townhall.com/news/jeff-charles/2026/12/01/trump-pushes-federal-stake-in-nvidia-as-bessent-warns-against-it-n2687300"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Dicembre parte in rialzo: Nasdaq +1,3%, chip in volata",
+      "riassunto": "Dopo un novembre pesante, martedì l'S&P 500 ha chiuso a 7.404 punti (+0,81%), il Nasdaq a 24.800 (+1,31%) e il Dow a 50.935 (+0,22%). L'indice dei semiconduttori di Filadelfia è salito del 4,7% secondo SBS; tra i migliori Vertiv, Corning e Dell, legati ai data center. Il petrolio WTI è salito di circa il 5%, sopra 86 dollari, per i timori sullo Stretto di Hormuz, e il rendimento del decennale resta intorno al 5%. Secondo i dati LSEG citati da Reuters, il mercato sconta un rialzo dei tassi della Fed il 9 dicembre.",
+      "il_senso": "La Borsa torna a comprare AI e chip, ma petrolio e tassi alti restano un freno che può far cambiare umore in fretta.",
+      "fonti": [
+        {
+          "nome": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+        },
+        {
+          "nome": "The Library",
+          "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Marvell batte di poco le attese, il titolo scende dopo la chiusura",
+      "riassunto": "Marvell, che fa chip su misura e connessioni per i data center, ha chiuso il trimestre con ricavi per 3,16 miliardi di dollari (+52% in un anno) e un utile rettificato di 1,11 dollari per azione, appena sopra le stime. Per il prossimo trimestre prevede circa 3,9 miliardi di ricavi, più dei 3,73 attesi. Il CEO Matt Murphy dice che gli ordini dei data center restano «eccezionalmente forti». Dopo un +6% in seduta, il titolo è sceso nelle contrattazioni serali. L'acquisizione di Lumentum da 115 miliardi dovrebbe chiudersi entro fine 2027.",
+      "il_senso": "Quando le aspettative sono alte non basta battere le stime di poco: la domanda di AI c'è, ma la Borsa chiede sorprese più grandi.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "re:Invent: Altman sul palco di AWS, 2 milioni di GPU Nvidia in più",
+      "riassunto": "Al keynote del CEO di AWS Matt Garman a Las Vegas è salito Sam Altman: il modello GPT-6 Cyber di OpenAI sarà disponibile su Bedrock, la piattaforma AI di Amazon. Secondo ITPro, la collaborazione con Nvidia prevede altri due milioni di GPU in due anni e nuovi server Vera Rubin, mentre i server con il suo chip Trainium 4 arriveranno nella seconda metà del 2027. Presentati anche Ergo, un modello aperto di Amazon per scrivere codice, e strumenti per gestire e mettere in sicurezza gli agenti AI. DuckDB entra in AWS.",
+      "il_senso": "Amazon vuole essere il negozio dove si trovano tutti i modelli, compresi quelli di OpenAI, e intanto compra potenza da Nvidia mentre prepara i suoi chip.",
+      "fonti": [
+        {
+          "nome": "ITPro",
+          "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+        }
+      ]
+    },
+    {
+      "posizione": 6,
+      "titolo": "Seul: Samsung torna sopra 200.000 won, SK Hynix +4%",
+      "riassunto": "Sull'onda del rally dei chip a Wall Street, mercoledì mattina Samsung Electronics è tornata a toccare quota 200.000 won per la prima volta dal 16 novembre, con un massimo di seduta a 202.500 (+4,8%). SK Hynix è salita fino a 1.332.000 won (+5,7%). Secondo SBS, gli investitori esteri erano compratori netti per circa 980 miliardi di won a metà mattina. Seoul Economic Daily nota però che gli acquisti esteri hanno recuperato solo una piccola parte delle vendite iniziate a ottobre.",
+      "il_senso": "I due giganti coreani della memoria tendono a seguire l'umore americano sull'AI: quando Nvidia e Micron salgono, Seul corre dietro.",
+      "fonti": [
+        {
+          "nome": "SBS News",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873797"
+        },
+        {
+          "nome": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/market/2026/12/02/samsung-sk-hynix-rise-2-3-percent-premarket-on-us-ai-chip"
+        }
+      ]
+    },
+    {
+      "posizione": 7,
+      "titolo": "Tesla ai massimi da luglio sulle voci di fusione con SpaceX",
+      "riassunto": "Tesla ha chiuso martedì a 424,46 dollari (+2,59%), il livello più alto da inizio luglio, dopo che il Wall Street Journal ha scritto che le trattative per una fusione con SpaceX vanno verso un possibile accordo entro fine anno. L'operazione sarebbe tutta in azioni, ma rapporto di cambio e premio non sono ancora decisi. Secondo Yahoo Finance, Musk punta a circa il 25% di Tesla contro il 20% attuale. Giovedì si tiene l'assemblea annuale degli azionisti.",
+      "il_senso": "Una fusione darebbe a Musk più controllo su entrambe le aziende; per gli azionisti Tesla la domanda sarà quanto pagano SpaceX.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Understanding Federal Equity Investments in Strategic Companies",
+      "testata": "CSIS",
+      "url": "https://www.csis.org/analysis/understanding-federal-equity-investments-strategic-companies",
+      "perche_e_importante": "Spiega perché e come il governo americano è entrato nel capitale di aziende considerate strategiche: Intel (9,9%, convertendo fondi del CHIPS Act, senza posto nel consiglio), MP Materials per le terre rare e il nucleare. In tutto circa 10 miliardi di dollari pubblici. Elenca anche i rischi: decisioni aziendali politicizzate, favoritismi e nessuna garanzia di successo.",
+      "la_mia_lettura": "È la cornice giusta per leggere l'idea di Trump su Nvidia: finora lo Stato è entrato dove c'erano debolezze o dipendenza dalla Cina. Nvidia non rientra in nessuno dei due casi, ed è proprio questo che rende la proposta diversa."
+    },
+    {
+      "titolo": "Samsung and SK Hynix face a two-year window against China, experts warn",
+      "testata": "Startup Fortune",
+      "url": "https://startupfortune.com/samsung-and-sk-hynix-face-a-two-year-window-against-china-experts-warn",
+      "perche_e_importante": "L'Accademia nazionale di ingegneria coreana avverte che Samsung e SK Hynix hanno pochi anni per difendere il vantaggio sulla Cina: entro il 2027 nelle memorie HBM e NAND, entro il 2028 nelle DRAM. La cinese CXMT potrebbe passare dal 9% al 17% del mercato DRAM mondiale nel 2028, e nelle NAND il distacco da YMTC si sarebbe ridotto a un anno o meno.",
+      "la_mia_lettura": "Il boom dell'AI fa volare i conti coreani oggi, ma la memoria è un mercato dove i prezzi crollano quando arriva nuova offerta. Se la Cina recupera, i margini alti di adesso potrebbero non durare."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi conti di Salesforce e Snowflake e il keynote Data & AI di re:Invent; il consigliere legale di Nvidia Tim Teter davanti alle commissioni della Camera. Giovedì 3 Huang in audizione pubblica alla commissione Bancaria del Senato e assemblea annuale di Tesla. Venerdì 4 il rapporto sull'occupazione di novembre (attesi circa 90.000 posti). Il 9 dicembre la Fed, con un rialzo dei tassi già scontato."
+}
