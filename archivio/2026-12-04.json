@@ -1,0 +1,105 @@
+{
+  "data": "2026-12-04",
+  "data_estesa": "venerdì 4 dicembre 2026",
+  "aggiornato_il": "2026-12-04T06:51:41+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Huang al Senato: «Probabile che i chip siano stati contrabbandati»",
+      "riassunto": "Nella prima audizione pubblica, davanti alla commissione Bancaria del Senato, Jensen Huang ha ammesso che è probabile che chip Nvidia siano finiti illegalmente in Cina, attribuendolo a una catena di fornitura troppo complessa da controllare: «Avrei dovuto essere più attento». Ha detto di non avere prove che Megaspeed abbia fatto contrabbando e di non aver informato il consiglio della relazione con Alice Huang. Domande durissime da senatori di entrambi i partiti; il presidente Tim Scott si è detto pronto a convocare il board. Trump lo ha difeso sui social.",
+      "il_senso": "Huang ha cambiato tono: non nega più che i chip siano arrivati in Cina. Ora il Congresso spinge per regole più dure sull'export, e il rischio per Nvidia diventa politico oltre che d'immagine.",
+      "fonti": [
+        {
+          "nome": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/jensen-huang-concedes-that-nvidia-chips-have-been-smuggled-as-part-of-complicated-supply-chain/"
+        },
+        {
+          "nome": "AP via Broadband Breakfast",
+          "url": "https://broadbandbreakfast.com/jensen-huang-faced-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Allarme NSA sulla crittografia, il bitcoin ai minimi da due anni",
+      "riassunto": "La NSA ha avvertito che scoperte delle aziende di AI più avanzate, insieme ai progressi dei computer quantistici, sono una «minaccia significativa» per alcuni sistemi di cifratura. Con il governo, Amazon, Apple, Google, Microsoft, OpenAI, Anthropic e altri chiedono di passare «il prima possibile» alla crittografia post-quantistica. Una seconda nota precisa che non c'è una minaccia immediata. Il bitcoin, che usa questo tipo di crittografia, è sceso di circa il 12% sotto i 52.000 dollari, secondo Euronews. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Le chiavi che proteggono banche, mail e criptovalute potrebbero invecchiare prima del previsto: aggiornarle è un lavoro lungo e costoso, e i mercati hanno cominciato a prezzare il rischio.",
+      "fonti": [
+        {
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
+        },
+        {
+          "nome": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html"
+        },
+        {
+          "nome": "CBS News",
+          "url": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Cybersicurezza in volo: Palo Alto +14%, Cisco +7,5%; crolla C3.ai",
+      "riassunto": "Giovedì a Wall Street, dopo gli avvisi del governo sulla cifratura, sono saliti i titoli della sicurezza informatica: Palo Alto Networks è salita di circa il 14% e Cisco del 7,5%. C3.ai è crollata del 34% dopo aver ritirato le stime annuali. Gli indici hanno chiuso quasi fermi: S&P 500 a 7.406 (+0,1%), Nasdaq a 24.773 (+0,3%), Dow a 51.157 (-0,2%), che interrompe una serie positiva di sette sedute. Il rendimento del decennale è intorno al 5,07% e l'oro è salito del 2,4%.",
+      "il_senso": "Ogni nuovo allarme sull'AI crea vincitori e vinti in Borsa: chi vende difese informatiche guadagna, chi vende software che l'AI può sostituire perde.",
+      "fonti": [
+        {
+          "nome": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+        },
+        {
+          "nome": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Tesla, assemblea senza annunci sulla fusione con SpaceX",
+      "riassunto": "All'assemblea annuale di Tesla ad Austin la presidente Robyn Denholm, che guida il comitato speciale, ha detto che sulla fusione con SpaceX «facciamo progressi ma non abbiamo ancora un accordo» e che non può garantirlo. Secondo CNBC, le due aziende puntano a chiudere i termini prima di Natale. Gli azionisti hanno rieletto Musk, Denholm e JB Straubel, nonostante i consulenti ISS e Glass Lewis avessero sconsigliato di votare Denholm. Musk ha detto di aspettarsi l'approvazione della guida autonoma in Europa e Cina «questo mese».",
+      "il_senso": "La fusione che creerebbe un gruppo da circa 3.500 miliardi resta sul tavolo ma senza data certa: per ora il titolo Tesla vive di attese.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
+        },
+        {
+          "nome": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Anthropic entra nel Nasdaq 100 dal 21 dicembre",
+      "riassunto": "Nasdaq ha confermato giovedì che Anthropic, quotata dal 19 novembre, entrerà nell'indice Nasdaq 100 lunedì 21 dicembre grazie alla regola di ingresso rapido per le nuove matricole di grandi dimensioni, la stessa usata da SpaceX. Oltre 800 miliardi di dollari in fondi ed ETF replicano l'indice, che quindi dovranno comprarne le azioni. Secondo Chip Dispatch, il titolo ha chiuso in rialzo dell'8% nel giorno dell'annuncio. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Entrare nell'indice significa che anche chi ha un semplice fondo passivo sul Nasdaq diventerà, senza sceglierlo, azionista di un'azienda di AI.",
+      "fonti": [
+        {
+          "nome": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/anthropic-joins-nasdaq-100-after-15-day-fast-entry"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Explainer: What is post-quantum cryptography?",
+      "testata": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2019/07/12/134211/explainer-what-is-post-quantum-cryptography/",
+      "perche_e_importante": "Spiega in modo chiaro come funziona la cifratura che protegge internet (RSA e curve ellittiche), perché un computer quantistico potrebbe romperla e cosa sia la crittografia «post-quantistica»: nuovi metodi che girano sui computer normali ma resistono a quegli attacchi. Sottolinea anche che i dati da proteggere per decenni vanno messi al sicuro subito. È del 2019, quindi i numeri sui qubit sono superati, ma i concetti restano validi.",
+      "la_mia_lettura": "È la base per capire l'allarme di questa settimana. Il punto che conta di più per me è il tempo: l'articolo ricorda che sostituire uno standard crittografico diffuso ha richiesto più di dieci anni, ed è per questo che il governo ora chiede di accelerare."
+    },
+    {
+      "titolo": "How China is still getting its hands on Nvidia's gear",
+      "testata": "The Economist (ripreso da The Nightly), maggio 2025",
+      "url": "https://thenightly.com.au/from/the-economist/how-china-is-still-getting-its-hands-on-nvidias-gear-c-18602225",
+      "perche_e_importante": "Racconta come i chip americani vietati arrivano comunque in Cina: affitto di potenza in data center in Malesia, filiali locali, triangolazioni con Paesi terzi e un sovrapprezzo del 30-50%. Mostra anche quanto siano scarsi i controlli: l'ufficio americano preposto aveva un solo funzionario per tutto il Sud-est asiatico e l'Australasia.",
+      "la_mia_lettura": "Letto oggi sembra la premessa della testimonianza di Huang: se nemmeno chi produce i chip riesce a seguirli lungo la catena, le regole sull'export funzionano solo in parte. La domanda politica diventa chi deve pagare il costo dei controlli."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi il rapporto sull'occupazione americana di novembre, ultimo dato importante prima della Fed, e la scadenza per il rapporto trimestrale di Nvidia alla SEC. Sabato 5 i ricavi mensili di Foxconn. Domenica 6 il Nasdaq avvia le contrattazioni notturne. Il 9 dicembre la decisione della Fed, con un rialzo dei tassi atteso. L'11 dicembre l'annuncio completo della revisione annuale del Nasdaq 100 e la scadenza dei fondi al governo federale."
+}

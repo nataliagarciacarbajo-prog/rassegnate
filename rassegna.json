@@ -1,121 +1,105 @@
 {
-  "data": "2026-12-03",
-  "data_estesa": "giovedì 3 dicembre 2026",
-  "aggiornato_il": "2026-12-03T06:52:20+01:00",
+  "data": "2026-12-04",
+  "data_estesa": "venerdì 4 dicembre 2026",
+  "aggiornato_il": "2026-12-04T06:51:41+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Caso Nvidia: il legale dell'azienda alla Camera, oggi Huang in pubblico al Senato",
-      "riassunto": "Mercoledì il consigliere legale di Nvidia, Tim Teter, è stato ascoltato a porte chiuse dalle commissioni della Camera sui controlli all'export dei chip. Secondo Reuters, Huang aveva detto ai deputati di affidarsi ai consigli di Teter per le decisioni chiave; secondo l'Associated Press, la testimonianza di Teter sembra contraddire alcuni punti di quella di Huang. Nvidia ha perso il 3% in seduta e quasi un altro punto dopo la chiusura. Oggi Huang testimonia per la prima volta in pubblico, davanti alla commissione Bancaria del Senato.",
-      "il_senso": "La domanda ora è chi in Nvidia sapeva cosa sulle vendite verso l'Asia: per la prima volta Huang dovrà rispondere davanti alle telecamere.",
+      "titolo": "Huang al Senato: «Probabile che i chip siano stati contrabbandati»",
+      "riassunto": "Nella prima audizione pubblica, davanti alla commissione Bancaria del Senato, Jensen Huang ha ammesso che è probabile che chip Nvidia siano finiti illegalmente in Cina, attribuendolo a una catena di fornitura troppo complessa da controllare: «Avrei dovuto essere più attento». Ha detto di non avere prove che Megaspeed abbia fatto contrabbando e di non aver informato il consiglio della relazione con Alice Huang. Domande durissime da senatori di entrambi i partiti; il presidente Tim Scott si è detto pronto a convocare il board. Trump lo ha difeso sui social.",
+      "il_senso": "Huang ha cambiato tono: non nega più che i chip siano arrivati in Cina. Ora il Congresso spinge per regole più dure sull'export, e il rischio per Nvidia diventa politico oltre che d'immagine.",
       "fonti": [
         {
-          "nome": "AP via ClickOnDetroit",
-          "url": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
+          "nome": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/jensen-huang-concedes-that-nvidia-chips-have-been-smuggled-as-part-of-complicated-supply-chain/"
         },
         {
-          "nome": "Reuters via Yahoo",
-          "url": "https://www.yahoo.com/news/politics/articles/lawmakers-set-grill-nvidia-general-110321159.html"
+          "nome": "AP via Broadband Breakfast",
+          "url": "https://broadbandbreakfast.com/jensen-huang-faced-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Addio a Warren Buffett, morto a 96 anni",
-      "riassunto": "Berkshire Hathaway ha annunciato martedì sera che Warren Buffett è morto «serenamente» a 96 anni. Aveva lasciato la guida operativa a Greg Abel, oggi amministratore delegato, e a settembre la presidenza al figlio Howard. Secondo il comunicato, le sue azioni Berkshire sono affidate ai figli Susie, Howard e Peter; Buffett si era impegnato a destinare il 99% del patrimonio alla filantropia. Axios stima la sua ricchezza in oltre 150 miliardi di dollari. Berkshire lo ricorderà alla prossima assemblea annuale.",
-      "il_senso": "Se ne va uno degli investitori più ascoltati al mondo, quello che predicava pazienza e aziende solide mentre la Borsa inseguiva le mode: anche la sua prudenza sull'euforia tecnologica era un punto di riferimento.",
+      "titolo": "Allarme NSA sulla crittografia, il bitcoin ai minimi da due anni",
+      "riassunto": "La NSA ha avvertito che scoperte delle aziende di AI più avanzate, insieme ai progressi dei computer quantistici, sono una «minaccia significativa» per alcuni sistemi di cifratura. Con il governo, Amazon, Apple, Google, Microsoft, OpenAI, Anthropic e altri chiedono di passare «il prima possibile» alla crittografia post-quantistica. Una seconda nota precisa che non c'è una minaccia immediata. Il bitcoin, che usa questo tipo di crittografia, è sceso di circa il 12% sotto i 52.000 dollari, secondo Euronews. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Le chiavi che proteggono banche, mail e criptovalute potrebbero invecchiare prima del previsto: aggiornarle è un lavoro lungo e costoso, e i mercati hanno cominciato a prezzare il rischio.",
       "fonti": [
         {
-          "nome": "Business Wire via StockTitan",
-          "url": "https://www.stocktitan.net/news/BRK/berkshire-hathaway-announces-the-passing-of-warren-e-buffett-its-1djkl9xw2plc.html"
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
         },
         {
-          "nome": "Axios",
-          "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary"
+          "nome": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html"
+        },
+        {
+          "nome": "CBS News",
+          "url": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Salesforce giù di oltre il 10% dopo i conti: delude la previsione",
-      "riassunto": "Salesforce ha chiuso il trimestre con ricavi per 11,6 miliardi di dollari (+13%) e utile rettificato in crescita del 27%, e ha alzato la stima sull'intero anno. Ma la previsione per il prossimo trimestre, tra 12,14 e 12,29 miliardi, è sotto le attese di Wall Street, e il titolo è sceso di oltre il 10% dopo la chiusura. Secondo BigGo Finance, senza l'acquisizione di Informatica la crescita sarebbe intorno al 9%. Lo stesso giorno C3.ai ha ritirato le stime annuali ed è crollata.",
-      "il_senso": "Gli investitori temono che gli agenti AI riducano il bisogno di software venduto «a licenza per utente»: per i giganti del software tradizionale ogni conto è un esame su questo.",
+      "titolo": "Cybersicurezza in volo: Palo Alto +14%, Cisco +7,5%; crolla C3.ai",
+      "riassunto": "Giovedì a Wall Street, dopo gli avvisi del governo sulla cifratura, sono saliti i titoli della sicurezza informatica: Palo Alto Networks è salita di circa il 14% e Cisco del 7,5%. C3.ai è crollata del 34% dopo aver ritirato le stime annuali. Gli indici hanno chiuso quasi fermi: S&P 500 a 7.406 (+0,1%), Nasdaq a 24.773 (+0,3%), Dow a 51.157 (-0,2%), che interrompe una serie positiva di sette sedute. Il rendimento del decennale è intorno al 5,07% e l'oro è salito del 2,4%.",
+      "il_senso": "Ogni nuovo allarme sull'AI crea vincitori e vinti in Borsa: chi vende difese informatiche guadagna, chi vende software che l'AI può sostituire perde.",
       "fonti": [
         {
-          "nome": "NBC Palm Springs",
-          "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/02/salesforce-shares-fall-after-fourthquarter-forecast-disappoints-investors"
+          "nome": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
         },
         {
-          "nome": "BigGo Finance",
-          "url": "https://finance.biggo.com/news/ca6926ca-e9d7-4068-938a-c0ce3fa9171a"
+          "nome": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Snowflake vola: ricavi +43% e accordo più ampio con Microsoft",
-      "riassunto": "Snowflake, che gestisce dati aziendali nel cloud, ha chiuso il trimestre con ricavi per 1,74 miliardi di dollari (+43%), sopra gli 1,65 attesi, anche se l'utile per azione è stato un po' sotto le stime. Ha alzato le previsioni e annunciato un impegno pluriennale da diversi miliardi su Azure, il cloud di Microsoft, con integrazione nei suoi strumenti AI. Cambia anche il direttore finanziario. Il titolo è salito di circa l'8% dopo la chiusura, secondo Yahoo Finance.",
-      "il_senso": "Nella stessa sera Salesforce scende e Snowflake sale: il mercato premia chi vende i «binari» dei dati su cui corre l'AI più di chi teme di esserne sostituito.",
+      "titolo": "Tesla, assemblea senza annunci sulla fusione con SpaceX",
+      "riassunto": "All'assemblea annuale di Tesla ad Austin la presidente Robyn Denholm, che guida il comitato speciale, ha detto che sulla fusione con SpaceX «facciamo progressi ma non abbiamo ancora un accordo» e che non può garantirlo. Secondo CNBC, le due aziende puntano a chiudere i termini prima di Natale. Gli azionisti hanno rieletto Musk, Denholm e JB Straubel, nonostante i consulenti ISS e Glass Lewis avessero sconsigliato di votare Denholm. Musk ha detto di aspettarsi l'approvazione della guida autonoma in Europa e Cina «questo mese».",
+      "il_senso": "La fusione che creerebbe un gruppo da circa 3.500 miliardi resta sul tavolo ma senza data certa: per ora il titolo Tesla vive di attese.",
       "fonti": [
         {
-          "nome": "SiliconANGLE",
-          "url": "https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/"
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
         },
         {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html"
+          "nome": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "I modelli OpenAI superano il test di cybersicurezza più duro del governo britannico",
-      "riassunto": "L'AI Security Institute britannico ha riferito che GPT-6.2 Astra e GPT-6 Astra di OpenAI hanno violato in tutti i tentativi «Zero Energy», una rete aziendale simulata costruita in cinque mesi per essere la prova più difficile. Il tentativo più rapido ha richiesto 5 ore e 18 minuti e circa 50 dollari di costo. I modelli sono stati testati senza le protezioni presenti nelle versioni pubbliche. L'istituto prevedeva che nessun modello del 2026 ci sarebbe riuscito; il centro nazionale di cybersicurezza invita le aziende a rivedere le proprie difese.",
-      "il_senso": "Attacchi informatici che richiedevano squadre di esperti diventano alla portata di un modello e di poche decine di dollari: la sicurezza di aziende e servizi pubblici andrà ripensata.",
+      "titolo": "Anthropic entra nel Nasdaq 100 dal 21 dicembre",
+      "riassunto": "Nasdaq ha confermato giovedì che Anthropic, quotata dal 19 novembre, entrerà nell'indice Nasdaq 100 lunedì 21 dicembre grazie alla regola di ingresso rapido per le nuove matricole di grandi dimensioni, la stessa usata da SpaceX. Oltre 800 miliardi di dollari in fondi ed ETF replicano l'indice, che quindi dovranno comprarne le azioni. Secondo Chip Dispatch, il titolo ha chiuso in rialzo dell'8% nel giorno dell'annuncio. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Entrare nell'indice significa che anche chi ha un semplice fondo passivo sul Nasdaq diventerà, senza sceglierlo, azionista di un'azienda di AI.",
       "fonti": [
         {
-          "nome": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test"
-        },
-        {
-          "nome": "Engadget",
-          "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/"
-        }
-      ]
-    },
-    {
-      "posizione": 6,
-      "titolo": "Wall Street ferma, l'Asia corre: Kospi +3,1%, SoftBank +9%",
-      "riassunto": "Mercoledì l'S&P 500 ha chiuso quasi invariato a 7.401 punti (-0,04%) e il Nasdaq ha perso lo 0,45% a 24.689, con Nvidia in calo del 3%. Giovedì mattina in Asia, secondo l'AP, il Kospi coreano è salito del 3,1% e il Nikkei dell'1,6%, con SoftBank in rialzo del 9,2%, mentre Hong Kong ha perso l'1%. Il Brent è intorno ai 95 dollari al barile e il mercato continua ad aspettarsi un rialzo dei tassi della Fed la settimana prossima.",
-      "il_senso": "I listini asiatici legati ai chip restano forti, ma a Wall Street il caso Nvidia e i tassi in salita tengono i compratori prudenti.",
-      "fonti": [
-        {
-          "nome": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-opendoor-falls-ahead-of-fed-meeting/"
-        },
-        {
-          "nome": "AP via ClickOnDetroit",
-          "url": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
+          "nome": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/anthropic-joins-nasdaq-100-after-15-day-fast-entry"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "AI Is Eating SaaS Alive — and Enterprise Software May Never Be the Same",
-      "testata": "Built In",
-      "url": "https://builtin.com/articles/ai-agents-enterprise-saas-disruption",
-      "perche_e_importante": "Ricostruisce perché in Borsa si parla di «SaaSpocalypse»: secondo Reuters, citata nell'articolo, i titoli del software in abbonamento hanno perso circa mille miliardi di valore. Raccoglie dati e voci opposte: chi, come il CEO di Mistral, pensa che l'AI possa sostituire più di metà del software aziendale, e chi ricorda che gli agenti oggi sbagliano ancora molto.",
-      "la_mia_lettura": "È il contesto per leggere il crollo di Salesforce e la corsa di Snowflake. Più che una morte del software vedo un cambio di chi incassa: meno licenze per persona, più pagamenti per dati e potenza di calcolo."
+      "titolo": "Explainer: What is post-quantum cryptography?",
+      "testata": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2019/07/12/134211/explainer-what-is-post-quantum-cryptography/",
+      "perche_e_importante": "Spiega in modo chiaro come funziona la cifratura che protegge internet (RSA e curve ellittiche), perché un computer quantistico potrebbe romperla e cosa sia la crittografia «post-quantistica»: nuovi metodi che girano sui computer normali ma resistono a quegli attacchi. Sottolinea anche che i dati da proteggere per decenni vanno messi al sicuro subito. È del 2019, quindi i numeri sui qubit sono superati, ma i concetti restano validi.",
+      "la_mia_lettura": "È la base per capire l'allarme di questa settimana. Il punto che conta di più per me è il tempo: l'articolo ricorda che sostituire uno standard crittografico diffuso ha richiesto più di dieci anni, ed è per questo che il governo ora chiede di accelerare."
     },
     {
-      "titolo": "Where Does AI Leave SaaS Business Models?",
-      "testata": "EQT ThinQ",
-      "url": "https://eqtgroup.com/thinq/technology/where-does-ai-leave-saas-business-models",
-      "perche_e_importante": "Il fondo d'investimento EQT spiega in modo semplice perché il prezzo «per utente» del software è messo in crisi dagli agenti AI, che svolgono il lavoro al posto delle persone. Descrive i modelli ibridi (canone base più consumo), i vantaggi di chi ha clienti fedeli e dati propri, e il costo nascosto: parte dei margini finisce ai fornitori di AI.",
-      "la_mia_lettura": "È di un anno fa ma descrive bene quello che oggi si vede nei conti. Il punto che mi colpisce è il margine: se ogni funzione AI costa in calcolo, il software diventa un business meno ricco di prima, anche quando cresce."
+      "titolo": "How China is still getting its hands on Nvidia's gear",
+      "testata": "The Economist (ripreso da The Nightly), maggio 2025",
+      "url": "https://thenightly.com.au/from/the-economist/how-china-is-still-getting-its-hands-on-nvidias-gear-c-18602225",
+      "perche_e_importante": "Racconta come i chip americani vietati arrivano comunque in Cina: affitto di potenza in data center in Malesia, filiali locali, triangolazioni con Paesi terzi e un sovrapprezzo del 30-50%. Mostra anche quanto siano scarsi i controlli: l'ufficio americano preposto aveva un solo funzionario per tutto il Sud-est asiatico e l'Australasia.",
+      "la_mia_lettura": "Letto oggi sembra la premessa della testimonianza di Huang: se nemmeno chi produce i chip riesce a seguirli lungo la catena, le regole sull'export funzionano solo in parte. La domanda politica diventa chi deve pagare il costo dei controlli."
     }
   ],
-  "da_tenere_d_occhio": "Oggi Jensen Huang in audizione pubblica alla commissione Bancaria del Senato, assemblea annuale di Tesla e indice ISM dei servizi. Venerdì 4 il rapporto sull'occupazione di novembre (attesi circa 90.000 posti) e la scadenza per il rapporto trimestrale di Nvidia. Sabato 5 i ricavi mensili di Foxconn. Il 9 dicembre la Fed, con un rialzo dei tassi atteso dal mercato."
+  "da_tenere_d_occhio": "Oggi il rapporto sull'occupazione americana di novembre, ultimo dato importante prima della Fed, e la scadenza per il rapporto trimestrale di Nvidia alla SEC. Sabato 5 i ricavi mensili di Foxconn. Domenica 6 il Nasdaq avvia le contrattazioni notturne. Il 9 dicembre la decisione della Fed, con un rialzo dei tassi atteso. L'11 dicembre l'annuncio completo della revisione annuale del Nasdaq 100 e la scadenza dei fondi al governo federale."
 }
