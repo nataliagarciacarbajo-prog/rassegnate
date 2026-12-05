@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-05",
+  "data_estesa": "sabato 5 dicembre 2026",
+  "aggiornato_il": "2026-12-05T06:51:12+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Nvidia rinvia il rapporto trimestrale e ammette «debolezze rilevanti» nei controlli",
+      "riassunto": "Venerdì dopo la chiusura Nvidia ha comunicato alla SEC che non depositerà in tempo il rapporto trimestrale (10-Q), cosa che non succedeva dal 2006, e che conta di farlo entro mercoledì 9. Nel documento, firmato dalla direttrice finanziaria Colette Kress, ammette «debolezze rilevanti» nei controlli interni: i vertici non hanno dato il giusto esempio e non hanno dichiarato le relazioni personali come richiesto. Secondo Nvidia i bilanci già pubblicati non contengono errori. Il titolo aveva già perso il 7,8% in seduta e ha ceduto un altro 2,7% dopo la chiusura.",
+      "il_senso": "Lo scandalo personale di Huang tocca ora i conti: quando un'azienda da migliaia di miliardi dice che i suoi controlli non funzionano, gli investitori si chiedono cos'altro possa emergere.",
+      "fonti": [
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+        },
+        {
+          "nome": "StockTitan (documento SEC)",
+          "url": "https://www.stocktitan.net/sec-filings/NVDA/nt-10-q-nvidia-corp-sec-filing-285c06990118.html"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "OpenAI sotto i suoi obiettivi di ricavi: «Il fatturato è la nostra stella polare»",
+      "riassunto": "Secondo il Wall Street Journal, ripreso da Bloomberg, OpenAI ha chiuso novembre con ricavi annualizzati di circa 50 miliardi di dollari, quasi il 20% sotto l'obiettivo interno, e quest'anno brucerà circa 45 miliardi di cassa. In un memo il presidente Greg Brockman ha chiesto ai dipendenti di mettere i ricavi davanti alla crescita degli utenti in vista della quotazione, rinviata al prossimo anno: «Due anni sono un'eternità nell'AI». L'azienda sta raccogliendo fino a 20 miliardi con una valutazione di 1.250 miliardi.",
+      "il_senso": "Anche il simbolo dell'AI deve dimostrare di saper guadagnare, non solo crescere: è la domanda che pesa su tutto il settore e sui titoli che vivono dei suoi investimenti.",
+      "fonti": [
+        {
+          "nome": "Bloomberg via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-tells-staff-target-revenue-190843411.html"
+        },
+        {
+          "nome": "TNW",
+          "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Venerdì nero per i chip: Nasdaq giù di oltre il 2%",
+      "riassunto": "Venerdì, nel giorno delle notizie su Nvidia e sui ricavi di OpenAI, è stato venduto tutto il comparto AI. Secondo StockTitan, a fine seduta Cerebras ha perso il 17,7%, CoreWeave il 12,2%, Arm il 10,2%, Oracle il 9,5% e AMD e Broadcom circa l'8%; secondo Al Jazeera TSMC è scesa di oltre il 4%. Il Nasdaq ha perso oltre il 2% e l'S&P 500 oltre l'1%, cancellando i guadagni della settimana; il Dow ha limitato il calo.",
+      "il_senso": "Quando due protagonisti dell'AI mostrano crepe nello stesso giorno, il mercato tende a vendere tutta la catena: è un segno di quanto i listini dipendano da poche aziende.",
+      "fonti": [
+        {
+          "nome": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Lavoro USA a sorpresa negativo: -6.000 posti a novembre",
+      "riassunto": "A novembre l'economia americana ha perso 6.000 posti di lavoro, contro un aumento di circa 86.000 atteso. Il tasso di disoccupazione è sceso al 4%, anche perché si è ridotto il numero di persone che lavorano o cercano lavoro. I salari orari sono cresciuti dello 0,2% nel mese e del 3% in un anno, e i dati di settembre e ottobre sono stati rivisti al ribasso di 78.000 posti. Nonostante questo, gli economisti si aspettano ancora un rialzo dei tassi della Fed il 9 dicembre.",
+      "il_senso": "Il mercato del lavoro rallenta mentre la Fed si prepara ad alzare i tassi per l'inflazione: è una combinazione scomoda, che rende più cari i prestiti in un'economia già più debole.",
+      "fonti": [
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "TSMC aggiunge 100 miliardi in Arizona, Trump alla posa della prima pietra",
+      "riassunto": "Alla cerimonia per un nuovo campus a Phoenix con Donald Trump, il CEO di TSMC C.C. Wei ha annunciato altri 100 miliardi di dollari di investimenti, che portano il totale in Arizona a circa 365 miliardi secondo Trump. Wei parla di 18.000 posti diretti in azienda; erano presenti i vertici di Apple, AMD, Broadcom, Qualcomm e Nvidia, ma non Jensen Huang. TSMC ha proposto anche un impianto da 22,6 miliardi in Texas.",
+      "il_senso": "La produzione dei chip più avanzati si sposta in parte da Taiwan agli Stati Uniti: per Washington è sicurezza, per Taiwan c'è il timore di perdere parte del suo peso strategico.",
+      "fonti": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Can AI companies become profitable?",
+      "testata": "Epoch AI, gennaio 2026",
+      "url": "https://epoch.ai/gradient-updates/can-ai-companies-become-profitable",
+      "perche_e_importante": "Il centro di ricerca Epoch AI prova a fare i conti di un modello di OpenAI dalla nascita alla sostituzione: margine lordo intorno al 30%, contro il 60-80% tipico del software, e un costo di sviluppo superiore al profitto lordo generato nei mesi di vita del modello. Spiega anche le vie d'uscita possibili: pubblicità, inferenza più economica, clienti aziendali fedeli. Conclude che la redditività è possibile ma non ancora dimostrata.",
+      "la_mia_lettura": "Aiuta a leggere la notizia sui ricavi di OpenAI con i numeri giusti. Il punto che trovo più utile è che i modelli invecchiano in pochi mesi: è come costruire un'infrastruttura che va rifatta continuamente, e chi la paga deve correre per incassare prima."
+    },
+    {
+      "titolo": "The future of OpenAI in 2026 as Sam Altman's AI ambitions collide with mounting losses",
+      "testata": "The Economist (ripreso da The Nightly), dicembre 2025",
+      "url": "https://thenightly.com.au/business/the-economist-the-future-of-openai-in-2026-as-sam-altmans-ai-ambitions-collide-with-mounting-losses-c-21156105",
+      "perche_e_importante": "Scritto un anno fa, descriveva il 2026 come l'anno decisivo per OpenAI: crescita fortissima degli utenti, ma perdite e impegni di spesa per la potenza di calcolo enormi rispetto ai ricavi, una concorrenza sempre più agguerrita e la necessità di trovare nuove fonti di guadagno, dalla pubblicità alle aziende.",
+      "la_mia_lettura": "Rileggerlo oggi è istruttivo: i ricavi sono cresciuti molto più di quanto si pensava allora, ma la domanda di fondo è la stessa. La crescita da sola non basta più a convincere gli investitori, e la quotazione costringerà OpenAI a mostrare i conti come qualsiasi altra azienda."
+    }
+  ],
+  "da_tenere_d_occhio": "Domenica 6 il Nasdaq avvia le contrattazioni notturne. Martedì 8 e mercoledì 9 la riunione della Fed, con un rialzo dei tassi atteso. Entro mercoledì 9 il rapporto trimestrale di Nvidia; lo stesso giorno i conti di Broadcom. L'11 dicembre la revisione annuale del Nasdaq 100 e la scadenza dei fondi al governo federale."
+}
