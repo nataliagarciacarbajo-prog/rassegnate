@@ -1,109 +1,97 @@
 {
-  "data": "2026-12-07",
-  "data_estesa": "lunedì 7 dicembre 2026",
-  "aggiornato_il": "2026-12-07T06:52:50+01:00",
+  "data": "2026-12-08",
+  "data_estesa": "martedì 8 dicembre 2026",
+  "aggiornato_il": "2026-12-08T06:51:03+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "LG Energy Solution ferma la produzione in tutto il mondo dopo un attacco informatico",
-      "riassunto": "Il produttore sudcoreano di batterie ha sospeso la produzione in tutti i suoi stabilimenti (Ochang in Corea, Polonia, Canada, Cina e Stati Uniti) dopo un attacco informatico rilevato nelle prime ore di domenica 6 dicembre. Secondo AP, LG CNS ha individuato un'intrusione nei sistemi di desktop virtuale usati dalle società del gruppo LG; finora non è confermata alcuna fuga di dati. Il ministero competente sta indagando, anche sull'ipotesi di un ransomware. LG Energy Solution fornisce batterie a Tesla e General Motors.",
-      "il_senso": "Un fornitore chiave delle auto elettriche fermo a livello globale ricorda il caso Jaguar Land Rover del 2025: il rischio informatico si propaga lungo tutta la filiera, fino ai clienti.",
+      "titolo": "Salta la fusione tra Tesla e SpaceX, Tesla perde oltre il 10%",
+      "riassunto": "Lunedì, prima dell'apertura, Tesla ha comunicato alla Sec che i comitati speciali delle due società non hanno trovato un accordo sui termini, \"tra le altre cose\" sulla valutazione. Le trattative, avviate a ottobre, sono chiuse. Tesla ha perso il 10,4% in Borsa e SpaceX il 2,9%. Venerdì le due aziende valevano insieme circa 3.400 miliardi di dollari. Secondo l'analista Dan Ives, Tesla avrebbe dovuto essere valutata oltre 475 dollari per azione perché l'accordo andasse in porto.",
+      "il_senso": "Una parte del prezzo di Tesla scommetteva probabilmente sulla fusione con SpaceX: senza accordo, il titolo torna a dipendere di più dalle auto, oggi poco redditizie (margine operativo del 3,5% negli ultimi quattro trimestri, secondo Electrek).",
       "fonti": [
         {
-          "nome": "Korea Times",
-          "url": "https://www.koreatimes.co.kr/business/tech-science/20261207/lg-energy-solution-suspends-global-production-operations-after-cyberattack"
+          "nome": "Al Jazeera (Reuters)",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
         },
         {
-          "nome": "AP via KCRA",
-          "url": "https://www.kcra.com/article/south-korea-lg-energy-solution-cyberattack/74625966"
+          "nome": "Electrek",
+          "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Il ministro della Giustizia Usa: nessuna prova di reati da parte di Nvidia o di Huang",
-      "riassunto": "Intervistato domenica a \"This Week\" di ABC, il procuratore generale Todd Blanche ha detto che il Dipartimento di Giustizia non ha \"assolutamente\" prove di reati commessi da Jensen Huang o da Nvidia. Ha però confermato che ci sono \"molteplici indagini\" su violazioni delle norme sull'export di chip. Ha definito Nvidia \"un buon cittadino d'impresa\", aggiungendo che \"potrebbe cambiare domani\". Megaspeed è sotto indagine, ma secondo Blanche Nvidia e Huang \"non sono i bersagli\".",
-      "il_senso": "Per gli investitori è un segnale distensivo dopo settimane di audizioni al Congresso, ma le indagini sul contrabbando di chip restano aperte.",
+      "titolo": "Nvidia cede il 5,7% e pesa su Wall Street",
+      "riassunto": "Lunedì Nvidia ha chiuso a 130,87 dollari (-5,7%), con volumi molto superiori alla media, mentre resta in sospeso la relazione trimestrale (10-Q), attesa entro il 9 dicembre, e prosegue l'indagine interna del consiglio su Jensen Huang. Citigroup ha abbassato il prezzo obiettivo da 240 a 190 dollari, confermando il giudizio d'acquisto. Il Nasdaq ha perso l'1,49%, l'S&P 500 l'1,02%; giù anche Micron (-6,7%) e Broadcom (-2,2%).",
+      "il_senso": "Nvidia pesa molto negli indici: i suoi problemi di governance diventano un problema di tutto il mercato, anche per chi investe in un semplice fondo indicizzato.",
       "fonti": [
         {
-          "nome": "ABC News",
-          "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+          "nome": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
+        },
+        {
+          "nome": "AP via ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Pubblicata la trascrizione dell'audizione di Huang alla Camera",
-      "riassunto": "La Camera ha diffuso le 253 pagine del colloquio a porte chiuse del 1° dicembre con il ceo di Nvidia. Secondo il conteggio di TNW, Huang ha risposto \"non ricordo\" 138 volte e \"non lo so\" 122 volte. Sul contrabbando di chip ha detto: \"Vedo le notizie. E non lo nego\". Ha indicato in oltre 2 miliardi di dollari le vendite a Megaspeed e ha confermato una commissione del 25% sulle vendite di H200 in Cina. Il 10 dicembre è prevista un'audizione riservata davanti alla commissione Intelligence.",
-      "il_senso": "Il fronte politico su Nvidia non si chiude: la trascrizione alimenta il dibattito sui controlli all'export proprio mentre l'azienda deve ancora depositare la sua relazione trimestrale.",
+      "titolo": "Microsoft, Nvidia, OpenAI e Notion si alleano per far dialogare gli agenti AI",
+      "riassunto": "Le quattro aziende hanno creato un gruppo di lavoro, \"Interoperable Context\", per rendere più semplice trasferire dati e contesto (file, istruzioni, memorie, competenze) tra agenti AI di aziende diverse. In una lettera pubblica invitano altri ad aderire e dicono che adotteranno gli standard già esistenti, come il protocollo MCP. Secondo SiliconANGLE, Anthropic, che ha sviluppato MCP, non fa parte del gruppo. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Chi scrive le regole su come gli agenti si scambiano dati potrebbe avere un vantaggio nel prossimo mercato del software: è una partita di standard, come in passato per il web o la telefonia mobile.",
       "fonti": [
         {
-          "nome": "CBS News",
-          "url": "https://www.cbsnews.com/news/jensen-huang-transcript-release/"
+          "nome": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
         },
         {
           "nome": "TNW",
-          "url": "https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall"
+          "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Asia in cautela dopo le vendite sui chip a Wall Street",
-      "riassunto": "Lunedì le Borse asiatiche hanno aperto la settimana in leggero calo: Nikkei -0,5% a 59.645,76, Kospi -0,1%, Hang Seng piatto, Shanghai -0,5%. Venerdì a Wall Street l'S&P 500 aveva perso l'1,5% e il Nasdaq il 2,4%, con vendite soprattutto sui titoli legati all'intelligenza artificiale. Il petrolio WTI è a 84,38 dollari e lo yen a 160,90 per dollaro.",
-      "il_senso": "I mercati restano prudenti sui titoli AI in vista di una settimana fitta: Fed, inflazione e conti di Broadcom.",
+      "titolo": "Meta controcorrente: sale con il lancio in Europa dell'agente Muse",
+      "riassunto": "In una giornata negativa per i titoli tecnologici, Meta è salita di circa il 3-4% dopo l'arrivo nell'App Store europeo della sua app Muse, un agente di intelligenza artificiale già disponibile negli Stati Uniti, in Canada e nel Regno Unito. Il servizio ha un piano gratuito e abbonamenti da 20 e 100 dollari al mese. Meta non ha diffuso dati su abbonati o ricavi.",
+      "il_senso": "Gli investitori premiano chi, oltre a spendere miliardi in AI, ha un prodotto da vendere: l'Europa, con le sue regole più severe, è un test importante.",
       "fonti": [
         {
-          "nome": "AP via News4JAX",
-          "url": "https://www.news4jax.com/business/2026/12/07/asian-shares-trade-mixed-as-caution-sets-in-over-ai-related-shares/"
+          "nome": "Yahoo Finance (GuruFocus)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-rise-3-11-180503188.html"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "SpaceX, domani scade il primo lock-up dopo la quotazione",
-      "riassunto": "Dopo la chiusura dell'8 dicembre fino a 797,6 milioni di azioni SpaceX diventano vendibili: circa il 6% del capitale post-quotazione, pari a circa 110 miliardi di dollari al prezzo di 137,92 dollari. Le oltre 6 miliardi di azioni di Elon Musk restano vincolate fino a giugno 2027.",
-      "il_senso": "La fine di un lock-up può pesare sul titolo se molti azionisti della prima ora decidono di incassare: è un primo test della domanda dopo l'IPO.",
+      "titolo": "Asia in recupero, export cinese in forte crescita",
+      "riassunto": "Martedì le Borse asiatiche sono per lo più salite dopo il calo di Wall Street: Nikkei +0,2% a 59.746,23, Kospi +0,9%, Hang Seng +0,5%, Shanghai +0,1%. Le esportazioni cinesi di novembre sono cresciute del 30,2% su base annua, mentre il Pil giapponese del terzo trimestre è stato rivisto a una contrazione dello 0,8% annualizzato. Il rendimento del Treasury decennale è al 5%.",
+      "il_senso": "La Cina continua a crescere grazie all'export mentre il Giappone rallenta: un equilibrio che pesa su commercio, valute e tensioni tra potenze.",
       "fonti": [
         {
-          "nome": "Motley Fool via Mitrade",
-          "url": "https://www.mitrade.com/insights/news/live-news/article-8-2295846-20261204"
-        }
-      ]
-    },
-    {
-      "posizione": 6,
-      "titolo": "Settimana fitta: Fed verso un rialzo dei tassi, poi Broadcom e inflazione",
-      "riassunto": "Mercoledì 9 dicembre la Fed annuncia la decisione sui tassi, con la prima conferenza stampa del presidente Kevin Warsh: i mercati prezzano con probabilità oltre il 90% un rialzo al 4,00-4,25%. Lo stesso giorno, dopo la chiusura, arrivano i conti di Broadcom e Adobe. Giovedì escono i prezzi al consumo di novembre, venerdì scadono i fondi del governo federale.",
-      "il_senso": "Un rialzo dei tassi renderebbe più caro il finanziamento degli investimenti in AI: Broadcom sarà il termometro della domanda di chip su misura.",
-      "fonti": [
-        {
-          "nome": "TradingKey",
-          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262336404-week-ahead-fed-decision-nov-cpi-broadcom-earnings-micron-buyback-spacex-lockup-tradingkey"
-        },
-        {
-          "nome": "Regards of Wallstreet",
-          "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+          "nome": "AP via ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "Ransomware Attacks on Manufacturers Surge as Supply Chain Risk Grows",
-      "testata": "SecurityWeek, 17 settembre 2026",
-      "url": "https://www.securityweek.com/ransomware-attacks-on-manufacturers-surge-as-supply-chain-risk-grows/",
-      "perche_e_importante": "Sulla base di un rapporto Black Kite, l'articolo conta 1.183 attacchi ransomware contro aziende manifatturiere nei primi sette mesi del 2026, il 40% in più dell'anno prima, con un aumento dell'85% in Europa (57 casi in Italia). Spiega perché l'industria è un bersaglio privilegiato: un fermo produttivo si propaga a fornitori e clienti, come nel caso Jaguar Land Rover, con oltre 5.000 aziende colpite e un impatto stimato di 1,9 miliardi di sterline.",
-      "la_mia_lettura": "Aiuta a leggere il caso LG Energy Solution non come un incidente isolato ma come parte di una tendenza. Utile anche per il dato italiano, spesso assente dalle cronache."
+      "titolo": "Tesla and SpaceX merger: can Musk defy the conglomerate discount?",
+      "testata": "The Irish Times, 24 ottobre 2026",
+      "url": "https://www.irishtimes.com/your-money/2026/10/24/tesla-and-spacex-merger-can-musk-defy-the-conglomerate-discount/",
+      "perche_e_importante": "Proinsias O'Mahony spiega lo \"sconto da conglomerato\", cioè la tendenza dei mercati a valutare un gruppo meno della somma delle sue parti. Mette in fila gli argomenti a favore della fusione (scambi di batterie e chip tra le due aziende, capitali più facili da spostare) e quelli contrari, a partire dal rebus su cosa comprerebbero davvero gli investitori.",
+      "la_mia_lettura": "Il fallimento delle trattative conferma il punto centrale: mettere insieme aziende così diverse crea problemi di prezzo prima ancora che industriali. Con Musk le regole della finanza valgono un po' meno, ma non smettono di valere."
     },
     {
-      "titolo": "The new cybersecurity imperative",
-      "testata": "London Business School, 1 dicembre 2025",
-      "url": "https://www.london.edu/think/the-new-cybersecurity-imperative",
-      "perche_e_importante": "S. Alex Yang usa l'attacco a Jaguar Land Rover per sostenere che la sicurezza informatica è un tema di operazioni e filiera, non solo di protezione dei dati. Mostra come anche un sistema informatico gestionale, e non solo gli impianti, possa fermare una fabbrica, e propone soluzioni concrete: segmentazione delle reti, procedure manuali di riserva, tutela dei piccoli fornitori.",
-      "la_mia_lettura": "La proposta più interessante è quella di trattare alcuni produttori come \"sistemicamente importanti\", come le banche, con stress test obbligatori. Un'idea che potrebbe tornare nel dibattito europeo."
+      "titolo": "The constellation of Musk",
+      "testata": "Organizations and Markets (Richard N. Langlois), 25 ottobre 2026",
+      "url": "https://organizationsandmarkets.substack.com/p/the-constellation-of-musk",
+      "perche_e_importante": "L'economista Richard Langlois propone di leggere l'impero di Musk non come un conglomerato classico ma come un \"gruppo d'affari\", simile a quelli asiatici: aziende con azionisti di minoranza, legate dal controllo di una sola persona. Musk controlla almeno l'80% dei voti di SpaceX, ma possiede circa un quinto di Tesla.",
+      "la_mia_lettura": "È una chiave utile per capire perché la fusione era così delicata: il vero nodo è la fiducia degli azionisti di minoranza che le scelte vadano a loro vantaggio, non solo a quello del fondatore."
     }
   ],
-  "da_tenere_d_occhio": "Martedì 8: conti di Lululemon; scade il lock-up di SpaceX dopo la chiusura. Mercoledì 9: decisione della Fed (20:00 ora italiana) e conferenza stampa di Warsh; conti di Broadcom e Adobe; atteso il 10-Q di Nvidia. Giovedì 10: inflazione Usa di novembre, conti di Costco, audizione riservata di Huang alla commissione Intelligence della Camera. Venerdì 11: scadono i fondi del governo federale; revisione del Nasdaq 100. Lunedì 14: conti di Oracle."
+  "da_tenere_d_occhio": "Oggi, martedì 8: inizia la riunione della Fed; conti di Lululemon; dopo la chiusura scade il lock-up di circa 800 milioni di azioni SpaceX. Mercoledì 9: decisione della Fed (20:00 ora italiana), con un rialzo dei tassi al 4,00-4,25% ampiamente atteso; conti di Broadcom e Adobe; scadenza per il 10-Q di Nvidia. Giovedì 10: inflazione Usa di novembre, conti di Costco, audizione riservata di Huang alla Camera. Venerdì 11: scadono i fondi del governo federale. Lunedì 14: conti di Oracle."
 }

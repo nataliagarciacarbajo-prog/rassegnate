@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-08",
+  "data_estesa": "martedì 8 dicembre 2026",
+  "aggiornato_il": "2026-12-08T06:51:03+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Salta la fusione tra Tesla e SpaceX, Tesla perde oltre il 10%",
+      "riassunto": "Lunedì, prima dell'apertura, Tesla ha comunicato alla Sec che i comitati speciali delle due società non hanno trovato un accordo sui termini, \"tra le altre cose\" sulla valutazione. Le trattative, avviate a ottobre, sono chiuse. Tesla ha perso il 10,4% in Borsa e SpaceX il 2,9%. Venerdì le due aziende valevano insieme circa 3.400 miliardi di dollari. Secondo l'analista Dan Ives, Tesla avrebbe dovuto essere valutata oltre 475 dollari per azione perché l'accordo andasse in porto.",
+      "il_senso": "Una parte del prezzo di Tesla scommetteva probabilmente sulla fusione con SpaceX: senza accordo, il titolo torna a dipendere di più dalle auto, oggi poco redditizie (margine operativo del 3,5% negli ultimi quattro trimestri, secondo Electrek).",
+      "fonti": [
+        {
+          "nome": "Al Jazeera (Reuters)",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
+        },
+        {
+          "nome": "Electrek",
+          "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Nvidia cede il 5,7% e pesa su Wall Street",
+      "riassunto": "Lunedì Nvidia ha chiuso a 130,87 dollari (-5,7%), con volumi molto superiori alla media, mentre resta in sospeso la relazione trimestrale (10-Q), attesa entro il 9 dicembre, e prosegue l'indagine interna del consiglio su Jensen Huang. Citigroup ha abbassato il prezzo obiettivo da 240 a 190 dollari, confermando il giudizio d'acquisto. Il Nasdaq ha perso l'1,49%, l'S&P 500 l'1,02%; giù anche Micron (-6,7%) e Broadcom (-2,2%).",
+      "il_senso": "Nvidia pesa molto negli indici: i suoi problemi di governance diventano un problema di tutto il mercato, anche per chi investe in un semplice fondo indicizzato.",
+      "fonti": [
+        {
+          "nome": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
+        },
+        {
+          "nome": "AP via ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Microsoft, Nvidia, OpenAI e Notion si alleano per far dialogare gli agenti AI",
+      "riassunto": "Le quattro aziende hanno creato un gruppo di lavoro, \"Interoperable Context\", per rendere più semplice trasferire dati e contesto (file, istruzioni, memorie, competenze) tra agenti AI di aziende diverse. In una lettera pubblica invitano altri ad aderire e dicono che adotteranno gli standard già esistenti, come il protocollo MCP. Secondo SiliconANGLE, Anthropic, che ha sviluppato MCP, non fa parte del gruppo. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Chi scrive le regole su come gli agenti si scambiano dati potrebbe avere un vantaggio nel prossimo mercato del software: è una partita di standard, come in passato per il web o la telefonia mobile.",
+      "fonti": [
+        {
+          "nome": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+        },
+        {
+          "nome": "TNW",
+          "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Meta controcorrente: sale con il lancio in Europa dell'agente Muse",
+      "riassunto": "In una giornata negativa per i titoli tecnologici, Meta è salita di circa il 3-4% dopo l'arrivo nell'App Store europeo della sua app Muse, un agente di intelligenza artificiale già disponibile negli Stati Uniti, in Canada e nel Regno Unito. Il servizio ha un piano gratuito e abbonamenti da 20 e 100 dollari al mese. Meta non ha diffuso dati su abbonati o ricavi.",
+      "il_senso": "Gli investitori premiano chi, oltre a spendere miliardi in AI, ha un prodotto da vendere: l'Europa, con le sue regole più severe, è un test importante.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance (GuruFocus)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-rise-3-11-180503188.html"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Asia in recupero, export cinese in forte crescita",
+      "riassunto": "Martedì le Borse asiatiche sono per lo più salite dopo il calo di Wall Street: Nikkei +0,2% a 59.746,23, Kospi +0,9%, Hang Seng +0,5%, Shanghai +0,1%. Le esportazioni cinesi di novembre sono cresciute del 30,2% su base annua, mentre il Pil giapponese del terzo trimestre è stato rivisto a una contrazione dello 0,8% annualizzato. Il rendimento del Treasury decennale è al 5%.",
+      "il_senso": "La Cina continua a crescere grazie all'export mentre il Giappone rallenta: un equilibrio che pesa su commercio, valute e tensioni tra potenze.",
+      "fonti": [
+        {
+          "nome": "AP via ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Tesla and SpaceX merger: can Musk defy the conglomerate discount?",
+      "testata": "The Irish Times, 24 ottobre 2026",
+      "url": "https://www.irishtimes.com/your-money/2026/10/24/tesla-and-spacex-merger-can-musk-defy-the-conglomerate-discount/",
+      "perche_e_importante": "Proinsias O'Mahony spiega lo \"sconto da conglomerato\", cioè la tendenza dei mercati a valutare un gruppo meno della somma delle sue parti. Mette in fila gli argomenti a favore della fusione (scambi di batterie e chip tra le due aziende, capitali più facili da spostare) e quelli contrari, a partire dal rebus su cosa comprerebbero davvero gli investitori.",
+      "la_mia_lettura": "Il fallimento delle trattative conferma il punto centrale: mettere insieme aziende così diverse crea problemi di prezzo prima ancora che industriali. Con Musk le regole della finanza valgono un po' meno, ma non smettono di valere."
+    },
+    {
+      "titolo": "The constellation of Musk",
+      "testata": "Organizations and Markets (Richard N. Langlois), 25 ottobre 2026",
+      "url": "https://organizationsandmarkets.substack.com/p/the-constellation-of-musk",
+      "perche_e_importante": "L'economista Richard Langlois propone di leggere l'impero di Musk non come un conglomerato classico ma come un \"gruppo d'affari\", simile a quelli asiatici: aziende con azionisti di minoranza, legate dal controllo di una sola persona. Musk controlla almeno l'80% dei voti di SpaceX, ma possiede circa un quinto di Tesla.",
+      "la_mia_lettura": "È una chiave utile per capire perché la fusione era così delicata: il vero nodo è la fiducia degli azionisti di minoranza che le scelte vadano a loro vantaggio, non solo a quello del fondatore."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, martedì 8: inizia la riunione della Fed; conti di Lululemon; dopo la chiusura scade il lock-up di circa 800 milioni di azioni SpaceX. Mercoledì 9: decisione della Fed (20:00 ora italiana), con un rialzo dei tassi al 4,00-4,25% ampiamente atteso; conti di Broadcom e Adobe; scadenza per il 10-Q di Nvidia. Giovedì 10: inflazione Usa di novembre, conti di Costco, audizione riservata di Huang alla Camera. Venerdì 11: scadono i fondi del governo federale. Lunedì 14: conti di Oracle."
+}
