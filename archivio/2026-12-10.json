@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-10",
+  "data_estesa": "giovedì 10 dicembre 2026",
+  "aggiornato_il": "2026-12-10T06:50:38+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "La Fed alza i tassi al 4,00-4,25% e prevede altri due rialzi nel 2027",
+      "riassunto": "Mercoledì la Federal Reserve ha alzato i tassi di un quarto di punto, all'unanimità (12 voti a 0): è il secondo rialzo dell'autunno. \"L'inflazione resta elevata\", si legge nel comunicato; l'indice dei prezzi Pce \"core\" è al 3,3%, il livello più alto da tre anni. Le proiezioni indicano tassi al 4,6% a fine 2027. Il presidente Kevin Warsh ha parlato di \"determinazione\" sulla stabilità dei prezzi. Wall Street, scesa di quasi l'1% dopo l'annuncio, ha chiuso piatta.",
+      "il_senso": "Il denaro resta caro più a lungo del previsto: per famiglie e imprese significa mutui e prestiti più costosi, per le big tech finanziare i data center costa di più.",
+      "fonti": [
+        {
+          "nome": "HNGN",
+          "url": "https://www.hngn.com/articles/274092/20261209/fed-raises-rates-again-signals-two-more-hikes-next-year.htm"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Broadcom batte le attese: ricavi da chip AI più che triplicati",
+      "riassunto": "Nel quarto trimestre fiscale Broadcom ha registrato ricavi per 35,4 miliardi di dollari (+97% su base annua), sopra le attese di 34,9 miliardi. I ricavi dai semiconduttori per l'intelligenza artificiale sono saliti a 22,3 miliardi (+245%). Per il trimestre in corso prevede ricavi per circa 38,7 miliardi, contro i 37 attesi dagli analisti, e 26 miliardi dai chip AI. Ha alzato il dividendo dell'11% e annunciato riacquisti di azioni fino a 20 miliardi. Il titolo è salito di quasi il 3% dopo la chiusura.",
+      "il_senso": "La domanda di chip su misura per l'AI, progettati per Google e altri giganti, sta crescendo molto in fretta: un'alternativa che potrebbe ridurre il peso di Nvidia.",
+      "fonti": [
+        {
+          "nome": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Nvidia deposita la relazione trimestrale: più rischi, possibili multe sull'export",
+      "riassunto": "Nvidia ha depositato mercoledì la relazione trimestrale (10-Q) che aveva rinviato. Non ci sono correzioni dei conti, ma i fattori di rischio passano da 3 a 11. L'azienda scrive che eventuali multe legate al rispetto delle regole sull'export sono \"ragionevolmente possibili\" e \"potrebbero essere rilevanti\", e segnala cause collettive degli azionisti. Secondo CNBC, nel documento si legge che Sec, Dipartimento di Giustizia e Commercio indagano su vicende legate a Megaspeed. Il titolo ha chiuso in rialzo di circa il 2%.",
+      "il_senso": "Il mercato si è tolto un dubbio, quello di conti da rifare, ma il documento mette nero su bianco quanto i problemi legali e politici possano pesare sull'azienda simbolo dell'AI.",
+      "fonti": [
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+        },
+        {
+          "nome": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Adobe supera le stime ma delude sulle previsioni: -6% dopo la chiusura",
+      "riassunto": "Adobe ha chiuso l'anno fiscale con ricavi record di 26,64 miliardi di dollari (+12%) e un quarto trimestre sopra le attese (6,87 miliardi). Ma per il 2027 prevede ricavi tra 27,9 e 28,1 miliardi, sotto i 29 miliardi stimati dagli analisti. Il titolo, già in calo del 5,7% durante la seduta, ha perso oltre il 6,5% negli scambi serali. Sono i primi conti del nuovo ceo Anil Chakravarthy.",
+      "il_senso": "Una parte del mercato teme che gli strumenti di AI generativa rendano meno indispensabili i software creativi a pagamento: crescere non basta più, bisogna dimostrare di non essere sostituibili.",
+      "fonti": [
+        {
+          "nome": "Investing.com via Yahoo Finance",
+          "url": "https://sg.finance.yahoo.com/news/adobe-shares-fall-q4-beat-214330708.html"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Asia in rialzo dopo la Fed, Seul +2% con i chip",
+      "riassunto": "Giovedì le Borse asiatiche sono salite: Nikkei +0,9% a 59.874,40, Kospi +2% a 5.365,20 con SK Hynix +4% e Samsung +3%, Shanghai +1,1%, Taiwan +0,8%, Hang Seng piatto. L'autorità monetaria di Hong Kong ha alzato il tasso di riferimento al 4,50%, seguendo la Fed. Intanto i future sui listini americani segnano un calo intorno all'1%.",
+      "il_senso": "La decisione della Fed si trasmette subito al resto del mondo: chi aggancia la propria moneta al dollaro, come Hong Kong, deve alzare i tassi anche se l'economia locale non lo richiede.",
+      "fonti": [
+        {
+          "nome": "AP via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+        },
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Wall Street's AI Debt Machine Is Starting to Choke on Supply",
+      "testata": "Bloomberg (via Yahoo Finance), 28 ottobre 2026",
+      "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-ai-debt-machine-103000166.html",
+      "perche_e_importante": "Sulla base di colloqui con oltre 30 banchieri e gestori, l'articolo racconta come raccogliere soldi per i data center sia diventato molto più difficile in pochi mesi. Almeno 18 finanziamenti del settore pagano interessi a due cifre, e il rendimento medio dei bond delle aziende tech è salito di circa 1,4 punti in un anno. Spiega bene il ruolo del debito nel boom dell'AI.",
+      "la_mia_lettura": "Con la Fed che promette altri rialzi, questo articolo diventa ancora più attuale. Il boom dell'AI non si regge solo sui profitti delle big tech, ma anche su una montagna di prestiti: il punto debole potrebbero essere i progetti più piccoli e indebitati."
+    },
+    {
+      "titolo": "AI Boom Faces a Higher-Yield Roadblock",
+      "testata": "Morgan Stanley, Thoughts on the Market, 16 ottobre 2026",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/credit-markets-ai-boom-financing-carolyn-campbell",
+      "perche_e_importante": "In questo breve episodio (con trascrizione) la strategist Carolyn Campbell spiega come i rendimenti delle obbligazioni legate ai data center siano passati da meno del 5% a circa il 7% nel 2026, e che le emissioni diventano molto più difficili quando il costo del debito si avvicina all'8%. Dà anche numeri utili sulla crescita prevista della potenza elettrica dei data center americani.",
+      "la_mia_lettura": "Mostra in modo concreto il legame tra tassi e AI: ogni punto percentuale in più rende meno conveniente costruire. È una chiave per capire se il ritmo degli investimenti potrà rallentare nel 2027."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, giovedì 10: inflazione Usa di novembre (14:30 ora italiana); conti di Costco; audizione riservata di Jensen Huang alla commissione Intelligence della Camera. Venerdì 11: scadono i fondi del governo federale; revisione annuale del Nasdaq 100. Lunedì 14: conti di Oracle. Venerdì 18: attesa decisione della Banca del Giappone, con un rialzo all'1,5% previsto da tutti gli economisti sentiti da Reuters."
+}
