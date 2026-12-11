@@ -1,0 +1,125 @@
+{
+  "data": "2026-12-11",
+  "data_estesa": "venerdì 11 dicembre 2026",
+  "aggiornato_il": "2026-12-11T06:51:16+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Wall Street crolla: S&P 500 -2,9%, il Dow perde quasi 1.600 punti",
+      "riassunto": "Giovedì l'S&P 500 ha chiuso a 7.046,57 (-2,9%), il Dow Jones a 49.148,59 (-3,1%) e il Nasdaq a 23.334,34 (-3%). Quasi il 95% dei titoli dell'S&P 500 ha chiuso in calo e l'indice è ora del 9,9% sotto il suo massimo storico. A pesare sono stati i prezzi al consumo di novembre, saliti del 3,7% su base annua, in linea con le attese, che hanno confermato i timori di nuovi rialzi dei tassi dopo quello di mercoledì. Nvidia ha perso il 5,5%, Broadcom ha guadagnato il 2%.",
+      "il_senso": "Con l'inflazione ancora alta e la Fed pronta a stringere ancora, i mercati smettono di sperare in un 2027 di denaro più facile: a soffrire sono soprattutto i titoli che valgono per le promesse di crescita futura.",
+      "fonti": [
+        {
+          "nome": "AP via Yahoo Finance",
+          "url": "https://uk.finance.yahoo.com/news/major-us-stock-indexes-fared-214633896.html"
+        },
+        {
+          "nome": "AP via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Nscale ferma i lavori al data center da 45 miliardi per Anthropic",
+      "riassunto": "Nscale, società sostenuta da Nvidia, ha avviato una \"riduzione graduale\" dei lavori al Monarch Compute Campus in West Virginia, che sta costruendo per Anthropic, perché il finanziamento completo \"non è ancora garantito\". Conta di chiuderlo nel primo trimestre 2027. Anthropic si è impegnata a spendere 45 miliardi di dollari in sei anni e, secondo Bloomberg, può recedere se la capacità arriva in ritardo. Nscale ha anche rinunciato all'acquisto di Anyscale (1,65 miliardi) e rinviato la quotazione. In Borsa Caterpillar è scesa di oltre il 6%. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "È uno dei segnali più concreti che il denaro per costruire l'infrastruttura dell'AI non è più illimitato: i tassi alti tendono a colpire prima gli operatori più indebitati.",
+      "fonti": [
+        {
+          "nome": "TNW",
+          "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+        },
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Asia a picco: Seul -4,3%, Taiwan -5,1%, Tokyo -3%",
+      "riassunto": "Venerdì le Borse asiatiche hanno seguito il crollo di Wall Street: Nikkei -3% a 58.020,32, Kospi -4,3% a 5.120,72, con SK Hynix oltre il -7% e Samsung intorno al -5%; Taiwan -5,1%, Hang Seng -1,2%, Shanghai -1%, Sydney -2,3%. A Seul è scattato il meccanismo che sospende temporaneamente alcuni ordini automatici. Petrolio in calo, con il Brent a 88,33 dollari, e bitcoin sotto i 47.000.",
+      "il_senso": "Le Borse di Corea e Taiwan dipendono molto dai chip per l'AI: quando gli investitori dubitano del boom, sono tra le prime a pagare.",
+      "fonti": [
+        {
+          "nome": "AP via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+        },
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Huang tre ore davanti alla commissione Intelligence, critiche bipartisan",
+      "riassunto": "Giovedì il ceo di Nvidia Jensen Huang ha sostenuto un colloquio riservato di circa tre ore con la commissione Intelligence della Camera, sui chip finiti in Cina. Secondo investingLive, parlamentari di entrambi i partiti sono rimasti critici dopo l'audizione. Nvidia ha perso il 5,5% nella seduta.",
+      "il_senso": "La vicenda resta aperta su più fronti, politico, giudiziario e di governance: per gli investitori è un'incertezza che pesa su uno dei titoli più importanti dell'AI.",
+      "fonti": [
+        {
+          "nome": "AP via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+        },
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "TSMC, ricavi di novembre +63,5%",
+      "riassunto": "TSMC ha comunicato ricavi di novembre per circa 561,9 miliardi di dollari taiwanesi, in calo del 4,3% rispetto a ottobre ma in crescita del 63,5% su base annua. Da gennaio a novembre i ricavi totali sono stati di 5.047 miliardi di dollari taiwanesi, il 45,3% in più dello stesso periodo del 2025.",
+      "il_senso": "Mentre la Borsa dubita del boom dell'AI, chi produce fisicamente i chip continua a vendere a ritmi record: per ora la domanda reale tiene.",
+      "fonti": [
+        {
+          "nome": "TSMC",
+          "url": "https://pr.tsmc.com/english/news/3361"
+        }
+      ]
+    },
+    {
+      "posizione": 6,
+      "titolo": "Samsung compra l'americana Modexus per 14,5 miliardi",
+      "riassunto": "Samsung Electronics acquisirà il 100% di Modexus Solutions, azienda statunitense di sistemi di raffreddamento per data center, per circa 14,5 miliardi di dollari. Modexus ha 29 stabilimenti in 10 Paesi e lavora soprattutto con i grandi gruppi cloud nordamericani. La chiusura è prevista a metà 2027, dopo il via libera degli azionisti e delle autorità.",
+      "il_senso": "Il raffreddamento è uno dei colli di bottiglia dei data center per l'AI: Samsung punta a guadagnare anche su questo, oltre che sulle memorie.",
+      "fonti": [
+        {
+          "nome": "Samsung Newsroom",
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+        }
+      ]
+    },
+    {
+      "posizione": 7,
+      "titolo": "Time sceglie Dario Amodei come Persona dell'anno",
+      "riassunto": "Il settimanale Time ha nominato Dario Amodei, 43 anni, cofondatore e ceo di Anthropic, Persona dell'anno 2026, definendolo \"l'autore di questo momento vertiginoso\". Anthropic si è quotata al Nasdaq il 19 novembre a 111,50 dollari per azione. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "La scelta riflette quanto l'intelligenza artificiale, e il dibattito sui suoi rischi, sia diventata il tema dell'anno, anche fuori dal mondo tecnologico.",
+      "fonti": [
+        {
+          "nome": "ABC News",
+          "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "A Primer on Neoclouds",
+      "testata": "Michael Burnett (Substack), 18 ottobre 2026",
+      "url": "https://michaelburnett3.substack.com/p/a-primer-on-neoclouds",
+      "perche_e_importante": "Una guida chiara alle \"neocloud\", le aziende che affittano potenza di calcolo per l'AI come CoreWeave, Nebius e Nscale. Spiega i loro conti: margini operativi sottili, interessi pesanti, investimenti pari a circa tre volte i ricavi annui. Cita anche la previsione di Gartner secondo cui oltre l'80% di queste aziende non sarà più indipendente entro il 2030.",
+      "la_mia_lettura": "Il caso Nscale di questa settimana ne è un'illustrazione quasi perfetta. Le neocloud sono l'anello dove il boom dell'AI incontra il debito: se si inceppano, il contraccolpo arriva fino ai produttori di chip."
+    },
+    {
+      "titolo": "The GPU-for-Rent Economy: Inside the Neocloud Gold Rush",
+      "testata": "Inside the Datacenter, 20 agosto 2026",
+      "url": "https://insidethedatacenter.com/articles/neocloud-economy/",
+      "perche_e_importante": "L'articolo racconta la crescita del mercato dell'affitto di chip per l'AI, con ricavi superiori a 25 miliardi di dollari nel 2025 secondo Synergy Research, e i grandi contratti con Microsoft. Mette in luce anche il calo del prezzo di noleggio dei chip e il dibattito su quanto a lungo restino davvero redditizi.",
+      "la_mia_lettura": "La frase chiave è che i chip durano sei anni, ma il loro picco di guadagno forse non ne dura tre. Se ha ragione, molti bilanci del settore sono più fragili di quanto sembrino."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, venerdì 11: scadono i fondi del governo federale; revisione annuale del Nasdaq 100. Lunedì 14: conti di Oracle. Venerdì 18: decisione della Banca del Giappone, dove è atteso un rialzo dei tassi all'1,5%. Lunedì 21: Anthropic entra nel Nasdaq 100."
+}

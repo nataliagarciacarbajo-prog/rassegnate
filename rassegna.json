@@ -1,97 +1,125 @@
 {
-  "data": "2026-12-10",
-  "data_estesa": "giovedì 10 dicembre 2026",
-  "aggiornato_il": "2026-12-10T06:50:38+01:00",
+  "data": "2026-12-11",
+  "data_estesa": "venerdì 11 dicembre 2026",
+  "aggiornato_il": "2026-12-11T06:51:16+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "La Fed alza i tassi al 4,00-4,25% e prevede altri due rialzi nel 2027",
-      "riassunto": "Mercoledì la Federal Reserve ha alzato i tassi di un quarto di punto, all'unanimità (12 voti a 0): è il secondo rialzo dell'autunno. \"L'inflazione resta elevata\", si legge nel comunicato; l'indice dei prezzi Pce \"core\" è al 3,3%, il livello più alto da tre anni. Le proiezioni indicano tassi al 4,6% a fine 2027. Il presidente Kevin Warsh ha parlato di \"determinazione\" sulla stabilità dei prezzi. Wall Street, scesa di quasi l'1% dopo l'annuncio, ha chiuso piatta.",
-      "il_senso": "Il denaro resta caro più a lungo del previsto: per famiglie e imprese significa mutui e prestiti più costosi, per le big tech finanziare i data center costa di più.",
+      "titolo": "Wall Street crolla: S&P 500 -2,9%, il Dow perde quasi 1.600 punti",
+      "riassunto": "Giovedì l'S&P 500 ha chiuso a 7.046,57 (-2,9%), il Dow Jones a 49.148,59 (-3,1%) e il Nasdaq a 23.334,34 (-3%). Quasi il 95% dei titoli dell'S&P 500 ha chiuso in calo e l'indice è ora del 9,9% sotto il suo massimo storico. A pesare sono stati i prezzi al consumo di novembre, saliti del 3,7% su base annua, in linea con le attese, che hanno confermato i timori di nuovi rialzi dei tassi dopo quello di mercoledì. Nvidia ha perso il 5,5%, Broadcom ha guadagnato il 2%.",
+      "il_senso": "Con l'inflazione ancora alta e la Fed pronta a stringere ancora, i mercati smettono di sperare in un 2027 di denaro più facile: a soffrire sono soprattutto i titoli che valgono per le promesse di crescita futura.",
       "fonti": [
         {
-          "nome": "HNGN",
-          "url": "https://www.hngn.com/articles/274092/20261209/fed-raises-rates-again-signals-two-more-hikes-next-year.htm"
+          "nome": "AP via Yahoo Finance",
+          "url": "https://uk.finance.yahoo.com/news/major-us-stock-indexes-fared-214633896.html"
         },
         {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+          "nome": "AP via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Broadcom batte le attese: ricavi da chip AI più che triplicati",
-      "riassunto": "Nel quarto trimestre fiscale Broadcom ha registrato ricavi per 35,4 miliardi di dollari (+97% su base annua), sopra le attese di 34,9 miliardi. I ricavi dai semiconduttori per l'intelligenza artificiale sono saliti a 22,3 miliardi (+245%). Per il trimestre in corso prevede ricavi per circa 38,7 miliardi, contro i 37 attesi dagli analisti, e 26 miliardi dai chip AI. Ha alzato il dividendo dell'11% e annunciato riacquisti di azioni fino a 20 miliardi. Il titolo è salito di quasi il 3% dopo la chiusura.",
-      "il_senso": "La domanda di chip su misura per l'AI, progettati per Google e altri giganti, sta crescendo molto in fretta: un'alternativa che potrebbe ridurre il peso di Nvidia.",
+      "titolo": "Nscale ferma i lavori al data center da 45 miliardi per Anthropic",
+      "riassunto": "Nscale, società sostenuta da Nvidia, ha avviato una \"riduzione graduale\" dei lavori al Monarch Compute Campus in West Virginia, che sta costruendo per Anthropic, perché il finanziamento completo \"non è ancora garantito\". Conta di chiuderlo nel primo trimestre 2027. Anthropic si è impegnata a spendere 45 miliardi di dollari in sei anni e, secondo Bloomberg, può recedere se la capacità arriva in ritardo. Nscale ha anche rinunciato all'acquisto di Anyscale (1,65 miliardi) e rinviato la quotazione. In Borsa Caterpillar è scesa di oltre il 6%. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "È uno dei segnali più concreti che il denaro per costruire l'infrastruttura dell'AI non è più illimitato: i tassi alti tendono a colpire prima gli operatori più indebitati.",
       "fonti": [
         {
-          "nome": "Investing.com via Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+          "nome": "TNW",
+          "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+        },
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Nvidia deposita la relazione trimestrale: più rischi, possibili multe sull'export",
-      "riassunto": "Nvidia ha depositato mercoledì la relazione trimestrale (10-Q) che aveva rinviato. Non ci sono correzioni dei conti, ma i fattori di rischio passano da 3 a 11. L'azienda scrive che eventuali multe legate al rispetto delle regole sull'export sono \"ragionevolmente possibili\" e \"potrebbero essere rilevanti\", e segnala cause collettive degli azionisti. Secondo CNBC, nel documento si legge che Sec, Dipartimento di Giustizia e Commercio indagano su vicende legate a Megaspeed. Il titolo ha chiuso in rialzo di circa il 2%.",
-      "il_senso": "Il mercato si è tolto un dubbio, quello di conti da rifare, ma il documento mette nero su bianco quanto i problemi legali e politici possano pesare sull'azienda simbolo dell'AI.",
+      "titolo": "Asia a picco: Seul -4,3%, Taiwan -5,1%, Tokyo -3%",
+      "riassunto": "Venerdì le Borse asiatiche hanno seguito il crollo di Wall Street: Nikkei -3% a 58.020,32, Kospi -4,3% a 5.120,72, con SK Hynix oltre il -7% e Samsung intorno al -5%; Taiwan -5,1%, Hang Seng -1,2%, Shanghai -1%, Sydney -2,3%. A Seul è scattato il meccanismo che sospende temporaneamente alcuni ordini automatici. Petrolio in calo, con il Brent a 88,33 dollari, e bitcoin sotto i 47.000.",
+      "il_senso": "Le Borse di Corea e Taiwan dipendono molto dai chip per l'AI: quando gli investitori dubitano del boom, sono tra le prime a pagare.",
       "fonti": [
         {
-          "nome": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+          "nome": "AP via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
         },
         {
-          "nome": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+          "nome": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Adobe supera le stime ma delude sulle previsioni: -6% dopo la chiusura",
-      "riassunto": "Adobe ha chiuso l'anno fiscale con ricavi record di 26,64 miliardi di dollari (+12%) e un quarto trimestre sopra le attese (6,87 miliardi). Ma per il 2027 prevede ricavi tra 27,9 e 28,1 miliardi, sotto i 29 miliardi stimati dagli analisti. Il titolo, già in calo del 5,7% durante la seduta, ha perso oltre il 6,5% negli scambi serali. Sono i primi conti del nuovo ceo Anil Chakravarthy.",
-      "il_senso": "Una parte del mercato teme che gli strumenti di AI generativa rendano meno indispensabili i software creativi a pagamento: crescere non basta più, bisogna dimostrare di non essere sostituibili.",
+      "titolo": "Huang tre ore davanti alla commissione Intelligence, critiche bipartisan",
+      "riassunto": "Giovedì il ceo di Nvidia Jensen Huang ha sostenuto un colloquio riservato di circa tre ore con la commissione Intelligence della Camera, sui chip finiti in Cina. Secondo investingLive, parlamentari di entrambi i partiti sono rimasti critici dopo l'audizione. Nvidia ha perso il 5,5% nella seduta.",
+      "il_senso": "La vicenda resta aperta su più fronti, politico, giudiziario e di governance: per gli investitori è un'incertezza che pesa su uno dei titoli più importanti dell'AI.",
       "fonti": [
         {
-          "nome": "Investing.com via Yahoo Finance",
-          "url": "https://sg.finance.yahoo.com/news/adobe-shares-fall-q4-beat-214330708.html"
+          "nome": "AP via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+        },
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Asia in rialzo dopo la Fed, Seul +2% con i chip",
-      "riassunto": "Giovedì le Borse asiatiche sono salite: Nikkei +0,9% a 59.874,40, Kospi +2% a 5.365,20 con SK Hynix +4% e Samsung +3%, Shanghai +1,1%, Taiwan +0,8%, Hang Seng piatto. L'autorità monetaria di Hong Kong ha alzato il tasso di riferimento al 4,50%, seguendo la Fed. Intanto i future sui listini americani segnano un calo intorno all'1%.",
-      "il_senso": "La decisione della Fed si trasmette subito al resto del mondo: chi aggancia la propria moneta al dollaro, come Hong Kong, deve alzare i tassi anche se l'economia locale non lo richiede.",
+      "titolo": "TSMC, ricavi di novembre +63,5%",
+      "riassunto": "TSMC ha comunicato ricavi di novembre per circa 561,9 miliardi di dollari taiwanesi, in calo del 4,3% rispetto a ottobre ma in crescita del 63,5% su base annua. Da gennaio a novembre i ricavi totali sono stati di 5.047 miliardi di dollari taiwanesi, il 45,3% in più dello stesso periodo del 2025.",
+      "il_senso": "Mentre la Borsa dubita del boom dell'AI, chi produce fisicamente i chip continua a vendere a ritmi record: per ora la domanda reale tiene.",
       "fonti": [
         {
-          "nome": "AP via News4JAX",
-          "url": "https://www.news4jax.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
-        },
+          "nome": "TSMC",
+          "url": "https://pr.tsmc.com/english/news/3361"
+        }
+      ]
+    },
+    {
+      "posizione": 6,
+      "titolo": "Samsung compra l'americana Modexus per 14,5 miliardi",
+      "riassunto": "Samsung Electronics acquisirà il 100% di Modexus Solutions, azienda statunitense di sistemi di raffreddamento per data center, per circa 14,5 miliardi di dollari. Modexus ha 29 stabilimenti in 10 Paesi e lavora soprattutto con i grandi gruppi cloud nordamericani. La chiusura è prevista a metà 2027, dopo il via libera degli azionisti e delle autorità.",
+      "il_senso": "Il raffreddamento è uno dei colli di bottiglia dei data center per l'AI: Samsung punta a guadagnare anche su questo, oltre che sulle memorie.",
+      "fonti": [
         {
-          "nome": "investingLive",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/"
+          "nome": "Samsung Newsroom",
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+        }
+      ]
+    },
+    {
+      "posizione": 7,
+      "titolo": "Time sceglie Dario Amodei come Persona dell'anno",
+      "riassunto": "Il settimanale Time ha nominato Dario Amodei, 43 anni, cofondatore e ceo di Anthropic, Persona dell'anno 2026, definendolo \"l'autore di questo momento vertiginoso\". Anthropic si è quotata al Nasdaq il 19 novembre a 111,50 dollari per azione. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "La scelta riflette quanto l'intelligenza artificiale, e il dibattito sui suoi rischi, sia diventata il tema dell'anno, anche fuori dal mondo tecnologico.",
+      "fonti": [
+        {
+          "nome": "ABC News",
+          "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "Wall Street's AI Debt Machine Is Starting to Choke on Supply",
-      "testata": "Bloomberg (via Yahoo Finance), 28 ottobre 2026",
-      "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-ai-debt-machine-103000166.html",
-      "perche_e_importante": "Sulla base di colloqui con oltre 30 banchieri e gestori, l'articolo racconta come raccogliere soldi per i data center sia diventato molto più difficile in pochi mesi. Almeno 18 finanziamenti del settore pagano interessi a due cifre, e il rendimento medio dei bond delle aziende tech è salito di circa 1,4 punti in un anno. Spiega bene il ruolo del debito nel boom dell'AI.",
-      "la_mia_lettura": "Con la Fed che promette altri rialzi, questo articolo diventa ancora più attuale. Il boom dell'AI non si regge solo sui profitti delle big tech, ma anche su una montagna di prestiti: il punto debole potrebbero essere i progetti più piccoli e indebitati."
+      "titolo": "A Primer on Neoclouds",
+      "testata": "Michael Burnett (Substack), 18 ottobre 2026",
+      "url": "https://michaelburnett3.substack.com/p/a-primer-on-neoclouds",
+      "perche_e_importante": "Una guida chiara alle \"neocloud\", le aziende che affittano potenza di calcolo per l'AI come CoreWeave, Nebius e Nscale. Spiega i loro conti: margini operativi sottili, interessi pesanti, investimenti pari a circa tre volte i ricavi annui. Cita anche la previsione di Gartner secondo cui oltre l'80% di queste aziende non sarà più indipendente entro il 2030.",
+      "la_mia_lettura": "Il caso Nscale di questa settimana ne è un'illustrazione quasi perfetta. Le neocloud sono l'anello dove il boom dell'AI incontra il debito: se si inceppano, il contraccolpo arriva fino ai produttori di chip."
     },
     {
-      "titolo": "AI Boom Faces a Higher-Yield Roadblock",
-      "testata": "Morgan Stanley, Thoughts on the Market, 16 ottobre 2026",
-      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/credit-markets-ai-boom-financing-carolyn-campbell",
-      "perche_e_importante": "In questo breve episodio (con trascrizione) la strategist Carolyn Campbell spiega come i rendimenti delle obbligazioni legate ai data center siano passati da meno del 5% a circa il 7% nel 2026, e che le emissioni diventano molto più difficili quando il costo del debito si avvicina all'8%. Dà anche numeri utili sulla crescita prevista della potenza elettrica dei data center americani.",
-      "la_mia_lettura": "Mostra in modo concreto il legame tra tassi e AI: ogni punto percentuale in più rende meno conveniente costruire. È una chiave per capire se il ritmo degli investimenti potrà rallentare nel 2027."
+      "titolo": "The GPU-for-Rent Economy: Inside the Neocloud Gold Rush",
+      "testata": "Inside the Datacenter, 20 agosto 2026",
+      "url": "https://insidethedatacenter.com/articles/neocloud-economy/",
+      "perche_e_importante": "L'articolo racconta la crescita del mercato dell'affitto di chip per l'AI, con ricavi superiori a 25 miliardi di dollari nel 2025 secondo Synergy Research, e i grandi contratti con Microsoft. Mette in luce anche il calo del prezzo di noleggio dei chip e il dibattito su quanto a lungo restino davvero redditizi.",
+      "la_mia_lettura": "La frase chiave è che i chip durano sei anni, ma il loro picco di guadagno forse non ne dura tre. Se ha ragione, molti bilanci del settore sono più fragili di quanto sembrino."
     }
   ],
-  "da_tenere_d_occhio": "Oggi, giovedì 10: inflazione Usa di novembre (14:30 ora italiana); conti di Costco; audizione riservata di Jensen Huang alla commissione Intelligence della Camera. Venerdì 11: scadono i fondi del governo federale; revisione annuale del Nasdaq 100. Lunedì 14: conti di Oracle. Venerdì 18: attesa decisione della Banca del Giappone, con un rialzo all'1,5% previsto da tutti gli economisti sentiti da Reuters."
+  "da_tenere_d_occhio": "Oggi, venerdì 11: scadono i fondi del governo federale; revisione annuale del Nasdaq 100. Lunedì 14: conti di Oracle. Venerdì 18: decisione della Banca del Giappone, dove è atteso un rialzo dei tassi all'1,5%. Lunedì 21: Anthropic entra nel Nasdaq 100."
 }
