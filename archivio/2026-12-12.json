@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-12",
+  "data_estesa": "sabato 12 dicembre 2026",
+  "aggiornato_il": "2026-12-12T06:51:54+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Nvidia affitterà i suoi sistemi AI invece di venderli, per fermare il contrabbando",
+      "riassunto": "Nella dichiarazione preparata per l'audizione riservata alla commissione Intelligence della Camera, Jensen Huang ha annunciato che Nvidia offrirà ai fornitori cloud regionali sistemi completi in affitto, mantenendone la proprietà per tutta la loro vita utile, a partire dalla nuova generazione Vera Rubin. Sono previste ispezioni fisiche e verifiche software sulla posizione dei sistemi; i clienti dovranno dichiarare gli utenti finali e ottenere le licenze del Commercio. \"Un fornitore cloud non può rivendere sistemi che non possiede\", ha detto Huang.",
+      "il_senso": "Nvidia prova a trasformare un problema politico in un modello di business: controllare i chip anche dopo averli consegnati, come un noleggio a lungo termine, potrebbe cambiare il modo in cui si vende una delle tecnologie più strategiche del momento.",
+      "fonti": [
+        {
+          "nome": "Axios via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/jensen-huang-unveils-sweeping-plan-191701014.html"
+        },
+        {
+          "nome": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/nvidia-will-lease-not-sell-its-ai-systems-under-new-anti-smuggling-plan"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Evitato lo shutdown: governo Usa finanziato fino al 19 marzo",
+      "riassunto": "Venerdì sera il Senato ha approvato con 82 voti a 14 la legge di finanziamento temporaneo già passata alla Camera, poche ore prima della scadenza di mezzanotte. Il governo federale resta \"pienamente finanziato fino al 19 marzo\". Il testo non contiene limiti alle operazioni militari contro l'Iran, richiesta che i democratici hanno rinviato al prossimo anno.",
+      "il_senso": "Un rischio in meno per i mercati in una settimana già difficile, ma solo rinviato: la stessa partita si riaprirà in primavera.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/article/congress-averts-government-shutdown-ahead-of-midnight-deadline-022129578.html"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Wall Street chiude una settimana in rosso, rimbalzano i chip con Broadcom",
+      "riassunto": "Venerdì il Nasdaq è salito dell'1,09% a 23.588 e l'S&P 500 dello 0,27% a 7.066, mentre il Dow ha perso lo 0,31% a 48.994, frenato dai titoli energetici. Broadcom ha guadagnato l'8,7% dopo le previsioni sulle vendite di chip AI. Dell ha perso circa l'8-9%. Il petrolio è sceso ai minimi da agosto. Nella settimana i tre indici hanno perso circa il 3%, tra rialzo dei tassi e timori sul finanziamento dell'AI.",
+      "il_senso": "Il rimbalzo di venerdì non cancella una settimana pesante: il mercato separa sempre più chi mostra ricavi solidi dall'AI da chi dipende dal debito per crescere.",
+      "fonti": [
+        {
+          "nome": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+        },
+        {
+          "nome": "EverHint",
+          "url": "https://www.everhint.com/stock-market-news-december-11-2026-friday-evening-last-10-hours-pacific-time/"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "OpenAI lancia GPT-6.3 Astra dopo l'accoglienza tiepida del modello precedente",
+      "riassunto": "OpenAI ha presentato venerdì GPT-6.3 Astra, il nuovo modello di punta, a circa un mese da GPT-6.2, che secondo Fortune aveva deluso i primi utenti. \"Chiaramente c'erano cose che non piacevano della 6.2\", ha ammesso Sam Altman. Per gli abbonati Plus, Pro e Business l'uso incluso triplica, i prezzi per gli sviluppatori restano invariati. Il modello elabora direttamente audio e video e ha una modalità che lavora su un compito per ore.",
+      "il_senso": "La concorrenza tra i laboratori di AI si gioca ormai anche sul prezzo e sulla quantità di uso offerta: più capacità allo stesso costo significa margini sotto pressione.",
+      "fonti": [
+        {
+          "nome": "Fortune",
+          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+        },
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/openai-launches-gpt-6-3-astra/"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Nasdaq 100: entrano Anthropic e General Motors, esce CoreWeave",
+      "riassunto": "Nasdaq ha annunciato la revisione annuale dell'indice Nasdaq-100, in vigore da lunedì 21 dicembre. Entrano Anthropic (con la procedura di ingresso rapido annunciata il 3 dicembre), General Motors, Hilton, Kimberly-Clark e Medline. Escono Alnylam, CoreWeave, DexCom, Microchip Technology e Old Dominion Freight Line. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Entrare in un grande indice significa ricevere in automatico i soldi dei fondi passivi; uscirne, come CoreWeave, significa perderli. È anche un riflesso di chi sta guadagnando e chi perdendo terreno nel boom dell'AI.",
+      "fonti": [
+        {
+          "nome": "Nasdaq via StockTitan",
+          "url": "https://www.stocktitan.net/news/NDAQ/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-tcw8m6ru504j.html"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "The Geopolitical Debates Over Controlling Cloud Compute",
+      "testata": "Carnegie Endowment for International Peace, 5 maggio 2026",
+      "url": "https://carnegieendowment.org/research/2026/05/the-geopolitical-debates-over-controlling-cloud-compute",
+      "perche_e_importante": "Noah Tan spiega il buco nei controlli americani sui chip: le aziende cinesi possono usare legalmente i chip più avanzati affittandoli a distanza tramite il cloud, anche in data center del Sud-est asiatico. L'analisi mette a confronto gli argomenti a favore e contro una stretta sul cloud, dal rischio di ritorsioni di Pechino ai costi per le aziende.",
+      "la_mia_lettura": "Aiuta a capire il piano di Nvidia di affittare invece di vendere: è un modo di anticipare regole che, secondo l'autore, prima o poi arriveranno. Chi controlla l'accesso al calcolo, più dei chip stessi, potrebbe avere in mano la leva geopolitica."
+    },
+    {
+      "titolo": "The SpaceX Mega-IPO: Why Index Choice Matters",
+      "testata": "CME Group (Payal Shah), giugno 2026",
+      "url": "https://www.cmegroup.com/articles/2026/the-spacex-mega-ipo-why-index-choice-matters.html",
+      "perche_e_importante": "Scritto prima della quotazione di SpaceX, spiega come le nuove regole di Nasdaq e Russell abbiano accelerato l'ingresso delle maxi-matricole negli indici, mentre l'S&P 500 non le ha cambiate. Mostra quanto i fondi passivi siano costretti a comprare, a prescindere dai fondamentali, e come questo possa muovere i prezzi.",
+      "la_mia_lettura": "È la chiave per leggere l'ingresso rapido di Anthropic nel Nasdaq-100: oggi le regole degli indici contano quasi quanto i bilanci. Va tenuto presente che è un testo di CME, che promuove anche i propri prodotti."
+    }
+  ],
+  "da_tenere_d_occhio": "Lunedì 14: conti di Oracle. Venerdì 18: decisione della Banca del Giappone, dove è atteso un rialzo dei tassi all'1,5%. Lunedì 21: entra in vigore la nuova composizione del Nasdaq-100, con Anthropic, General Motors e Hilton."
+}
