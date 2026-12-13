@@ -1,0 +1,105 @@
+{
+  "data": "2026-12-13",
+  "data_estesa": "domenica 13 dicembre 2026",
+  "aggiornato_il": "2026-12-13T06:52:46+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "OpenAI rallenta: a novembre ricavi aziendali sotto l'obiettivo del 42%",
+      "riassunto": "Secondo il Wall Street Journal, ripreso da TechCrunch, OpenAI ha mancato quasi tutti gli obiettivi di ricavo di novembre. Le vendite alle aziende sono rimaste del 42% sotto il target interno e sono cresciute solo dell'1% sul mese, gli abbonamenti dei consumatori del 6%. La spesa di clienti come GitHub, Jane Street e OpenRouter sarebbe calata molto. Il fatturato annualizzato resta vicino ai 50 miliardi di dollari, fermo da un paio di mesi. Tra le cause citate: i tagli di prezzo di quest'anno e un lancio di GPT 6.2 poco apprezzato; ora l'azienda punta su GPT 6.3 Astra.",
+      "il_senso": "Anche il leader dell'intelligenza artificiale fatica a trasformare l'entusiasmo in ricavi che crescono ogni mese: è il dubbio che pesa su tutta la Borsa dell'AI.",
+      "fonti": [
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        },
+        {
+          "nome": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/42-enterprise-miss-openai-growth-stalls-near-50b-run-rate"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "La settimana che arriva: Oracle, Micron, tre banche centrali e lo sblocco delle azioni Anthropic",
+      "riassunto": "Dopo una settimana in cui Dow e S&P 500 hanno perso oltre il 3%, lunedì 14 parla Oracle, con 664 miliardi di contratti da incassare ma flusso di cassa negativo per 5 miliardi. Martedì fino a 303 milioni di azioni Anthropic diventano vendibili per la fine parziale del lock-up. Giovedì 17 i conti di Micron (attese di ricavi per 61,5 miliardi) e le decisioni di BCE e Banca d'Inghilterra, venerdì la Banca del Giappone: per tutte e tre il mercato si aspetta un rialzo dei tassi. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "In pochi giorni si capirà se i conti dell'AI reggono e quanto costerà il denaro nel mondo: due fattori che decidono il prezzo di azioni e mutui.",
+      "fonti": [
+        {
+          "nome": "MLQ.ai",
+          "url": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/"
+        },
+        {
+          "nome": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "SK Hynix, il fondo a leva che è salito del 1.300% e poi è crollato oltre l'80%",
+      "riassunto": "Il prodotto CSOP quotato a Hong Kong, che raddoppia ogni giorno l'andamento del titolo SK Hynix, era arrivato a quasi 17 miliardi di dollari di patrimonio dopo un rialzo di oltre il 1.300% in sei mesi, poi ha perso più dell'80%. Nei giorni più agitati questi prodotti sarebbero arrivati a pesare fino al 70% degli scambi sul titolo. Fino a novembre i prodotti a leva su SK Hynix e Samsung avrebbero bruciato circa 12 miliardi di dollari di risparmi. La Corea del Sud ha sospeso le nuove quotazioni di questo tipo e vietato la loro pubblicità.",
+      "il_senso": "La febbre per i chip dell'AI ha spinto tanti piccoli risparmiatori verso scommesse amplificate: quando il vento gira, le perdite si moltiplicano.",
+      "fonti": [
+        {
+          "nome": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/options/articles/sk-hynix-leveraged-etf-crash-012657866.html"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Google sospende il lavoro con Mercor, la società che prepara i dati per l'AI",
+      "riassunto": "Secondo Forbes, Google ha messo in pausa la collaborazione con Mercor, che fornisce esperti per addestrare i modelli. Fonti citate dicono che la pausa non c'entra con la polemica di questi giorni, ma il caso esplode mentre un concorrente, Micro1, accusa Mercor di aver venduto dati di addestramento americani a laboratori cinesi. L'amministratore delegato Brendan Foody nega e dice che la Cina vale meno dell'1% dei ricavi; la società avrebbe detto all'Economist di stare chiudendo le attività cinesi. Google non ha commentato.",
+      "il_senso": "I dati con cui si allena l'AI sono diventati una risorsa strategica, contesa tra aziende e tra Stati Uniti e Cina come se fossero materie prime.",
+      "fonti": [
+        {
+          "nome": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/google-pauses-work-with-data-labeler-mercor-amid-china-distillation-firestorm"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Un cofondatore di Anthropic regala un'azione a quasi 20 milioni di bambini americani",
+      "riassunto": "Tom Brown, cofondatore di Anthropic, e la moglie Michelle daranno un'azione ciascuno, dal loro pacchetto personale, a ogni bambino nato negli Stati Uniti tra il 2022 e il 2026, attraverso i cosiddetti 'Trump accounts'. Il valore complessivo citato è di circa 2,4 miliardi di dollari. Brown ha ricordato che la sua famiglia 'aveva pochi soldi da risparmiare'. Il gesto si aggiunge ad altri impegni, come i 6,25 miliardi promessi da Michael e Susan Dell. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "La ricchezza creata dalle quotazioni dell'AI comincia a uscire dalla Silicon Valley, ma per ora attraverso la filantropia di pochi, non attraverso stipendi o tasse.",
+      "fonti": [
+        {
+          "nome": "Fortune",
+          "url": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/"
+        }
+      ]
+    },
+    {
+      "posizione": 6,
+      "titolo": "Amodei: fondere i grandi laboratori di AI in una sola azienda è un'idea 'da considerare'",
+      "riassunto": "In un video legato al profilo di Time come Persona dell'anno, l'amministratore delegato di Anthropic Dario Amodei ha detto che riunire i principali laboratori di AI in un'unica società sarebbe un'idea da valutare per coordinare meglio la sicurezza. L'ha presentata come un'ipotesi esplorativa, ammettendo i rischi per la concorrenza; non ci sono trattative. Gli ostacoli più evidenti sarebbero l'antitrust e culture aziendali molto diverse. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Chi guida questa tecnologia si chiede apertamente se la concorrenza sia un rischio: una domanda che riguarda regole, mercati e potere, non solo l'informatica.",
+      "fonti": [
+        {
+          "nome": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/dario-amodei-merging-ai-labs-one-company/"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "The Hidden Risks of Leveraged Single-Stock ETFs",
+      "testata": "Larry Swedroe, Alpha Architect / IBKR Campus",
+      "url": "https://www.interactivebrokers.com/campus/ibkr-quant-news/the-hidden-risks-of-leveraged-single-stock-etfs/",
+      "perche_e_importante": "Spiega con i dati di uno studio di Hendrik Bessembinder perché i fondi a leva su un singolo titolo rendono in media molto meno di quanto promettono. In media hanno perso quasi un punto al mese rispetto al semplice 'doppio del titolo', tra ribilanciamento quotidiano e costi. È la chiave per leggere il crollo del fondo su SK Hynix.",
+      "la_mia_lettura": "Il punto è che questi prodotti sono costruiti per un giorno, non per un investimento: chi li tiene mesi scommette senza saperlo anche sulla volatilità. Quando finiscono in mano ai risparmiatori sull'onda di una moda, il problema diventa di tutela, non solo di finanza."
+    },
+    {
+      "titolo": "Data Labeling Is the Hot New Thing in AI",
+      "testata": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/data-labeling-scale-ai-agents",
+      "perche_e_importante": "Racconta il lavoro poco visibile che rende utili i modelli di AI: esperti umani che valutano e correggono le risposte dopo l'addestramento. Spiega perché Meta ha pagato 14,3 miliardi per metà di Scale AI e perché questi dati costano sempre di più, soprattutto per gli 'agenti' e per settori come la medicina. Aiuta a capire perché un caso come Mercor fa tanto rumore.",
+      "la_mia_lettura": "Dietro l'immagine di macchine che imparano da sole c'è una filiera di persone e di dati che vale miliardi. Chi controlla quella filiera ha un vantaggio, ed è per questo che diventa terreno di scontro commerciale e geopolitico."
+    }
+  ],
+  "da_tenere_d_occhio": "Lunedì 14: conti di Oracle. Martedì 15: prezzi alla produzione Usa e fine parziale del lock-up Anthropic (fino a 303 milioni di azioni). Mercoledì 16: vendite al dettaglio Usa. Giovedì 17: BCE e Banca d'Inghilterra, conti di Micron, Nike e Accenture, audizione del segretario al Commercio Lutnick sulle esportazioni di chip Nvidia. Venerdì 18: Banca del Giappone. Lunedì 21: Anthropic entra nel Nasdaq-100."
+}

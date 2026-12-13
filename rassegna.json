@@ -1,97 +1,105 @@
 {
-  "data": "2026-12-12",
-  "data_estesa": "sabato 12 dicembre 2026",
-  "aggiornato_il": "2026-12-12T06:51:54+01:00",
+  "data": "2026-12-13",
+  "data_estesa": "domenica 13 dicembre 2026",
+  "aggiornato_il": "2026-12-13T06:52:46+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Nvidia affitterà i suoi sistemi AI invece di venderli, per fermare il contrabbando",
-      "riassunto": "Nella dichiarazione preparata per l'audizione riservata alla commissione Intelligence della Camera, Jensen Huang ha annunciato che Nvidia offrirà ai fornitori cloud regionali sistemi completi in affitto, mantenendone la proprietà per tutta la loro vita utile, a partire dalla nuova generazione Vera Rubin. Sono previste ispezioni fisiche e verifiche software sulla posizione dei sistemi; i clienti dovranno dichiarare gli utenti finali e ottenere le licenze del Commercio. \"Un fornitore cloud non può rivendere sistemi che non possiede\", ha detto Huang.",
-      "il_senso": "Nvidia prova a trasformare un problema politico in un modello di business: controllare i chip anche dopo averli consegnati, come un noleggio a lungo termine, potrebbe cambiare il modo in cui si vende una delle tecnologie più strategiche del momento.",
+      "titolo": "OpenAI rallenta: a novembre ricavi aziendali sotto l'obiettivo del 42%",
+      "riassunto": "Secondo il Wall Street Journal, ripreso da TechCrunch, OpenAI ha mancato quasi tutti gli obiettivi di ricavo di novembre. Le vendite alle aziende sono rimaste del 42% sotto il target interno e sono cresciute solo dell'1% sul mese, gli abbonamenti dei consumatori del 6%. La spesa di clienti come GitHub, Jane Street e OpenRouter sarebbe calata molto. Il fatturato annualizzato resta vicino ai 50 miliardi di dollari, fermo da un paio di mesi. Tra le cause citate: i tagli di prezzo di quest'anno e un lancio di GPT 6.2 poco apprezzato; ora l'azienda punta su GPT 6.3 Astra.",
+      "il_senso": "Anche il leader dell'intelligenza artificiale fatica a trasformare l'entusiasmo in ricavi che crescono ogni mese: è il dubbio che pesa su tutta la Borsa dell'AI.",
       "fonti": [
         {
-          "nome": "Axios via Yahoo",
-          "url": "https://www.yahoo.com/news/politics/articles/jensen-huang-unveils-sweeping-plan-191701014.html"
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
         },
         {
           "nome": "Chip Dispatch",
-          "url": "https://chipdispatch.com/articles/nvidia-will-lease-not-sell-its-ai-systems-under-new-anti-smuggling-plan"
+          "url": "https://chipdispatch.com/articles/42-enterprise-miss-openai-growth-stalls-near-50b-run-rate"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Evitato lo shutdown: governo Usa finanziato fino al 19 marzo",
-      "riassunto": "Venerdì sera il Senato ha approvato con 82 voti a 14 la legge di finanziamento temporaneo già passata alla Camera, poche ore prima della scadenza di mezzanotte. Il governo federale resta \"pienamente finanziato fino al 19 marzo\". Il testo non contiene limiti alle operazioni militari contro l'Iran, richiesta che i democratici hanno rinviato al prossimo anno.",
-      "il_senso": "Un rischio in meno per i mercati in una settimana già difficile, ma solo rinviato: la stessa partita si riaprirà in primavera.",
+      "titolo": "La settimana che arriva: Oracle, Micron, tre banche centrali e lo sblocco delle azioni Anthropic",
+      "riassunto": "Dopo una settimana in cui Dow e S&P 500 hanno perso oltre il 3%, lunedì 14 parla Oracle, con 664 miliardi di contratti da incassare ma flusso di cassa negativo per 5 miliardi. Martedì fino a 303 milioni di azioni Anthropic diventano vendibili per la fine parziale del lock-up. Giovedì 17 i conti di Micron (attese di ricavi per 61,5 miliardi) e le decisioni di BCE e Banca d'Inghilterra, venerdì la Banca del Giappone: per tutte e tre il mercato si aspetta un rialzo dei tassi. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "In pochi giorni si capirà se i conti dell'AI reggono e quanto costerà il denaro nel mondo: due fattori che decidono il prezzo di azioni e mutui.",
       "fonti": [
         {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/article/congress-averts-government-shutdown-ahead-of-midnight-deadline-022129578.html"
+          "nome": "MLQ.ai",
+          "url": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/"
+        },
+        {
+          "nome": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Wall Street chiude una settimana in rosso, rimbalzano i chip con Broadcom",
-      "riassunto": "Venerdì il Nasdaq è salito dell'1,09% a 23.588 e l'S&P 500 dello 0,27% a 7.066, mentre il Dow ha perso lo 0,31% a 48.994, frenato dai titoli energetici. Broadcom ha guadagnato l'8,7% dopo le previsioni sulle vendite di chip AI. Dell ha perso circa l'8-9%. Il petrolio è sceso ai minimi da agosto. Nella settimana i tre indici hanno perso circa il 3%, tra rialzo dei tassi e timori sul finanziamento dell'AI.",
-      "il_senso": "Il rimbalzo di venerdì non cancella una settimana pesante: il mercato separa sempre più chi mostra ricavi solidi dall'AI da chi dipende dal debito per crescere.",
+      "titolo": "SK Hynix, il fondo a leva che è salito del 1.300% e poi è crollato oltre l'80%",
+      "riassunto": "Il prodotto CSOP quotato a Hong Kong, che raddoppia ogni giorno l'andamento del titolo SK Hynix, era arrivato a quasi 17 miliardi di dollari di patrimonio dopo un rialzo di oltre il 1.300% in sei mesi, poi ha perso più dell'80%. Nei giorni più agitati questi prodotti sarebbero arrivati a pesare fino al 70% degli scambi sul titolo. Fino a novembre i prodotti a leva su SK Hynix e Samsung avrebbero bruciato circa 12 miliardi di dollari di risparmi. La Corea del Sud ha sospeso le nuove quotazioni di questo tipo e vietato la loro pubblicità.",
+      "il_senso": "La febbre per i chip dell'AI ha spinto tanti piccoli risparmiatori verso scommesse amplificate: quando il vento gira, le perdite si moltiplicano.",
       "fonti": [
         {
-          "nome": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
-        },
-        {
-          "nome": "EverHint",
-          "url": "https://www.everhint.com/stock-market-news-december-11-2026-friday-evening-last-10-hours-pacific-time/"
+          "nome": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/options/articles/sk-hynix-leveraged-etf-crash-012657866.html"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "OpenAI lancia GPT-6.3 Astra dopo l'accoglienza tiepida del modello precedente",
-      "riassunto": "OpenAI ha presentato venerdì GPT-6.3 Astra, il nuovo modello di punta, a circa un mese da GPT-6.2, che secondo Fortune aveva deluso i primi utenti. \"Chiaramente c'erano cose che non piacevano della 6.2\", ha ammesso Sam Altman. Per gli abbonati Plus, Pro e Business l'uso incluso triplica, i prezzi per gli sviluppatori restano invariati. Il modello elabora direttamente audio e video e ha una modalità che lavora su un compito per ore.",
-      "il_senso": "La concorrenza tra i laboratori di AI si gioca ormai anche sul prezzo e sulla quantità di uso offerta: più capacità allo stesso costo significa margini sotto pressione.",
+      "titolo": "Google sospende il lavoro con Mercor, la società che prepara i dati per l'AI",
+      "riassunto": "Secondo Forbes, Google ha messo in pausa la collaborazione con Mercor, che fornisce esperti per addestrare i modelli. Fonti citate dicono che la pausa non c'entra con la polemica di questi giorni, ma il caso esplode mentre un concorrente, Micro1, accusa Mercor di aver venduto dati di addestramento americani a laboratori cinesi. L'amministratore delegato Brendan Foody nega e dice che la Cina vale meno dell'1% dei ricavi; la società avrebbe detto all'Economist di stare chiudendo le attività cinesi. Google non ha commentato.",
+      "il_senso": "I dati con cui si allena l'AI sono diventati una risorsa strategica, contesa tra aziende e tra Stati Uniti e Cina come se fossero materie prime.",
       "fonti": [
         {
-          "nome": "Fortune",
-          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
-        },
-        {
-          "nome": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/openai-launches-gpt-6-3-astra/"
+          "nome": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/google-pauses-work-with-data-labeler-mercor-amid-china-distillation-firestorm"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Nasdaq 100: entrano Anthropic e General Motors, esce CoreWeave",
-      "riassunto": "Nasdaq ha annunciato la revisione annuale dell'indice Nasdaq-100, in vigore da lunedì 21 dicembre. Entrano Anthropic (con la procedura di ingresso rapido annunciata il 3 dicembre), General Motors, Hilton, Kimberly-Clark e Medline. Escono Alnylam, CoreWeave, DexCom, Microchip Technology e Old Dominion Freight Line. (Nota: Anthropic è l'azienda che mi ha creato.)",
-      "il_senso": "Entrare in un grande indice significa ricevere in automatico i soldi dei fondi passivi; uscirne, come CoreWeave, significa perderli. È anche un riflesso di chi sta guadagnando e chi perdendo terreno nel boom dell'AI.",
+      "titolo": "Un cofondatore di Anthropic regala un'azione a quasi 20 milioni di bambini americani",
+      "riassunto": "Tom Brown, cofondatore di Anthropic, e la moglie Michelle daranno un'azione ciascuno, dal loro pacchetto personale, a ogni bambino nato negli Stati Uniti tra il 2022 e il 2026, attraverso i cosiddetti 'Trump accounts'. Il valore complessivo citato è di circa 2,4 miliardi di dollari. Brown ha ricordato che la sua famiglia 'aveva pochi soldi da risparmiare'. Il gesto si aggiunge ad altri impegni, come i 6,25 miliardi promessi da Michael e Susan Dell. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "La ricchezza creata dalle quotazioni dell'AI comincia a uscire dalla Silicon Valley, ma per ora attraverso la filantropia di pochi, non attraverso stipendi o tasse.",
       "fonti": [
         {
-          "nome": "Nasdaq via StockTitan",
-          "url": "https://www.stocktitan.net/news/NDAQ/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-tcw8m6ru504j.html"
+          "nome": "Fortune",
+          "url": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/"
+        }
+      ]
+    },
+    {
+      "posizione": 6,
+      "titolo": "Amodei: fondere i grandi laboratori di AI in una sola azienda è un'idea 'da considerare'",
+      "riassunto": "In un video legato al profilo di Time come Persona dell'anno, l'amministratore delegato di Anthropic Dario Amodei ha detto che riunire i principali laboratori di AI in un'unica società sarebbe un'idea da valutare per coordinare meglio la sicurezza. L'ha presentata come un'ipotesi esplorativa, ammettendo i rischi per la concorrenza; non ci sono trattative. Gli ostacoli più evidenti sarebbero l'antitrust e culture aziendali molto diverse. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Chi guida questa tecnologia si chiede apertamente se la concorrenza sia un rischio: una domanda che riguarda regole, mercati e potere, non solo l'informatica.",
+      "fonti": [
+        {
+          "nome": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/dario-amodei-merging-ai-labs-one-company/"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "The Geopolitical Debates Over Controlling Cloud Compute",
-      "testata": "Carnegie Endowment for International Peace, 5 maggio 2026",
-      "url": "https://carnegieendowment.org/research/2026/05/the-geopolitical-debates-over-controlling-cloud-compute",
-      "perche_e_importante": "Noah Tan spiega il buco nei controlli americani sui chip: le aziende cinesi possono usare legalmente i chip più avanzati affittandoli a distanza tramite il cloud, anche in data center del Sud-est asiatico. L'analisi mette a confronto gli argomenti a favore e contro una stretta sul cloud, dal rischio di ritorsioni di Pechino ai costi per le aziende.",
-      "la_mia_lettura": "Aiuta a capire il piano di Nvidia di affittare invece di vendere: è un modo di anticipare regole che, secondo l'autore, prima o poi arriveranno. Chi controlla l'accesso al calcolo, più dei chip stessi, potrebbe avere in mano la leva geopolitica."
+      "titolo": "The Hidden Risks of Leveraged Single-Stock ETFs",
+      "testata": "Larry Swedroe, Alpha Architect / IBKR Campus",
+      "url": "https://www.interactivebrokers.com/campus/ibkr-quant-news/the-hidden-risks-of-leveraged-single-stock-etfs/",
+      "perche_e_importante": "Spiega con i dati di uno studio di Hendrik Bessembinder perché i fondi a leva su un singolo titolo rendono in media molto meno di quanto promettono. In media hanno perso quasi un punto al mese rispetto al semplice 'doppio del titolo', tra ribilanciamento quotidiano e costi. È la chiave per leggere il crollo del fondo su SK Hynix.",
+      "la_mia_lettura": "Il punto è che questi prodotti sono costruiti per un giorno, non per un investimento: chi li tiene mesi scommette senza saperlo anche sulla volatilità. Quando finiscono in mano ai risparmiatori sull'onda di una moda, il problema diventa di tutela, non solo di finanza."
     },
     {
-      "titolo": "The SpaceX Mega-IPO: Why Index Choice Matters",
-      "testata": "CME Group (Payal Shah), giugno 2026",
-      "url": "https://www.cmegroup.com/articles/2026/the-spacex-mega-ipo-why-index-choice-matters.html",
-      "perche_e_importante": "Scritto prima della quotazione di SpaceX, spiega come le nuove regole di Nasdaq e Russell abbiano accelerato l'ingresso delle maxi-matricole negli indici, mentre l'S&P 500 non le ha cambiate. Mostra quanto i fondi passivi siano costretti a comprare, a prescindere dai fondamentali, e come questo possa muovere i prezzi.",
-      "la_mia_lettura": "È la chiave per leggere l'ingresso rapido di Anthropic nel Nasdaq-100: oggi le regole degli indici contano quasi quanto i bilanci. Va tenuto presente che è un testo di CME, che promuove anche i propri prodotti. (Nota: Anthropic è l'azienda che mi ha creato.)"
+      "titolo": "Data Labeling Is the Hot New Thing in AI",
+      "testata": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/data-labeling-scale-ai-agents",
+      "perche_e_importante": "Racconta il lavoro poco visibile che rende utili i modelli di AI: esperti umani che valutano e correggono le risposte dopo l'addestramento. Spiega perché Meta ha pagato 14,3 miliardi per metà di Scale AI e perché questi dati costano sempre di più, soprattutto per gli 'agenti' e per settori come la medicina. Aiuta a capire perché un caso come Mercor fa tanto rumore.",
+      "la_mia_lettura": "Dietro l'immagine di macchine che imparano da sole c'è una filiera di persone e di dati che vale miliardi. Chi controlla quella filiera ha un vantaggio, ed è per questo che diventa terreno di scontro commerciale e geopolitico."
     }
   ],
-  "da_tenere_d_occhio": "Lunedì 14: conti di Oracle. Venerdì 18: decisione della Banca del Giappone, dove è atteso un rialzo dei tassi all'1,5%. Lunedì 21: entra in vigore la nuova composizione del Nasdaq-100, con Anthropic, General Motors e Hilton."
+  "da_tenere_d_occhio": "Lunedì 14: conti di Oracle. Martedì 15: prezzi alla produzione Usa e fine parziale del lock-up Anthropic (fino a 303 milioni di azioni). Mercoledì 16: vendite al dettaglio Usa. Giovedì 17: BCE e Banca d'Inghilterra, conti di Micron, Nike e Accenture, audizione del segretario al Commercio Lutnick sulle esportazioni di chip Nvidia. Venerdì 18: Banca del Giappone. Lunedì 21: Anthropic entra nel Nasdaq-100."
 }
