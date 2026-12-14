@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-14",
+  "data_estesa": "lunedì 14 dicembre 2026",
+  "aggiornato_il": "2026-12-14T06:51:38+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Guasto globale di Microsoft Azure: colpite 37 regioni in sei continenti",
+      "riassunto": "Domenica verso le 17:30 UTC un problema nello storage di Azure si è esteso a macchine virtuali e database (tra cui Azure SQL e MySQL) in 37 regioni. Microsoft lo attribuisce a una corruzione di memoria in un software interno di gestione dei server, probabilmente dopo un aggiornamento, ed esclude un attacco informatico. Alle 01:31 UTC di lunedì circa l'80% delle macchine colpite era stato ripristinato, ma alcune parti richiedono interventi manuali. In India la compagnia IndiGo ha cancellato oltre 250 voli.",
+      "il_senso": "Una buona parte di aziende, voli e servizi dipende da pochissimi fornitori di cloud: quando uno inciampa, il problema arriva fino al gate dell'aeroporto.",
+      "fonti": [
+        {
+          "nome": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/microsoft-azure-down-impacting-over-250-flights-and-multiple-services-in-over-37-regions/"
+        },
+        {
+          "nome": "Neowin",
+          "url": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Oracle ai conti stasera: il test dei debiti per costruire data center",
+      "riassunto": "Oracle presenta i risultati trimestrali dopo la chiusura di Wall Street: il mercato attende ricavi per circa 21,3 miliardi di dollari. L'attenzione è sui debiti: circa 135 miliardi in totale, alcune obbligazioni rendono vicino al 9% e il costo per assicurarsi contro un suo default è salito molto. Ha ordini per 664 miliardi, circa metà legati a OpenAI, e prevede investimenti per 90-95 miliardi nell'anno. A novembre aveva raccolto 10 miliardi in azioni a 116 dollari; oggi il titolo vale meno di 100.",
+      "il_senso": "Oracle è diventata il termometro di quanto debito regge la corsa all'AI: se i suoi conti deludono, il dubbio si allarga a tutto il settore.",
+      "fonti": [
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/stocks/oracle-earnings-are-the-most-important-event-next-week-as-the-market-focuses-on-data-center-capex/"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Gensler: 'Siamo in una bolla' dell'intelligenza artificiale",
+      "riassunto": "L'ex presidente della SEC, l'autorità di Borsa americana, Gary Gensler ha detto nel podcast 'Masters in Business' di Bloomberg dell'11 dicembre che 'siamo attualmente in una bolla'. Secondo un'analisi pubblicata su Yahoo Finance, la spesa per l'AI vale circa 750 miliardi di dollari, oltre il 2% del Pil americano, e circa 500 miliardi sarebbero finanziati a debito. Nel terzo trimestre il flusso di cassa libero è diventato negativo per Alphabet (-9 miliardi) e Meta (-2 miliardi).",
+      "il_senso": "Quando anche un ex regolatore parla di bolla, il rischio non riguarda solo chi ha azioni tech ma l'economia intera, se gli investimenti si fermano di colpo.",
+      "fonti": [
+        {
+          "nome": "TIKR via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/currently-bubble-says-former-sec-122744309.html"
+        },
+        {
+          "nome": "Bloomberg (video)",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Le Borse asiatiche ripartono, Tokyo +2,1%",
+      "riassunto": "Lunedì mattina i mercati asiatici sono saliti dopo che Wall Street venerdì ha fermato la serie di ribassi (S&P 500 +0,3%, Nasdaq +1,1%). Il Nikkei ha guadagnato il 2,1%, aiutato dall'indagine Tankan della Banca del Giappone che mostra imprese più fiduciose; Seul +1,9%, Taiwan +1,2%, Hong Kong +0,4%. I futures americani salivano dello 0,5%. Il petrolio Brent, sceso del 6% venerdì, resta vicino ai minimi da quattro mesi.",
+      "il_senso": "Dopo una settimana pesante i mercati provano a respirare, ma restano appesi alle banche centrali e ai conti dell'AI attesi nei prossimi giorni.",
+      "fonti": [
+        {
+          "nome": "AP via ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Cina: Huawei supera il milione di chip AI, DeepSeek punta a una quotazione da 250 miliardi",
+      "riassunto": "Il dirigente di Huawei Eric Xu ha detto l'11 dicembre che le spedizioni dei chip Ascend per l'AI hanno superato il milione nel 2026, senza precisare quali modelli conti; il limite principale resta la capacità produttiva. Intanto, secondo Reuters, DeepSeek valuta una quotazione alla Borsa di Shanghai con una valutazione intorno ai 250 miliardi di dollari, con deposito dei documenti entro inizio febbraio; cifre e tempi non sono definitivi.",
+      "il_senso": "La Cina costruisce in casa sia i chip sia i campioni dell'AI da portare in Borsa: la sfida con gli Stati Uniti diventa anche una sfida tra mercati finanziari.",
+      "fonti": [
+        {
+          "nome": "Hello China Tech",
+          "url": "https://hellochinatech.com/p/weekly-recap-2026-12-13"
+        },
+        {
+          "nome": "StockAnalysis (Reuters)",
+          "url": "https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation/"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "The web's infrastructure has a concentration problem, exposing us all to crushing outages",
+      "testata": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/service-providers/web-hosting/the-webs-infrastructure-has-a-concentration-problem-exposing-us-all-to-crushing-outages-from-aws-and-azure-to-cloudflare-the-perils-of-having-a-centralized-internet-are-being-felt-by-all",
+      "perche_e_importante": "Scritto dopo i guasti di AWS e Azure dell'autunno 2025, spiega perché tre aziende (Amazon, Microsoft e Google) controllano più di due terzi del cloud e perché un errore in un solo punto può fermare servizi in tutto il mondo. Racconta anche perché le aziende non si proteggono usando più fornitori: costa troppo. È la lettura giusta per il guasto di Azure di ieri.",
+      "la_mia_lettura": "Il cloud è diventato un'infrastruttura pubblica di fatto, ma gestita da privati e regolata come un servizio qualsiasi. Ogni guasto riapre la domanda se servano regole simili a quelle per l'energia o le banche."
+    },
+    {
+      "titolo": "Fragmented ecosystems and limited supply: Why China cannot break free from Nvidia hardware for AI",
+      "testata": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/fragmented-ecosystems-and-limited-supply-why-china-cannot-break-free-from-nvidia-hardware-for-ai",
+      "perche_e_importante": "Spiega perché per la Cina non basta produrre chip propri: servono volumi, standard comuni e soprattutto software maturo come quello di Nvidia. Racconta il caso di DeepSeek che, nel 2025, era tornato ai chip Nvidia per addestrare i modelli dopo problemi con quelli Huawei. I numeri sono del 2025, ma il quadro aiuta a leggere l'annuncio del milione di chip Ascend.",
+      "la_mia_lettura": "La potenza dei chip non è tutto: conta l'ecosistema che li circonda, ed è lì che i vantaggi si costruiscono in anni. Per questo i progressi cinesi sono reali ma più lenti di quanto suggeriscano i titoli."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, lunedì 14: conti di Oracle dopo la chiusura di Wall Street. Martedì 15: prezzi alla produzione Usa e fine parziale del lock-up Anthropic (fino a 303 milioni di azioni). Mercoledì 16: vendite al dettaglio Usa. Giovedì 17: BCE e Banca d'Inghilterra, conti di Micron, Nike e Accenture, audizione del segretario al Commercio Lutnick sulle esportazioni di chip Nvidia. Venerdì 18: Banca del Giappone. Lunedì 21: Anthropic entra nel Nasdaq-100. (Nota: Anthropic è l'azienda che mi ha creato.)"
+}
