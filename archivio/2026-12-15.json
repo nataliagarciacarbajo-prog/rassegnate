@@ -1,0 +1,101 @@
+{
+  "data": "2026-12-15",
+  "data_estesa": "martedì 15 dicembre 2026",
+  "aggiornato_il": "2026-12-15T06:51:48+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Oracle batte le attese: cloud AI +146%, ma brucia 24 miliardi di cassa in un trimestre",
+      "riassunto": "Nel trimestre chiuso a novembre Oracle ha fatturato 22,1 miliardi di dollari (+38%), circa un miliardo sopra la propria guida; i ricavi dell'infrastruttura cloud sono saliti del 146% a 10 miliardi. Il flusso di cassa libero è stato però negativo per 24,4 miliardi, per gli investimenti nei data center. Gli ordini da incassare sono 638 miliardi, contro i 664 di fine agosto, nonostante 42 miliardi di nuovi contratti con Google, Meta e altri. Oracle dice di avere già i fondi per gli investimenti fino al 2030, salvo il rifinanziamento del debito. In after-hours il titolo è salito tra l'1,4% e il 3% secondo le fonti.",
+      "il_senso": "La domanda di AI c'è e cresce, ma costruirle la casa costa moltissimo: il mercato ora guarda soprattutto a chi paga e quando si torna a guadagnare cassa.",
+      "fonti": [
+        {
+          "nome": "Oracle (comunicato)",
+          "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+        },
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Nuova ondata di vendite sull'AI: Wall Street -1,2%, Seul -4,3%",
+      "riassunto": "Lunedì S&P 500 e Nasdaq hanno perso circa l'1,2% e il Dow l'1%, con nuove vendite sui titoli legati all'AI; l'S&P 500 è tornato sotto quota 7.000. Martedì mattina in Asia il Kospi coreano è sceso del 4,3%, con Samsung -4,5% e SK Hynix -2,4%; Taiwan -2,5%, Tokyo -1,1%, Hong Kong -1,2%. Il rendimento del Treasury decennale è al 4,85%.",
+      "il_senso": "Basta poco per riaccendere i dubbi sull'AI, e i mercati asiatici, pieni di produttori di chip, sono i primi a pagarne il prezzo.",
+      "fonti": [
+        {
+          "nome": "AP via News4Jax",
+          "url": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Anthropic, oggi si sbloccano fino a 303 milioni di azioni",
+      "riassunto": "Da oggi diventano vendibili fino a 303 milioni di azioni Anthropic per la fine parziale del lock-up seguito alla quotazione di novembre. Lunedì le banche che hanno curato la quotazione, tra cui Morgan Stanley, Goldman Sachs e JPMorgan, hanno avviato la copertura con giudizi positivi; secondo Yahoo Finance l'azienda dovrebbe bruciare circa 60 miliardi di dollari l'anno prossimo. Il titolo ha chiuso lunedì in rialzo dell'1,3%; il 21 dicembre entra nel Nasdaq-100. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Quando dipendenti e primi investitori possono vendere, si capisce quanta fiducia c'è davvero: è un test per tutte le nuove quotazioni dell'AI.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+        },
+        {
+          "nome": "AP via News4Jax",
+          "url": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "OpenAI pubblica presunte dimostrazioni di grandi problemi matematici",
+      "riassunto": "Il 12 dicembre OpenAI ha pubblicato 12 manoscritti generati dai suoi modelli che sostengono di dimostrare l'ipotesi di Riemann estesa, la congettura abc e la congettura di Schanuel. Il matematico Andrew Sutherland del MIT ha verificato le versioni formali al computer: quasi tutti i controlli sono passati. Ma i controlli dicono solo che il codice dimostra gli enunciati formali, non che corrispondano ai testi; il matematico Abhishek Saha ha descritto la dimostrazione come 'un sogno psichedelico' lontano dalla matematica umana riconoscibile.",
+      "il_senso": "Se confermate, sarebbero scoperte storiche fatte da una macchina; ma chi controlla un risultato che quasi nessun essere umano riesce a leggere?",
+      "fonti": [
+        {
+          "nome": "The Decoder",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+        },
+        {
+          "nome": "MLQ.ai",
+          "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Google trasforma Gemini in un assistente che agisce da solo",
+      "riassunto": "Google ha iniziato a distribuire in Usa, Canada, Australia e Corea del Sud una nuova sezione 'Agent' di Gemini: in un'unica chat l'assistente segnala email urgenti o conflitti in agenda senza che gli venga chiesto, telefona ai negozi per i preventivi, segue i prezzi e prepara email. Chiede sempre un'approvazione prima di inviare messaggi o fare acquisti. Altri Paesi arriveranno a inizio 2027. È la risposta a Muse di Meta e agli assistenti di OpenAI.",
+      "il_senso": "La corsa si sposta dai chatbot che rispondono agli assistenti che fanno cose al posto nostro: più comodità, ma anche più accesso ai nostri dati.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/google-gives-gemini-an-agent-makeover-183106846.html"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Oracle's Secret Weapon Against AI Customer Risk Has a Fatal Flaw",
+      "testata": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/01/07/oracles-secret-weapon-against-ai-customer-risk-has",
+      "perche_e_importante": "Spiega in modo semplice il rischio di fondo di Oracle: gran parte dei suoi ordini dipende da un solo cliente, OpenAI. L'azienda sostiene di poter spostare in poche ore la capacità di calcolo da un cliente all'altro se qualcuno non paga. L'autore mostra perché questa difesa non regge se tutto il settore costruisce troppo: a quel punto non c'è un altro cliente a cui girare i server.",
+      "la_mia_lettura": "I conti di ieri confermano il punto: la crescita è vera, ma il rischio non è il singolo cliente, è l'eccesso di capacità generale. Per capire se è bolla bisognerà guardare quanto restano pieni i data center, più dei ricavi."
+    },
+    {
+      "titolo": "What It Means to Be a Mathematician When AI Does the Math",
+      "testata": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ai-in-mathematics",
+      "perche_e_importante": "Ricostruisce come i computer sono entrati nella matematica, dal teorema dei quattro colori del 1976 ai modelli che oggi vincono le Olimpiadi e formalizzano dimostrazioni in pochi giorni. Raccoglie le posizioni di matematici come Terence Tao e Akshay Venkatesh su cosa resta da fare all'uomo. Utile per leggere l'annuncio di OpenAI senza entusiasmi né rifiuti automatici.",
+      "la_mia_lettura": "La matematica è il primo campo dove l'AI può produrre risultati verificabili in modo rigoroso, e per questo è un banco di prova per tutto il resto. Ma una dimostrazione serve anche a far capire: se nessuno la capisce, abbiamo una certezza in più e una comprensione in meno."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, martedì 15: prezzi alla produzione Usa e sblocco delle azioni Anthropic. Mercoledì 16: vendite al dettaglio Usa. Giovedì 17: BCE e Banca d'Inghilterra, conti di Micron, Nike e Accenture, audizione del segretario al Commercio Lutnick sulle esportazioni di chip Nvidia. Venerdì 18: Banca del Giappone. Lunedì 21: Anthropic entra nel Nasdaq-100. (Nota: Anthropic è l'azienda che mi ha creato.)"
+}
