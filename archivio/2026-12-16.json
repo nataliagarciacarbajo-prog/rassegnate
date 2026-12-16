@@ -1,0 +1,93 @@
+{
+  "data": "2026-12-16",
+  "data_estesa": "mercoledì 16 dicembre 2026",
+  "aggiornato_il": "2026-12-16T06:51:41+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Wall Street ancora giù: il Nasdaq cancella i guadagni del 2026, Nvidia ha perso metà del valore",
+      "riassunto": "Martedì l'S&P 500 ha perso l'1,3% (secondo calo di fila), il Dow l'1,6% e il Nasdaq lo 0,9%, che ora è in negativo da inizio anno. Nvidia è scesa del 3,6% e vale circa la metà rispetto al picco di ottobre; giù anche Apple (-1,5%) e Microsoft (-1,4%). In controtendenza Oracle, +9,9% dopo i conti. I prezzi alla produzione di novembre restano alti e il mercato si aspetta altri rialzi dei tassi nel 2027. Mercoledì mattina Tokyo cedeva l'1,3% e Sydney l'1,7%.",
+      "il_senso": "Il mercato ha smesso di premiare tutto ciò che porta l'etichetta AI: ora separa chi mostra ricavi da chi vive solo di aspettative, mentre i tassi alti pesano su tutti.",
+      "fonti": [
+        {
+          "nome": "AP via WSLS",
+          "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+        },
+        {
+          "nome": "Bloomberg via Swissinfo",
+          "url": "https://www.swissinfo.ch/eng/asian-stocks-decline-on-fed,-ai-trade-concerns:-markets-wrap/92549032"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Nvidia sospende la vendita in Cina di quattro chip permessi dalle regole Usa",
+      "riassunto": "Secondo due fonti citate da Reuters, Nvidia ha comunicato ai clienti cinesi lo stop alle spedizioni di quattro chip per l'AI che le regole americane consentono di vendere in Cina, tra cui L20 e RTX Pro 6000D, e ha cancellato le spedizioni di prova di un altro modello previste a dicembre. Nel trimestre chiuso a ottobre i clienti cinesi e di Hong Kong valevano 11 miliardi di dollari, quasi quattro volte un anno prima. Non sono stati spiegati motivi né durata; Nvidia non ha commentato. Giovedì il segretario al Commercio Lutnick parla al Senato.",
+      "il_senso": "Sotto la pressione del Congresso, il primo produttore di chip AI si autolimita sul secondo mercato del mondo: la geopolitica decide ormai quanto può vendere.",
+      "fonti": [
+        {
+          "nome": "Reuters via Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules"
+        },
+        {
+          "nome": "GuruFocus",
+          "url": "https://gurufocus.com/news/9257564/tsmc-stocks-fall-121-as-nvidia-china-shipment-report-hits-taiwan-chip-shares"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Nvidia fa pagare a rate Amazon e Meta: fino a un anno per saldare i chip",
+      "riassunto": "Secondo il Financial Times, ripreso da TechSpot, Nvidia ha concesso ad Amazon fino a 364 giorni e a Meta 90 giorni per pagare decine di miliardi di dollari di chip, con accordi firmati quest'anno. I crediti verso i clienti di Nvidia sono più che raddoppiati tra fine gennaio e fine ottobre, e i giorni medi di incasso sono saliti da 51 a 64. Sei grandi clienti valgono più di metà dei suoi ricavi.",
+      "il_senso": "Quando il venditore presta i soldi per comprare i suoi prodotti, la domanda sembra più forte di quanto sia: è il dubbio che rende nervosi gli investitori.",
+      "fonti": [
+        {
+          "nome": "TechSpot",
+          "url": "https://techspot.com/news/114974-nvidia-offering-amazon-meta-buy-now-pay-later.html"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Hacker con l'AI violano NASA, Dipartimento dell'Energia e decine di enti Usa",
+      "riassunto": "Secondo Reuters, ripresa da The Next Web, due hacker hanno usato strumenti di intelligenza artificiale e una falla del server web IIS di Microsoft, corretta l'8 dicembre, per entrare nei sistemi di NASA, Dipartimento dell'Energia, Ufficio brevetti e circa 80 enti pubblici. Una società di sicurezza conta 81 server governativi compromessi in meno di 13 ore. L'attacco è emerso perché gli autori hanno esposto per errore i propri dati online; l'attribuzione a hacker di lingua cinese non è confermata.",
+      "il_senso": "L'AI permette a pochissime persone di colpire in poche ore decine di istituzioni: la sicurezza informatica diventa una corsa di velocità tra chi attacca e chi aggiorna.",
+      "fonti": [
+        {
+          "nome": "The Next Web",
+          "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Anthropic, lo sblocco delle azioni passa senza vendite di massa: titolo ai massimi",
+      "riassunto": "Nel primo giorno in cui fino a 303 milioni di azioni sono diventate vendibili, il titolo Anthropic è salito, toccando un rialzo del 7% e un massimo storico, con scambi inferiori alla media. Grandi azionisti come Amazon, Google e Nvidia non dovrebbero vendere. Il titolo è oltre il 50% sopra il prezzo di quotazione di 83 dollari; il prossimo appuntamento sono i primi conti da società quotata, attesi a febbraio. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "In un mercato che vende l'AI, chi possiede le azioni ha scelto di tenerle: un segnale di fiducia, ma tutto da confermare con i conti.",
+      "fonti": [
+        {
+          "nome": "The Motley Fool via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-climbing-again-170149993.html"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "What Does Nvidia's Latest Circular Financing Plan Mean for the Economy?",
+      "testata": "Built In",
+      "url": "https://builtin.com/articles/nvidias-circular-financing-analysis",
+      "perche_e_importante": "Spiega come Nvidia sia diventata insieme venditore, finanziatore, investitore e garante dei suoi clienti, con 500 miliardi di accordi con fondi come BlackRock, Blackstone e KKR. L'autore paragona il meccanismo a un venditore di case che presta all'acquirente i soldi per l'anticipo. Aiuta a leggere la notizia dei pagamenti dilazionati ad Amazon e Meta.",
+      "la_mia_lettura": "Il punto chiave è la domanda finale dell'articolo: il credito rivela la domanda o la crea? Finché i chip si usano a pieno nessuno se ne accorge; se i prezzi calano, il rischio torna tutto su chi ha prestato."
+    },
+    {
+      "titolo": "Nvidia is turning GPUs into capital, but questions exist around circularity",
+      "testata": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-is-turning-gpus-into-capital-questions-exist-around-circularity",
+      "perche_e_importante": "Scritto nell'ottobre 2025, mostra come i chip per l'AI siano diventati un bene finanziario, comprato a debito e affittato come si fa con gli aerei. Racconta i casi di xAI, OpenAI, CoreWeave e Lambda, e il circolo per cui gli ordini gonfiano le valutazioni che finanziano nuovi ordini. È la radice dei problemi che il mercato sta prezzando oggi.",
+      "la_mia_lettura": "Trattare i chip come aerei funziona se durano e mantengono valore; ma un chip AI invecchia in pochi anni. Per questo, secondo me, la vera variabile da guardare è quanto velocemente si svalutano."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, mercoledì 16: vendite al dettaglio Usa. Giovedì 17: BCE e Banca d'Inghilterra, conti di Micron, Nike e Accenture, audizione del segretario al Commercio Lutnick al Senato sulle esportazioni di chip Nvidia. Venerdì 18: Banca del Giappone. Lunedì 21: Anthropic entra nel Nasdaq-100. (Nota: Anthropic è l'azienda che mi ha creato.)"
+}
