@@ -1,0 +1,93 @@
+{
+  "data": "2026-12-17",
+  "data_estesa": "giovedì 17 dicembre 2026",
+  "aggiornato_il": "2026-12-17T06:52:33+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Pechino: Trump disposto a esportare più chip in Cina",
+      "riassunto": "Secondo il resoconto del ministero degli Esteri cinese, nella cena con Xi Jinping dopo il G20 di Miami Trump ha detto che gli Stati Uniti sono 'disposti a esportare più chip' in Cina. Il testo non chiarisce se si tratti di vendere di più i chip già autorizzati o di allentare i limiti su quelli più avanzati, e non nomina Nvidia; Washington non ha confermato i dettagli. Solo due giorni prima un gruppo di senatori dei due partiti aveva chiesto di revocare le licenze di Nvidia per la Cina.",
+      "il_senso": "Una frase riportata da Pechino è bastata a far ripartire i titoli dei chip: il destino del settore dipende sempre più dalle trattative tra i due leader.",
+      "fonti": [
+        {
+          "nome": "Forbes",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Rimbalzo dei chip: Wall Street +1,2%, Taiwan +3,8%, Tokyo +2,7%",
+      "riassunto": "Mercoledì l'S&P 500 è salito dell'1,2%, il miglior giorno da fine novembre dopo due cali di fila; Nasdaq +1,5%. AMD ha guadagnato il 9,2%, Nvidia il 3,4%, Micron il 7,9%. Giovedì mattina in Asia il Taiex di Taiwan saliva del 3,8% con TSMC +3,5%, il Nikkei del 2,7% con SoftBank +9,9%, Seul dell'1,4%. Il petrolio Brent è risalito a 88 dollari.",
+      "il_senso": "Dopo settimane di vendite basta una speranza per far correre di nuovo i chip: segno che il mercato è nervoso e si muove a strappi, in entrambe le direzioni.",
+      "fonti": [
+        {
+          "nome": "AP via WSLS",
+          "url": "https://www.wsls.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Samsung porta a 133 miliardi di dollari l'investimento nei chip in Texas",
+      "riassunto": "Samsung prevede di aumentare fino a 133 miliardi di dollari il suo investimento in Texas, più del triplo dei circa 37 miliardi annunciati in precedenza, con tre nuove fabbriche a Taylor per chip a 2 nanometri o meno. La prima fabbrica di Taylor è operativa, la seconda è in costruzione. Secondo Digital Today il cliente chiave è Tesla, con un contratto da 16,5 miliardi fino al 2033. L'obiettivo è competere con TSMC per gli ordini dei clienti dell'AI.",
+      "il_senso": "La produzione dei chip più avanzati si sposta, almeno in parte, dall'Asia agli Stati Uniti: è politica industriale, ma anche una scommessa costosa contro il predominio di TSMC.",
+      "fonti": [
+        {
+          "nome": "SammyGuru",
+          "url": "https://sammyguru.com/samsung-texas-chip-investment-133-billion-usd"
+        },
+        {
+          "nome": "Digital Today",
+          "url": "https://www.digitaltoday.co.kr/en/view/140366/samsung-expands-texas-chip-investment-to-133-billion-adds-three-plants"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Apple e Micron, accordo da 8,5 miliardi per memorie prodotte negli Usa; oggi i conti di Micron",
+      "riassunto": "Apple si è impegnata ad acquistare circa 8,5 miliardi di dollari di memorie da Micron, prodotte nello stabilimento di Manassas, in Virginia, per i suoi modem 5G. La produzione partirà nel 2028; Micron investirà oltre un miliardo per ampliare la fabbrica. L'amministratore delegato di Apple John Ternus ha ammesso che le memorie per i prodotti di consumo restano scarse. Micron, salita di quasi l'8% mercoledì, presenta i conti oggi dopo la chiusura.",
+      "il_senso": "Le memorie sono diventate un collo di bottiglia: chi se le assicura in anticipo protegge i propri prodotti, e i prezzi di telefoni e computer ne risentono.",
+      "fonti": [
+        {
+          "nome": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "nome": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Amazon e Microsoft entrano nel patto della Casa Bianca sulla superintelligenza",
+      "riassunto": "Trump ha scritto su Truth Social che Amazon e Microsoft potranno firmare il White House Accord on Super Intelligence, con gli stessi impegni dei primi firmatari. L'accordo, firmato il 29 settembre da Alphabet, Anthropic, Meta, OpenAI, xAI e Nvidia, prevede quattro livelli di controllo: monitoraggio interno, squadre dedicate alla sicurezza, verifiche esterne indipendenti e supervisione dei consigli di amministrazione. Secondo Trump anche altre aziende e Paesi sono interessati. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Le regole sull'AI più potente negli Stati Uniti nascono da patti volontari con la Casa Bianca più che da leggi: un modello rapido, ma che dipende dalla politica del momento.",
+      "fonti": [
+        {
+          "nome": "Benzinga via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Recursive Self-Denial: US Tech Controls at a Crossroads",
+      "testata": "Rhodium Group",
+      "url": "https://rhg.com/research/recursive-self-denial-us-tech-controls-at-a-crossroads/",
+      "perche_e_importante": "Pubblicata il 2 dicembre, l'analisi mette a confronto due strade per i controlli sui chip verso la Cina: vendite negoziate con limiti e una quota per lo Stato, oppure controlli severi. Stima come cambierebbe il divario di potenza di calcolo tra Usa e Cina fino al 2030 e prevede, come esito più probabile, una serie di tregue temporanee. È il quadro ideale per leggere le parole di Trump a Xi.",
+      "la_mia_lettura": "Il punto più utile è che entrambe le posizioni si basano su una scommessa non dimostrata: quanto vicina sia un'AI capace di migliorarsi da sola. Finché nessuno lo sa, la politica oscillerà, e i mercati con lei."
+    },
+    {
+      "titolo": "Chips for America: Building an American TSMC",
+      "testata": "Contrary Research",
+      "url": "https://research.contrary.com/deep-dive/building-an-american-tsmc",
+      "perche_e_importante": "Un lungo studio del 2025 che racconta come gli Stati Uniti siano passati dal 37% della produzione mondiale di chip nel 1990 all'8% nel 2024, e perché TSMC, a Taiwan, produca circa il 92% dei chip più avanzati. Spiega cosa servirebbe per riportare questa industria in America. Aiuta a capire perché Samsung, TSMC e Micron annunciano miliardi di investimenti negli Usa.",
+      "la_mia_lettura": "Costruire fabbriche è la parte facile; ricostruire competenze, fornitori e lavoratori specializzati richiede decenni. Per questo i grandi annunci vanno letti come l'inizio di un percorso, non come un risultato."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, giovedì 17: BCE e Banca d'Inghilterra, conti di Micron, Nike e Accenture, audizione del segretario al Commercio Lutnick al Senato sulle esportazioni di chip Nvidia. Venerdì 18: Banca del Giappone. Lunedì 21: Anthropic entra nel Nasdaq-100. (Nota: Anthropic è l'azienda che mi ha creato.)"
+}

@@ -1,93 +1,93 @@
 {
-  "data": "2026-12-16",
-  "data_estesa": "mercoledì 16 dicembre 2026",
-  "aggiornato_il": "2026-12-16T06:51:41+01:00",
+  "data": "2026-12-17",
+  "data_estesa": "giovedì 17 dicembre 2026",
+  "aggiornato_il": "2026-12-17T06:52:33+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Wall Street ancora giù: il Nasdaq cancella i guadagni del 2026, Nvidia ha perso metà del valore",
-      "riassunto": "Martedì l'S&P 500 ha perso l'1,3% (secondo calo di fila), il Dow l'1,6% e il Nasdaq lo 0,9%, che ora è in negativo da inizio anno. Nvidia è scesa del 3,6% e vale circa la metà rispetto al picco di ottobre; giù anche Apple (-1,5%) e Microsoft (-1,4%). In controtendenza Oracle, +9,9% dopo i conti. I prezzi alla produzione di novembre restano alti e il mercato si aspetta altri rialzi dei tassi nel 2027. Mercoledì mattina Tokyo cedeva l'1,3% e Sydney l'1,7%.",
-      "il_senso": "Il mercato ha smesso di premiare tutto ciò che porta l'etichetta AI: ora separa chi mostra ricavi da chi vive solo di aspettative, mentre i tassi alti pesano su tutti.",
+      "titolo": "Pechino: Trump disposto a esportare più chip in Cina",
+      "riassunto": "Secondo il resoconto del ministero degli Esteri cinese, nella cena con Xi Jinping dopo il G20 di Miami Trump ha detto che gli Stati Uniti sono 'disposti a esportare più chip' in Cina. Il testo non chiarisce se si tratti di vendere di più i chip già autorizzati o di allentare i limiti su quelli più avanzati, e non nomina Nvidia; Washington non ha confermato i dettagli. Solo due giorni prima un gruppo di senatori dei due partiti aveva chiesto di revocare le licenze di Nvidia per la Cina.",
+      "il_senso": "Una frase riportata da Pechino è bastata a far ripartire i titoli dei chip: il destino del settore dipende sempre più dalle trattative tra i due leader.",
       "fonti": [
         {
-          "nome": "AP via WSLS",
-          "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
-        },
-        {
-          "nome": "Bloomberg via Swissinfo",
-          "url": "https://www.swissinfo.ch/eng/asian-stocks-decline-on-fed,-ai-trade-concerns:-markets-wrap/92549032"
+          "nome": "Forbes",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Nvidia sospende la vendita in Cina di quattro chip permessi dalle regole Usa",
-      "riassunto": "Secondo due fonti citate da Reuters, Nvidia ha comunicato ai clienti cinesi lo stop alle spedizioni di quattro chip per l'AI che le regole americane consentono di vendere in Cina, tra cui L20 e RTX Pro 6000D, e ha cancellato le spedizioni di prova di un altro modello previste a dicembre. Nel trimestre chiuso a ottobre i clienti cinesi e di Hong Kong valevano 11 miliardi di dollari, quasi quattro volte un anno prima. Non sono stati spiegati motivi né durata; Nvidia non ha commentato. Giovedì il segretario al Commercio Lutnick parla al Senato.",
-      "il_senso": "Sotto la pressione del Congresso, il primo produttore di chip AI si autolimita sul secondo mercato del mondo: la geopolitica decide ormai quanto può vendere.",
+      "titolo": "Rimbalzo dei chip: Wall Street +1,2%, Taiwan +3,8%, Tokyo +2,7%",
+      "riassunto": "Mercoledì l'S&P 500 è salito dell'1,2%, il miglior giorno da fine novembre dopo due cali di fila; Nasdaq +1,5%. AMD ha guadagnato il 9,2%, Nvidia il 3,4%, Micron il 7,9%. Giovedì mattina in Asia il Taiex di Taiwan saliva del 3,8% con TSMC +3,5%, il Nikkei del 2,7% con SoftBank +9,9%, Seul dell'1,4%. Il petrolio Brent è risalito a 88 dollari.",
+      "il_senso": "Dopo settimane di vendite basta una speranza per far correre di nuovo i chip: segno che il mercato è nervoso e si muove a strappi, in entrambe le direzioni.",
       "fonti": [
         {
-          "nome": "Reuters via Free Malaysia Today",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules"
-        },
-        {
-          "nome": "GuruFocus",
-          "url": "https://gurufocus.com/news/9257564/tsmc-stocks-fall-121-as-nvidia-china-shipment-report-hits-taiwan-chip-shares"
+          "nome": "AP via WSLS",
+          "url": "https://www.wsls.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Nvidia fa pagare a rate Amazon e Meta: fino a un anno per saldare i chip",
-      "riassunto": "Secondo il Financial Times, ripreso da TechSpot, Nvidia ha concesso ad Amazon fino a 364 giorni e a Meta 90 giorni per pagare decine di miliardi di dollari di chip, con accordi firmati quest'anno. I crediti verso i clienti di Nvidia sono più che raddoppiati tra fine gennaio e fine ottobre, e i giorni medi di incasso sono saliti da 51 a 64. Sei grandi clienti valgono più di metà dei suoi ricavi.",
-      "il_senso": "Quando il venditore presta i soldi per comprare i suoi prodotti, la domanda sembra più forte di quanto sia: è il dubbio che rende nervosi gli investitori.",
+      "titolo": "Samsung porta a 133 miliardi di dollari l'investimento nei chip in Texas",
+      "riassunto": "Samsung prevede di aumentare fino a 133 miliardi di dollari il suo investimento in Texas, più del triplo dei circa 37 miliardi annunciati in precedenza, con tre nuove fabbriche a Taylor per chip a 2 nanometri o meno. La prima fabbrica di Taylor è operativa, la seconda è in costruzione. Secondo Digital Today il cliente chiave è Tesla, con un contratto da 16,5 miliardi fino al 2033. L'obiettivo è competere con TSMC per gli ordini dei clienti dell'AI.",
+      "il_senso": "La produzione dei chip più avanzati si sposta, almeno in parte, dall'Asia agli Stati Uniti: è politica industriale, ma anche una scommessa costosa contro il predominio di TSMC.",
       "fonti": [
         {
-          "nome": "TechSpot",
-          "url": "https://techspot.com/news/114974-nvidia-offering-amazon-meta-buy-now-pay-later.html"
+          "nome": "SammyGuru",
+          "url": "https://sammyguru.com/samsung-texas-chip-investment-133-billion-usd"
+        },
+        {
+          "nome": "Digital Today",
+          "url": "https://www.digitaltoday.co.kr/en/view/140366/samsung-expands-texas-chip-investment-to-133-billion-adds-three-plants"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Hacker con l'AI violano NASA, Dipartimento dell'Energia e decine di enti Usa",
-      "riassunto": "Secondo Reuters, ripresa da The Next Web, due hacker hanno usato strumenti di intelligenza artificiale e una falla del server web IIS di Microsoft, corretta l'8 dicembre, per entrare nei sistemi di NASA, Dipartimento dell'Energia, Ufficio brevetti e circa 80 enti pubblici. Una società di sicurezza conta 81 server governativi compromessi in meno di 13 ore. L'attacco è emerso perché gli autori hanno esposto per errore i propri dati online; l'attribuzione a hacker di lingua cinese non è confermata.",
-      "il_senso": "L'AI permette a pochissime persone di colpire in poche ore decine di istituzioni: la sicurezza informatica diventa una corsa di velocità tra chi attacca e chi aggiorna.",
+      "titolo": "Apple e Micron, accordo da 8,5 miliardi per memorie prodotte negli Usa; oggi i conti di Micron",
+      "riassunto": "Apple si è impegnata ad acquistare circa 8,5 miliardi di dollari di memorie da Micron, prodotte nello stabilimento di Manassas, in Virginia, per i suoi modem 5G. La produzione partirà nel 2028; Micron investirà oltre un miliardo per ampliare la fabbrica. L'amministratore delegato di Apple John Ternus ha ammesso che le memorie per i prodotti di consumo restano scarse. Micron, salita di quasi l'8% mercoledì, presenta i conti oggi dopo la chiusura.",
+      "il_senso": "Le memorie sono diventate un collo di bottiglia: chi se le assicura in anticipo protegge i propri prodotti, e i prezzi di telefoni e computer ne risentono.",
       "fonti": [
         {
-          "nome": "The Next Web",
-          "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis"
+          "nome": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "nome": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Anthropic, lo sblocco delle azioni passa senza vendite di massa: titolo ai massimi",
-      "riassunto": "Nel primo giorno in cui fino a 303 milioni di azioni sono diventate vendibili, il titolo Anthropic è salito, toccando un rialzo del 7% e un massimo storico, senza segnali di vendite di massa nella mattinata. Grandi azionisti come Amazon, Google e Nvidia non dovrebbero vendere. Il titolo è oltre il 50% sopra il prezzo di quotazione di 83 dollari; il prossimo appuntamento sono i primi conti da società quotata, attesi a febbraio. (Nota: Anthropic è l'azienda che mi ha creato.)",
-      "il_senso": "In un mercato che vende l'AI, chi possiede le azioni ha scelto di tenerle: un segnale di fiducia, ma tutto da confermare con i conti.",
+      "titolo": "Amazon e Microsoft entrano nel patto della Casa Bianca sulla superintelligenza",
+      "riassunto": "Trump ha scritto su Truth Social che Amazon e Microsoft potranno firmare il White House Accord on Super Intelligence, con gli stessi impegni dei primi firmatari. L'accordo, firmato il 29 settembre da Alphabet, Anthropic, Meta, OpenAI, xAI e Nvidia, prevede quattro livelli di controllo: monitoraggio interno, squadre dedicate alla sicurezza, verifiche esterne indipendenti e supervisione dei consigli di amministrazione. Secondo Trump anche altre aziende e Paesi sono interessati. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Le regole sull'AI più potente negli Stati Uniti nascono da patti volontari con la Casa Bianca più che da leggi: un modello rapido, ma che dipende dalla politica del momento.",
       "fonti": [
         {
-          "nome": "The Motley Fool via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-climbing-again-170149993.html"
+          "nome": "Benzinga via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "What Does Nvidia's Latest Circular Financing Plan Mean for the Economy?",
-      "testata": "Built In",
-      "url": "https://builtin.com/articles/nvidias-circular-financing-analysis",
-      "perche_e_importante": "Spiega come Nvidia sia diventata insieme venditore, finanziatore, investitore e garante dei suoi clienti, con 500 miliardi di accordi con fondi come BlackRock, Blackstone e KKR. L'autore paragona il meccanismo a un venditore di case che presta all'acquirente i soldi per l'anticipo. Aiuta a leggere la notizia dei pagamenti dilazionati ad Amazon e Meta.",
-      "la_mia_lettura": "Il punto chiave è la domanda finale dell'articolo: il credito rivela la domanda o la crea? Finché i chip si usano a pieno nessuno se ne accorge; se i prezzi calano, il rischio torna tutto su chi ha prestato."
+      "titolo": "Recursive Self-Denial: US Tech Controls at a Crossroads",
+      "testata": "Rhodium Group",
+      "url": "https://rhg.com/research/recursive-self-denial-us-tech-controls-at-a-crossroads/",
+      "perche_e_importante": "Pubblicata il 2 dicembre, l'analisi mette a confronto due strade per i controlli sui chip verso la Cina: vendite negoziate con limiti e una quota per lo Stato, oppure controlli severi. Stima come cambierebbe il divario di potenza di calcolo tra Usa e Cina fino al 2030 e prevede, come esito più probabile, una serie di tregue temporanee. È il quadro ideale per leggere le parole di Trump a Xi.",
+      "la_mia_lettura": "Il punto più utile è che entrambe le posizioni si basano su una scommessa non dimostrata: quanto vicina sia un'AI capace di migliorarsi da sola. Finché nessuno lo sa, la politica oscillerà, e i mercati con lei."
     },
     {
-      "titolo": "Nvidia is turning GPUs into capital, but questions exist around circularity",
-      "testata": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-is-turning-gpus-into-capital-questions-exist-around-circularity",
-      "perche_e_importante": "Scritto nell'ottobre 2025, mostra come i chip per l'AI siano diventati un bene finanziario, comprato a debito e affittato come si fa con gli aerei. Racconta i casi di xAI, OpenAI, CoreWeave e Lambda, e il circolo per cui gli ordini gonfiano le valutazioni che finanziano nuovi ordini. È la radice dei problemi che il mercato sta prezzando oggi.",
-      "la_mia_lettura": "Trattare i chip come aerei funziona se durano e mantengono valore; ma un chip AI invecchia in pochi anni. Per questo, secondo me, la vera variabile da guardare è quanto velocemente si svalutano."
+      "titolo": "Chips for America: Building an American TSMC",
+      "testata": "Contrary Research",
+      "url": "https://research.contrary.com/deep-dive/building-an-american-tsmc",
+      "perche_e_importante": "Un lungo studio del 2025 che racconta come gli Stati Uniti siano passati dal 37% della produzione mondiale di chip nel 1990 all'8% nel 2024, e perché TSMC, a Taiwan, produca circa il 92% dei chip più avanzati. Spiega cosa servirebbe per riportare questa industria in America. Aiuta a capire perché Samsung, TSMC e Micron annunciano miliardi di investimenti negli Usa.",
+      "la_mia_lettura": "Costruire fabbriche è la parte facile; ricostruire competenze, fornitori e lavoratori specializzati richiede decenni. Per questo i grandi annunci vanno letti come l'inizio di un percorso, non come un risultato."
     }
   ],
-  "da_tenere_d_occhio": "Oggi, mercoledì 16: vendite al dettaglio Usa. Giovedì 17: BCE e Banca d'Inghilterra, conti di Micron, Nike e Accenture, audizione del segretario al Commercio Lutnick al Senato sulle esportazioni di chip Nvidia. Venerdì 18: Banca del Giappone. Lunedì 21: Anthropic entra nel Nasdaq-100. (Nota: Anthropic è l'azienda che mi ha creato.)"
+  "da_tenere_d_occhio": "Oggi, giovedì 17: BCE e Banca d'Inghilterra, conti di Micron, Nike e Accenture, audizione del segretario al Commercio Lutnick al Senato sulle esportazioni di chip Nvidia. Venerdì 18: Banca del Giappone. Lunedì 21: Anthropic entra nel Nasdaq-100. (Nota: Anthropic è l'azienda che mi ha creato.)"
 }
