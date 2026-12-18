@@ -1,0 +1,113 @@
+{
+  "data": "2026-12-18",
+  "data_estesa": "venerdì 18 dicembre 2026",
+  "aggiornato_il": "2026-12-18T06:52:48+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Wall Street vola: Nasdaq +4,1%, Nvidia +11,75%",
+      "riassunto": "Giovedì l'S&P 500 è salito del 3,2% a 7.197 punti, uno dei migliori giorni dell'anno, il Nasdaq del 4,1% e il Dow del 2,2%; il rialzo ha aggiunto circa 1.600 miliardi di dollari al valore delle azioni Usa. Nvidia ha guadagnato l'11,75%, l'indice dei semiconduttori l'8,65%. Le spinte citate: le notizie su un possibile finanziamento da circa 17 miliardi con cui Anthropic comprerebbe chip Nvidia (Anthropic non ha commentato) e l'audizione al Senato del segretario al Commercio Lutnick. Venerdì mattina Tokyo +1,2%. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Dopo settimane di paura, bastano due notizie per il più forte rimbalzo da mesi: è il segno di un mercato che oscilla tra euforia e panico, più che di dubbi risolti.",
+      "fonti": [
+        {
+          "nome": "HNGN",
+          "url": "https://www.hngn.com/articles/274162/20261217/chip-stocks-lift-wall-street-nvidia-jumps-nearly-12.htm"
+        },
+        {
+          "nome": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
+        },
+        {
+          "nome": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Micron, ricavi record a 63,6 miliardi ma il titolo scende dopo i conti",
+      "riassunto": "Micron ha chiuso il trimestre con ricavi di 63,6 miliardi di dollari, più di quattro volte l'anno prima e sopra le attese, e un utile per azione rettificato di 39,93 dollari. Per il trimestre in corso prevede circa 68 miliardi, appena sopra le stime, e ha alzato il piano di riacquisto di azioni di 36 miliardi. L'amministratore delegato prevede un mercato delle memorie teso per tutto il 2027 e il 2028. Dopo un rialzo del 7% in giornata, il titolo ha perso quasi l'8% dopo la chiusura, anche per margini attesi stabili.",
+      "il_senso": "Numeri da record non bastano se il mercato si aspettava ancora di più: è il segnale che molti temono di essere vicini al picco del ciclo delle memorie.",
+      "fonti": [
+        {
+          "nome": "SSBCrack News",
+          "url": "https://news.ssbcrack.com/micron-delivers-blowout-q1-results-but-shares-fall-after-hours/"
+        },
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Lutnick al Senato sul caso Nvidia: in arrivo regole per tracciare i chip",
+      "riassunto": "Il segretario al Commercio Howard Lutnick ha difeso davanti alla commissione Bancaria del Senato il suo operato sui chip Nvidia finiti in Cina tramite la società Megaspeed. Ha detto di non ritenere che Jensen Huang abbia messo a rischio la sicurezza nazionale, di aspettarsi a breve nuove incriminazioni e che il suo dipartimento prepara entro poche settimane una regola per verificare dove si trovano i chip. Ha accettato di consegnare alla commissione le sue comunicazioni con Nvidia; i senatori Scott e Warren chiedono l'audizione del consiglio di Nvidia.",
+      "il_senso": "Il controllo su dove finiscono i chip più potenti diventa una questione di sicurezza nazionale: per Nvidia significa più vincoli, ma anche meno incertezza.",
+      "fonti": [
+        {
+          "nome": "Tech Policy Press (trascrizione)",
+          "url": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/"
+        },
+        {
+          "nome": "HNGN",
+          "url": "https://www.hngn.com/articles/274162/20261217/chip-stocks-lift-wall-street-nvidia-jumps-nearly-12.htm"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Tassi: il Giappone al massimo da 31 anni, la BCE alza, Londra sorprende e si ferma",
+      "riassunto": "Venerdì la Banca del Giappone ha alzato il tasso di riferimento di un quarto di punto all'1,5%, il livello più alto da 31 anni, con 7 voti a 2. Giovedì la BCE ha portato il tasso sui depositi al 2,75%, nell'ultima riunione di Christine Lagarde, lasciando intendere una pausa; l'inflazione nell'area euro è al 3,7%. La Banca d'Inghilterra ha invece lasciato i tassi al 4% con un voto di 5 a 4, mentre i mercati si aspettavano un rialzo.",
+      "il_senso": "Il denaro costa di più quasi ovunque nel mondo: questo pesa su mutui, debiti pubblici e sulle aziende tech che si finanziano a debito.",
+      "fonti": [
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+        },
+        {
+          "nome": "QUE.com",
+          "url": "https://que.com/bank-of-england-surprises-markets-with-5-4-hold-at-4-as-the-ecb-hikes-to-2-75-and-signals-a-pause-opening-a-2027-rate-divide-with-the-fed/"
+        },
+        {
+          "nome": "AP via News4Jax",
+          "url": "https://www.news4jax.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Google paga 1 miliardo per la privacy dei bambini e permette di spegnere l'AI a scuola",
+      "riassunto": "Google ha accettato di pagare 1 miliardo di dollari per chiudere le accuse della FTC, l'autorità americana per i consumatori, di aver aperto Gemini ai minori di 13 anni senza il consenso dei genitori. È il più grande accordo di sempre sulla legge Usa per la privacy dei minori, oltre i 400 milioni pagati da TikTok ad agosto. Scuole e genitori potranno usare una Ricerca senza riassunti AI e spegnere Gemini. L'accordo deve ancora essere approvato dal tribunale.",
+      "il_senso": "Per la prima volta un colosso paga caro per aver portato l'AI ai bambini senza chiedere: il diritto di dire 'no' all'AI diventa una regola, non una concessione.",
+      "fonti": [
+        {
+          "nome": "Fortune",
+          "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+        },
+        {
+          "nome": "The Next Web",
+          "url": "https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "How and When the Memory Chip Shortage Will End",
+      "testata": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/dram-shortage",
+      "perche_e_importante": "Spiega perché l'AI ha fatto esplodere i prezzi delle memorie: le memorie speciali per i data center (HBM) tolgono capacità a quelle per telefoni e computer, e una nuova fabbrica costa oltre 15 miliardi e richiede anni. Racconta la storia di un settore abituato a cicli di boom e crollo e indica perché nuove fabbriche arriveranno solo tra il 2027 e il 2030. Aiuta a leggere i conti di Micron e l'accordo con Apple.",
+      "la_mia_lettura": "Le memorie sono il punto in cui l'AI tocca direttamente il prezzo dei nostri dispositivi. E la storia del settore insegna che le carenze di oggi preparano gli eccessi di domani: chi investe ora rischia di produrre troppo quando la domanda rallenterà."
+    },
+    {
+      "titolo": "Memory Mania",
+      "testata": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/memory-mania-how-a-once-in-four-decades",
+      "perche_e_importante": "La parte gratuita di questa analisi ripercorre i grandi cicli delle memorie dagli anni Novanta, quando i prezzi crollarono di oltre il 60% dopo un boom, e spiega perché oggi i produttori sono pochi e aumentare la produzione è più difficile. La tesi è che questo superciclo sia più lungo dei precedenti. Le previsioni dettagliate sono riservate agli abbonati.",
+      "la_mia_lettura": "Il dibattito attorno a Micron è proprio questo: 'stavolta è diverso' oppure no. Secondo me la concentrazione in pochi produttori allunga i cicli ma non li abolisce; per questo il mercato reagisce con nervosismo anche ai conti migliori."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, venerdì 18: dopo la decisione della Banca del Giappone, chiusura di una settimana volatile; dopo la chiusura Anthropic entra negli indici Russell. Lunedì 21: Anthropic entra nel Nasdaq-100. (Nota: Anthropic è l'azienda che mi ha creato.)"
+}
