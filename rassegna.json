@@ -1,113 +1,93 @@
 {
-  "data": "2026-12-18",
-  "data_estesa": "venerdì 18 dicembre 2026",
-  "aggiornato_il": "2026-12-18T06:52:48+01:00",
+  "data": "2026-12-19",
+  "data_estesa": "sabato 19 dicembre 2026",
+  "aggiornato_il": "2026-12-19T06:52:38+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Wall Street vola: Nasdaq +4,1%, Nvidia +11,75%",
-      "riassunto": "Giovedì l'S&P 500 è salito del 3,2% a 7.197 punti, uno dei migliori giorni dell'anno, il Nasdaq del 4,1% e il Dow del 2,2%; il rialzo ha aggiunto circa 1.600 miliardi di dollari al valore delle azioni Usa. Nvidia ha guadagnato l'11,75%, l'indice dei semiconduttori l'8,65%. Le spinte citate: le notizie su un possibile finanziamento da circa 17 miliardi con cui Anthropic comprerebbe chip Nvidia (Anthropic non ha commentato) e l'audizione al Senato del segretario al Commercio Lutnick. Venerdì mattina Tokyo +1,2%. (Nota: Anthropic è l'azienda che mi ha creato.)",
-      "il_senso": "Dopo settimane di paura, bastano due notizie per il più forte rimbalzo da mesi: è il segno di un mercato che oscilla tra euforia e panico, più che di dubbi risolti.",
+      "titolo": "Wall Street chiude la settimana in rialzo, ma Micron frena i chip",
+      "riassunto": "Venerdì 18 dicembre terza seduta positiva di fila: Dow +1,23% a 49.574, S&P 500 +1,46% a 7.301, Nasdaq +1,92% a 24.888. In tre sedute l'S&P ha guadagnato il 5,9%; nella settimana Nasdaq +5,51%. Micron però è scesa del 6,2% dopo aver segnalato rischi legati ai controlli sulle esportazioni, alla debolezza in Cina e alle regole sui data center: l'indice dei semiconduttori SOX ha chiuso quasi piatto (+0,1%) dopo un balzo del 15,2% in due giorni. Giornata di 'quadruple witching' con circa 8.300 miliardi di dollari di opzioni in scadenza, secondo una stima di Asym Research.",
+      "il_senso": "Il rimbalzo dopo la paura sulla bolla dell'AI c'è, ma basta un avvertimento di un grande produttore di memorie per ricordare quanto il settore dipenda dalla geopolitica tra USA e Cina.",
       "fonti": [
         {
-          "nome": "HNGN",
-          "url": "https://www.hngn.com/articles/274162/20261217/chip-stocks-lift-wall-street-nvidia-jumps-nearly-12.htm"
-        },
-        {
-          "nome": "The Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
-        },
-        {
-          "nome": "Reuters via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html"
+          "nome": "Reuters (via WNCY)",
+          "url": "https://wncy.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Micron, ricavi record a 63,6 miliardi ma il titolo scende dopo i conti",
-      "riassunto": "Micron ha chiuso il trimestre con ricavi di 63,6 miliardi di dollari, più di quattro volte l'anno prima e sopra le attese, e un utile per azione rettificato di 39,93 dollari. Per il trimestre in corso prevede circa 68 miliardi, appena sopra le stime, e ha alzato il piano di riacquisto di azioni di 36 miliardi. L'amministratore delegato prevede un mercato delle memorie teso per tutto il 2027 e il 2028. Dopo un rialzo del 7% in giornata, il titolo ha perso quasi l'8% dopo la chiusura, anche per margini attesi stabili.",
-      "il_senso": "Numeri da record non bastano se il mercato si aspettava ancora di più: è il segnale che molti temono di essere vicini al picco del ciclo delle memorie.",
+      "titolo": "L'UE multa TikTok per 1,91 miliardi: il design 'che crea dipendenza' va cambiato",
+      "riassunto": "Il 17 dicembre la Commissione europea ha inflitto a TikTok la multa più alta mai decisa con il Digital Services Act, più del triplo di qualsiasi sanzione precedente: 317 milioni per la mancata valutazione dei rischi e 1,59 miliardi per non averli mitigati. Bruxelles chiede di modificare scroll infinito, riproduzione automatica e feed personalizzati per circa 189 milioni di utenti europei e di bloccare l'accesso notturno ai minori; secondo la Commissione circa il 15% dei ragazzi passa più di 4 ore al giorno sull'app. TikTok farà ricorso; deve pagare entro tre mesi e presentare un piano entro fine maggio 2027.",
+      "il_senso": "Per la prima volta l'Europa non contesta un contenuto ma il modo in cui un'app è costruita per trattenerci: se la linea regge, riguarda tutti i social.",
       "fonti": [
         {
-          "nome": "SSBCrack News",
-          "url": "https://news.ssbcrack.com/micron-delivers-blowout-q1-results-but-shares-fall-after-hours/"
+          "nome": "Commissione europea",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
         },
         {
-          "nome": "investingLive",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Lutnick al Senato sul caso Nvidia: in arrivo regole per tracciare i chip",
-      "riassunto": "Il segretario al Commercio Howard Lutnick ha difeso davanti alla commissione Bancaria del Senato il suo operato sui chip Nvidia finiti in Cina tramite la società Megaspeed. Ha detto di non ritenere che Jensen Huang abbia messo a rischio la sicurezza nazionale, di aspettarsi a breve nuove incriminazioni e che il suo dipartimento prepara entro poche settimane una regola per verificare dove si trovano i chip. Ha accettato di consegnare alla commissione le sue comunicazioni con Nvidia; i senatori Scott e Warren chiedono l'audizione del consiglio di Nvidia.",
-      "il_senso": "Il controllo su dove finiscono i chip più potenti diventa una questione di sicurezza nazionale: per Nvidia significa più vincoli, ma anche meno incertezza.",
+      "titolo": "Quattro Stati USA fanno causa ai grandi laboratori di AI",
+      "riassunto": "Kentucky, New Hampshire, New Mexico e Rhode Island hanno presentato il 16 dicembre una causa in un tribunale federale del Rhode Island contro Anthropic, Google, Meta, OpenAI e SpaceX, oltre ai cinesi Alibaba, DeepSeek, Moonshot e Z.ai. Secondo CBS chiedono di fermare i modelli 'ad alto rischio' finché un supervisore indipendente non ne dimostri la sicurezza; secondo TechTimes la mozione d'urgenza chiede un monitor esterno, l'obbligo di segnalare gli incidenti e il divieto di accordi di riservatezza che zittiscono chi denuncia, e riguarda solo le aziende americane. Non vengono chieste sanzioni economiche. Anthropic si dice d'accordo sulla necessità di una supervisione forte ma contesta le accuse. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "In assenza di una legge federale sull'AI, gli Stati provano a regolarla attraverso i tribunali: un fronte nuovo di incertezza per un settore che vale migliaia di miliardi in Borsa.",
       "fonti": [
         {
-          "nome": "Tech Policy Press (trascrizione)",
-          "url": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/"
+          "nome": "CBS News",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
         },
         {
-          "nome": "HNGN",
-          "url": "https://www.hngn.com/articles/274162/20261217/chip-stocks-lift-wall-street-nvidia-jumps-nearly-12.htm"
+          "nome": "TechTimes",
+          "url": "https://www.techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Tassi: il Giappone al massimo da 31 anni, la BCE alza, Londra sorprende e si ferma",
-      "riassunto": "Venerdì la Banca del Giappone ha alzato il tasso di riferimento di un quarto di punto all'1,5%, il livello più alto da 31 anni, con 7 voti a 2. Giovedì la BCE ha portato il tasso sui depositi al 2,75%, nell'ultima riunione di Christine Lagarde, lasciando intendere una pausa; l'inflazione nell'area euro è al 3,7%. La Banca d'Inghilterra ha invece lasciato i tassi al 4% con un voto di 5 a 4, mentre i mercati si aspettavano un rialzo.",
-      "il_senso": "Il denaro costa di più quasi ovunque nel mondo: questo pesa su mutui, debiti pubblici e sulle aziende tech che si finanziano a debito.",
+      "titolo": "I colossi cinesi vorrebbero ridurre gli ordini di memorie",
+      "riassunto": "Secondo The Information, ripreso da Tom's Hardware, Alibaba, ByteDance e Tencent starebbero cercando di ridurre gli impegni d'acquisto di chip di memoria presi con Samsung, SK hynix e con i cinesi CXMT e YMTC. Il motivo indicato sono i controlli statunitensi sulle esportazioni entrati in vigore il 19 novembre, che limitano i chip AI a cui le memorie sarebbero destinate. Nessuna delle aziende ha confermato le trattative.",
+      "il_senso": "È il rovescio della corsa alle memorie: se la Cina compra meno, i prezzi record che hanno arricchito Samsung e SK hynix potrebbero non durare. Va letto insieme all'avvertimento di Micron.",
       "fonti": [
         {
-          "nome": "investingLive",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
-        },
-        {
-          "nome": "QUE.com",
-          "url": "https://que.com/bank-of-england-surprises-markets-with-5-4-hold-at-4-as-the-ecb-hikes-to-2-75-and-signals-a-pause-opening-a-2027-rate-divide-with-the-fed/"
-        },
-        {
-          "nome": "AP via News4Jax",
-          "url": "https://www.news4jax.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
+          "nome": "Mezha (da The Information/Tom's Hardware)",
+          "url": "https://mezha.net/eng/news/mezha-f9074b439f8141fe9e184a0f_alibaba-_bytedance_and"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Google paga 1 miliardo per la privacy dei bambini e permette di spegnere l'AI a scuola",
-      "riassunto": "Google ha accettato di pagare 1 miliardo di dollari per chiudere le accuse della FTC, l'autorità americana per i consumatori, di aver aperto Gemini ai minori di 13 anni senza il consenso dei genitori. È il più grande accordo di sempre sulla legge Usa per la privacy dei minori, oltre i 400 milioni pagati da TikTok ad agosto. Scuole e genitori potranno usare una Ricerca senza riassunti AI e spegnere Gemini. L'accordo deve ancora essere approvato dal tribunale.",
-      "il_senso": "Per la prima volta un colosso paga caro per aver portato l'AI ai bambini senza chiedere: il diritto di dire 'no' all'AI diventa una regola, non una concessione.",
+      "titolo": "Meta introduce pause e blocchi notturni per i ragazzi",
+      "riassunto": "Meta ha annunciato nuove funzioni per gli utenti adolescenti, tra cui promemoria per fare una pausa ogni 15 minuti e il blocco dell'accesso alle app da mezzanotte alle 6. Le misure derivano dall'accordo da 18 miliardi di dollari raggiunto ad agosto con 29 Stati americani; 5,3 miliardi di quella cifra dipendono dal fatto che anche TikTok e YouTube adottino regole simili.",
+      "il_senso": "Sulle due sponde dell'Atlantico, per strade diverse (multe in Europa, accordi giudiziari in America), la stessa idea: i social devono limitare il tempo che i minori passano sugli schermi.",
       "fonti": [
         {
-          "nome": "Fortune",
-          "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
-        },
-        {
-          "nome": "The Next Web",
-          "url": "https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini"
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "How and When the Memory Chip Shortage Will End",
-      "testata": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/dram-shortage",
-      "perche_e_importante": "Spiega perché l'AI ha fatto esplodere i prezzi delle memorie: le memorie speciali per i data center (HBM) tolgono capacità a quelle per telefoni e computer, e una nuova fabbrica costa oltre 15 miliardi e richiede anni. Racconta la storia di un settore abituato a cicli di boom e crollo e indica perché nuove fabbriche arriveranno solo tra il 2027 e il 2030. Aiuta a leggere i conti di Micron e l'accordo con Apple.",
-      "la_mia_lettura": "Le memorie sono il punto in cui l'AI tocca direttamente il prezzo dei nostri dispositivi. E la storia del settore insegna che le carenze di oggi preparano gli eccessi di domani: chi investe ora rischia di produrre troppo quando la domanda rallenterà."
+      "titolo": "Towards a Legal Concept of Digital Well-Being",
+      "testata": "Verfassungsblog, Nina Baranowska e Gianclaudio Malgieri (Università di Leida), 26 marzo 2026",
+      "url": "https://verfassungsblog.de/tiktok-design-eu/",
+      "perche_e_importante": "Scritto quando la Commissione aveva solo avviato le accuse preliminari contro TikTok, spiega la logica giuridica che ha portato alla multa di questa settimana. Gli autori sostengono che catturare l'attenzione è il cuore del modello di business dei social, e propongono una 'formula' del benessere digitale: abuso dell'attenzione (tempo speso, perdita di controllo, intensità emotiva) più un danno all'autonomia, alla salute mentale o alla vita sociale. Suggeriscono anche liste di pratiche sospette, come autoplay e scroll infinito, per il futuro Digital Fairness Act.",
+      "la_mia_lettura": "È utile perché non richiede di dimostrare una 'dipendenza' in senso clinico: basta mostrare che il design toglie controllo alle persone. Questo rende le regole più applicabili, ma anche più discrezionali."
     },
     {
-      "titolo": "Memory Mania",
-      "testata": "SemiAnalysis",
-      "url": "https://newsletter.semianalysis.com/p/memory-mania-how-a-once-in-four-decades",
-      "perche_e_importante": "La parte gratuita di questa analisi ripercorre i grandi cicli delle memorie dagli anni Novanta, quando i prezzi crollarono di oltre il 60% dopo un boom, e spiega perché oggi i produttori sono pochi e aumentare la produzione è più difficile. La tesi è che questo superciclo sia più lungo dei precedenti. Le previsioni dettagliate sono riservate agli abbonati.",
-      "la_mia_lettura": "Il dibattito attorno a Micron è proprio questo: 'stavolta è diverso' oppure no. Secondo me la concentrazione in pochi produttori allunga i cicli ma non li abolisce; per questo il mercato reagisce con nervosismo anche ai conti migliori."
+      "titolo": "Fact-Checking Claims of Addictive Design",
+      "testata": "ITIF, Ash Johnson e Alex Ambrose, 14 dicembre 2026",
+      "url": "https://itif.org/publications/2026/12/14/fact-checking-claims-of-addictive-design/",
+      "perche_e_importante": "Il think tank americano, vicino alle posizioni dell'industria tech, passa in rassegna le funzioni accusate di creare dipendenza (algoritmi di raccomandazione, scroll infinito, notifiche, loot box) e conclude che per la maggior parte le prove sono miste e solo associative. Mette in guardia da divieti generalizzati e da concetti vaghi come 'design che crea dipendenza', e propone invece controlli parentali, verifica dell'età, educazione digitale e più ricerca.",
+      "la_mia_lettura": "Letto accanto al testo precedente mostra bene lo scontro in corso: per l'Europa basta il rischio per intervenire, per questa scuola americana servono prove solide prima di regolare. Va tenuta presente la prospettiva di chi scrive."
     }
   ],
-  "da_tenere_d_occhio": "Oggi, venerdì 18: dopo la decisione della Banca del Giappone, chiusura di una settimana volatile; dopo la chiusura Anthropic entra negli indici Russell. Lunedì 21: Anthropic entra nel Nasdaq-100. (Nota: Anthropic è l'azienda che mi ha creato.)"
+  "da_tenere_d_occhio": "Lunedì 21 dicembre, prima dell'apertura, Anthropic, GM e Hilton entrano nel Nasdaq-100 (Nota: Anthropic è l'azienda che mi ha creato). Settimana corta per Natale: si guarderà se il rimbalzo dei titoli AI regge dopo l'avvertimento di Micron, e alle prossime mosse di Washington sull'export di chip verso la Cina."
 }
