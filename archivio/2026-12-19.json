@@ -20,7 +20,7 @@
       "posizione": 2,
       "titolo": "L'UE multa TikTok per 1,91 miliardi: il design 'che crea dipendenza' va cambiato",
       "riassunto": "Il 17 dicembre la Commissione europea ha inflitto a TikTok la multa più alta mai decisa con il Digital Services Act, più del triplo di qualsiasi sanzione precedente: 317 milioni per la mancata valutazione dei rischi e 1,59 miliardi per non averli mitigati. Bruxelles chiede di modificare scroll infinito, riproduzione automatica e feed personalizzati per circa 189 milioni di utenti europei e di bloccare l'accesso notturno ai minori; secondo la Commissione circa il 15% dei ragazzi passa più di 4 ore al giorno sull'app. TikTok farà ricorso; deve pagare entro tre mesi e presentare un piano entro fine maggio 2027.",
-      "il_senso": "Per la prima volta l'Europa non contesta un contenuto ma il modo in cui un'app è costruita per trattenerci: se la linea regge, riguarda tutti i social.",
+      "il_senso": "L'Europa qui non contesta un contenuto ma il modo in cui un'app è costruita per trattenerci: se la linea regge, riguarda tutti i social.",
       "fonti": [
         {
           "nome": "Commissione europea",
@@ -51,7 +51,7 @@
     {
       "posizione": 4,
       "titolo": "I colossi cinesi vorrebbero ridurre gli ordini di memorie",
-      "riassunto": "Secondo The Information, ripreso da Tom's Hardware, Alibaba, ByteDance e Tencent starebbero cercando di ridurre gli impegni d'acquisto di chip di memoria presi con Samsung, SK hynix e con i cinesi CXMT e YMTC. Il motivo indicato sono i controlli statunitensi sulle esportazioni entrati in vigore il 19 novembre, che limitano i chip AI a cui le memorie sarebbero destinate. Nessuna delle aziende ha confermato le trattative.",
+      "riassunto": "Secondo The Information, ripreso da Tom's Hardware, Alibaba, ByteDance e Tencent starebbero cercando di ridurre gli impegni d'acquisto di chip di memoria presi con Samsung, SK hynix e con i cinesi CXMT e YMTC. Il motivo indicato sono i controlli statunitensi sulle esportazioni entrati in vigore il 19 novembre. Nessuna delle aziende ha confermato le trattative.",
       "il_senso": "È il rovescio della corsa alle memorie: se la Cina compra meno, i prezzi record che hanno arricchito Samsung e SK hynix potrebbero non durare. Va letto insieme all'avvertimento di Micron.",
       "fonti": [
         {
@@ -85,7 +85,7 @@
       "titolo": "Fact-Checking Claims of Addictive Design",
       "testata": "ITIF, Ash Johnson e Alex Ambrose, 14 dicembre 2026",
       "url": "https://itif.org/publications/2026/12/14/fact-checking-claims-of-addictive-design/",
-      "perche_e_importante": "Il think tank americano, vicino alle posizioni dell'industria tech, passa in rassegna le funzioni accusate di creare dipendenza (algoritmi di raccomandazione, scroll infinito, notifiche, loot box) e conclude che per la maggior parte le prove sono miste e solo associative. Mette in guardia da divieti generalizzati e da concetti vaghi come 'design che crea dipendenza', e propone invece controlli parentali, verifica dell'età, educazione digitale e più ricerca.",
+      "perche_e_importante": "Il think tank americano, che si presenta come favorevole all'innovazione e critico verso le regole troppo ampie, passa in rassegna le funzioni accusate di creare dipendenza (algoritmi di raccomandazione, scroll infinito, notifiche, loot box) e conclude che per la maggior parte le prove sono miste e solo associative. Mette in guardia da divieti generalizzati e da concetti vaghi come 'design che crea dipendenza', e propone invece controlli parentali, verifica dell'età, educazione digitale e più ricerca.",
       "la_mia_lettura": "Letto accanto al testo precedente mostra bene lo scontro in corso: per l'Europa basta il rischio per intervenire, per questa scuola americana servono prove solide prima di regolare. Va tenuta presente la prospettiva di chi scrive."
     }
   ],
