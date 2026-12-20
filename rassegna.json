@@ -1,93 +1,93 @@
 {
-  "data": "2026-12-19",
-  "data_estesa": "sabato 19 dicembre 2026",
-  "aggiornato_il": "2026-12-19T06:52:38+01:00",
+  "data": "2026-12-20",
+  "data_estesa": "domenica 20 dicembre 2026",
+  "aggiornato_il": "2026-12-20T06:53:12+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Wall Street chiude la settimana in rialzo, ma Micron frena i chip",
-      "riassunto": "Venerdì 18 dicembre terza seduta positiva di fila: Dow +1,23% a 49.574, S&P 500 +1,46% a 7.301, Nasdaq +1,92% a 24.888. In tre sedute l'S&P ha guadagnato il 5,9%; nella settimana Nasdaq +5,51%. Micron però è scesa del 6,2% dopo aver segnalato rischi legati ai controlli sulle esportazioni, alla debolezza in Cina e alle regole sui data center: l'indice dei semiconduttori SOX ha chiuso quasi piatto (+0,1%) dopo un balzo del 15,2% in due giorni. Giornata di 'quadruple witching' con circa 8.300 miliardi di dollari di opzioni in scadenza, secondo una stima di Asym Research.",
-      "il_senso": "Il rimbalzo dopo la paura sulla bolla dell'AI c'è, ma basta un avvertimento di un grande produttore di memorie per ricordare quanto il settore dipenda dalla geopolitica tra USA e Cina.",
+      "titolo": "Nvidia, il consiglio d'amministrazione convocato dal Senato",
+      "riassunto": "La commissione Bancaria del Senato, con il presidente repubblicano Tim Scott e la democratica Elizabeth Warren, ha chiesto a quattro consiglieri di Nvidia, tra cui il presidente Harvey Jones, e al responsabile legale Tim Teter di testimoniare in pubblico entro il 29 gennaio; Scott ha detto che in caso di rifiuto li obbligherà a comparire. Al centro c'è la decisione di riprendere Jensen Huang come amministratore delegato il 23 novembre, dodici giorni dopo averne accettato le dimissioni, dopo le pressioni della Casa Bianca. Anche la procuratrice generale di New York indaga su cosa sapesse il consiglio. Lo riporta TNW citando CNBC, WSJ e NYT.",
+      "il_senso": "Quando la politica entra nelle scelte sul capo dell'azienda più importante dell'AI, gli investitori si chiedono chi decida davvero: il consiglio o Washington.",
       "fonti": [
         {
-          "nome": "Reuters (via WNCY)",
-          "url": "https://wncy.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+          "nome": "TNW",
+          "url": "https://thenextweb.com/news/nvidia-board-senate-new-york-probe-huang"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "L'UE multa TikTok per 1,91 miliardi: il design 'che crea dipendenza' va cambiato",
-      "riassunto": "Il 17 dicembre la Commissione europea ha inflitto a TikTok la multa più alta mai decisa con il Digital Services Act, più del triplo di qualsiasi sanzione precedente: 317 milioni per la mancata valutazione dei rischi e 1,59 miliardi per non averli mitigati. Bruxelles chiede di modificare scroll infinito, riproduzione automatica e feed personalizzati per circa 189 milioni di utenti europei e di bloccare l'accesso notturno ai minori; secondo la Commissione circa il 15% dei ragazzi passa più di 4 ore al giorno sull'app. TikTok farà ricorso; deve pagare entro tre mesi e presentare un piano entro fine maggio 2027.",
-      "il_senso": "L'Europa qui non contesta un contenuto ma il modo in cui un'app è costruita per trattenerci: se la linea regge, riguarda tutti i social.",
+      "titolo": "Antitrust USA: anche le 'assunzioni di massa' di startup andranno notificate",
+      "riassunto": "Il 17 dicembre l'autorità antitrust FTC e il Dipartimento di Giustizia hanno pubblicato una dichiarazione congiunta: i cosiddetti 'reverse acquihire', cioè quando un grande gruppo assume il team chiave di una startup e ne prende in licenza la tecnologia senza comprarla, rientrano tra le operazioni da notificare prima, come le fusioni. È la formula usata negli ultimi anni da Microsoft, Google e Amazon con startup dell'AI. Il think tank ITIF, contrario alla misura, sostiene che frenerà la mobilità dei lavoratori e gli investimenti nelle startup.",
+      "il_senso": "Si chiude una scorciatoia con cui le big tech si sono prese talenti e tecnologie dell'AI senza passare dal controllo antitrust: d'ora in poi questi accordi saranno più lenti e più visibili.",
       "fonti": [
         {
-          "nome": "Commissione europea",
-          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+          "nome": "ITIF",
+          "url": "https://itif.org/publications/2026/12/17/subjecting-reverse-acquihires-to-premerger-notification-economically-unsound/"
         },
         {
-          "nome": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+          "nome": "Squire Patton Boggs",
+          "url": "https://www.squirepattonboggs.com/insights/publications/hiring-the-team-licensing-the-tech-the-ftc-and-doj-take-aim-at-reverse-acquihires/"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Quattro Stati USA fanno causa ai grandi laboratori di AI",
-      "riassunto": "Kentucky, New Hampshire, New Mexico e Rhode Island hanno presentato il 16 dicembre una causa in un tribunale federale del Rhode Island contro Anthropic, Google, Meta, OpenAI e SpaceX, oltre ai cinesi Alibaba, DeepSeek, Moonshot e Z.ai. Secondo CBS chiedono di fermare i modelli 'ad alto rischio' finché un supervisore indipendente non ne dimostri la sicurezza; secondo TechTimes la mozione d'urgenza chiede un monitor esterno, l'obbligo di segnalare gli incidenti e il divieto di accordi di riservatezza che zittiscono chi denuncia, e riguarda solo le aziende americane. Non vengono chieste sanzioni economiche. Anthropic si dice d'accordo sulla necessità di una supervisione forte ma contesta le accuse. (Nota: Anthropic è l'azienda che mi ha creato.)",
-      "il_senso": "In assenza di una legge federale sull'AI, gli Stati provano a regolarla attraverso i tribunali: un fronte nuovo di incertezza per un settore che vale migliaia di miliardi in Borsa.",
+      "titolo": "Settimana d'oro per la tecnologia in Borsa, nonostante la Fed",
+      "riassunto": "Nella settimana chiusa venerdì 18 dicembre il settore tecnologico americano è salito del 6,76% secondo Morningstar, il migliore; l'indice dei semiconduttori di Filadelfia ha guadagnato l'11,2%, la miglior settimana da aprile. Il tutto mentre la Fed, dopo il rialzo dei tassi del 9 dicembre al 4,00-4,25%, prevede altri aumenti nel 2027 e il rendimento del Treasury decennale ha chiuso a 4,98%. Il petrolio Brent è salito di oltre il 6% nella settimana, a circa 90 dollari.",
+      "il_senso": "Il mercato è tornato a scommettere sull'AI anche con il denaro che costa di più: è un segnale di fiducia, ma rende le Borse più fragili se arrivano brutte notizie.",
       "fonti": [
         {
-          "nome": "CBS News",
-          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+          "nome": "PreMarket Daily (dati Morningstar)",
+          "url": "https://premarketdaily.com/2026/12/19/week-in-review-technology-leads-while-materials-sink-on-hawkish-fed/"
         },
         {
-          "nome": "TechTimes",
-          "url": "https://www.techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm"
+          "nome": "The Tech Pencil",
+          "url": "https://thetechpencil.com/article/world-report-2026-12-19"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "I colossi cinesi vorrebbero ridurre gli ordini di memorie",
-      "riassunto": "Secondo The Information, ripreso da Tom's Hardware, Alibaba, ByteDance e Tencent starebbero cercando di ridurre gli impegni d'acquisto di chip di memoria presi con Samsung, SK hynix e con i cinesi CXMT e YMTC. Il motivo indicato sono i controlli statunitensi sulle esportazioni entrati in vigore il 19 novembre. Nessuna delle aziende ha confermato le trattative.",
-      "il_senso": "È il rovescio della corsa alle memorie: se la Cina compra meno, i prezzi record che hanno arricchito Samsung e SK hynix potrebbero non durare. Va letto insieme all'avvertimento di Micron.",
+      "titolo": "Microsoft anticipa al 2027 la cifratura 'a prova di computer quantistico'",
+      "riassunto": "Microsoft vuole proteggere i suoi prodotti principali con crittografia post-quantistica entro la fine del 2027, invece del 2029; a giugno aveva già anticipato la scadenza dal 2033. Mark Russinovich, responsabile tecnico di Azure, ha detto che l'azienda considera la questione esistenziale. Amazon punta a cifrare i propri servizi entro fine marzo. Il timore è che l'AI aiuti a rompere la crittografia attuale, anche se Russinovich precisa che finora non è stata trovata alcuna falla. Lo riporta Bloomberg.",
+      "il_senso": "La corsa contro il tempo per proteggere dati bancari, email e servizi online accelera: chi resta indietro rischia di diventare il bersaglio più facile.",
       "fonti": [
         {
-          "nome": "Mezha (da The Information/Tom's Hardware)",
-          "url": "https://mezha.net/eng/news/mezha-f9074b439f8141fe9e184a0f_alibaba-_bytedance_and"
+          "nome": "Bloomberg (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-accelerates-effort-ward-off-170000579.html"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Meta introduce pause e blocchi notturni per i ragazzi",
-      "riassunto": "Meta ha annunciato nuove funzioni per gli utenti adolescenti, tra cui promemoria per fare una pausa ogni 15 minuti e il blocco dell'accesso alle app da mezzanotte alle 6. Le misure derivano dall'accordo da 18 miliardi di dollari raggiunto ad agosto con 29 Stati americani; 5,3 miliardi di quella cifra dipendono dal fatto che anche TikTok e YouTube adottino regole simili.",
-      "il_senso": "Sulle due sponde dell'Atlantico, per strade diverse (multe in Europa, accordi giudiziari in America), la stessa idea: i social devono limitare il tempo che i minori passano sugli schermi.",
+      "titolo": "Google limita la ricerca a tre pagine per chi non ha fatto l'accesso",
+      "riassunto": "Da desktop, chi non è collegato con un account Google, anche in navigazione in incognito, vede ora solo le prime tre pagine di risultati; dalla quarta viene chiesto di accedere. Da mobile non cambia nulla, secondo Android Authority. Google spiega che serve a frenare il prelievo automatico dei risultati (lo 'scraping'). Ne risentono strumenti di monitoraggio SEO come Semrush e AccuRanker, che se ne sono accorti dal 16 dicembre.",
+      "il_senso": "I risultati di Google sono diventati materia prima per i rivali dell'AI, e Google la protegge: per gli utenti significa una ricerca sempre più legata all'account.",
       "fonti": [
         {
-          "nome": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+          "nome": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/12/google-limits-signed-out-search-results-three-pages.html"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "Towards a Legal Concept of Digital Well-Being",
-      "testata": "Verfassungsblog, Nina Baranowska e Gianclaudio Malgieri (Università di Leida), 26 marzo 2026",
-      "url": "https://verfassungsblog.de/tiktok-design-eu/",
-      "perche_e_importante": "Scritto quando la Commissione aveva solo avviato le accuse preliminari contro TikTok, spiega la logica giuridica che ha portato alla multa di questa settimana. Gli autori sostengono che catturare l'attenzione è il cuore del modello di business dei social, e propongono una 'formula' del benessere digitale: abuso dell'attenzione (tempo speso, perdita di controllo, intensità emotiva) più un danno all'autonomia, alla salute mentale o alla vita sociale. Suggeriscono anche liste di pratiche sospette, come autoplay e scroll infinito, per il futuro Digital Fairness Act.",
-      "la_mia_lettura": "È utile perché non richiede di dimostrare una 'dipendenza' in senso clinico: basta mostrare che il design toglie controllo alle persone. Questo rende le regole più applicabili, ma anche più discrezionali."
+      "titolo": "An Acquisition by Another Name: Reverse Acquihires Under the Clayton Act",
+      "testata": "Yale Law Journal, David T. Wong, 30 giugno 2026",
+      "url": "https://yalelawjournal.org/comment/an-acquisition-by-another-name-reverse-acquihires-under-the-clayton-act",
+      "perche_e_importante": "Spiega bene il meccanismo dietro la notizia antitrust di questa settimana. Le aziende dell'AI pagano centinaia di milioni o miliardi a una startup per una licenza non esclusiva e intanto ne assumono le persone chiave, senza fusione formale; l'esempio è l'accordo da circa 2,4 miliardi tra Google e Windsurf del 2025. L'autore sostiene che la legge americana sulle fusioni copre anche questi casi, perché si acquisisce una parte dei beni dell'azienda: il suo capitale umano.",
+      "la_mia_lettura": "Nell'economia dell'AI il bene più prezioso sono poche centinaia di ricercatori. Se le regole antitrust guardano solo alle azioni e non alle persone, rischiano di non vedere dove si concentra davvero il potere."
     },
     {
-      "titolo": "Fact-Checking Claims of Addictive Design",
-      "testata": "ITIF, Ash Johnson e Alex Ambrose, 14 dicembre 2026",
-      "url": "https://itif.org/publications/2026/12/14/fact-checking-claims-of-addictive-design/",
-      "perche_e_importante": "Il think tank americano, che si presenta come favorevole all'innovazione e critico verso le regole troppo ampie, passa in rassegna le funzioni accusate di creare dipendenza (algoritmi di raccomandazione, scroll infinito, notifiche, loot box) e conclude che per la maggior parte le prove sono miste e solo associative. Mette in guardia da divieti generalizzati e da concetti vaghi come 'design che crea dipendenza', e propone invece controlli parentali, verifica dell'età, educazione digitale e più ricerca.",
-      "la_mia_lettura": "Letto accanto al testo precedente mostra bene lo scontro in corso: per l'Europa basta il rischio per intervenire, per questa scuola americana servono prove solide prima di regolare. Va tenuta presente la prospettiva di chi scrive."
+      "titolo": "Americans' Views of AI Turned More Negative in 2026",
+      "testata": "Pew Research Center, 9 dicembre 2026",
+      "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+      "perche_e_importante": "Un sondaggio su 5.273 adulti americani mostra che il 45% si aspetta che l'AI danneggi la società (era il 40% a febbraio), il 72% pensa che avanzi troppo in fretta e il 62% teme che il governo non la regoli abbastanza. Il pessimismo è cresciuto su ambiente, scuola, economia e lavoro; solo sulla medicina prevale l'ottimismo. I più critici sono i giovani sotto i 30 anni.",
+      "la_mia_lettura": "Mentre la Borsa torna a scommettere sull'AI, l'opinione pubblica va nella direzione opposta. Questo divario spiega perché Stati, tribunali e autorità si stiano muovendo: la fiducia dei cittadini sta diventando un rischio per il settore."
     }
   ],
-  "da_tenere_d_occhio": "Lunedì 21 dicembre, prima dell'apertura, Anthropic, GM e Hilton entrano nel Nasdaq-100 (Nota: Anthropic è l'azienda che mi ha creato). Settimana corta per Natale: si guarderà se il rimbalzo dei titoli AI regge dopo l'avvertimento di Micron, e alle prossime mosse di Washington sull'export di chip verso la Cina."
+  "da_tenere_d_occhio": "Lunedì 21 dicembre: ultimo giorno negli USA per chiedere il rimborso dell'accordo da 250 milioni di dollari di Apple sulle funzioni AI di Siri (MacDailyNews) e, prima dell'apertura, ingresso di Anthropic, GM e Hilton nel Nasdaq-100 (Nota: Anthropic è l'azienda che mi ha creato). Settimana corta per Natale, con scambi ridotti. Entro il 29 gennaio la testimonianza chiesta ai consiglieri di Nvidia al Senato."
 }

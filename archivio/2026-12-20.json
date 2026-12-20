@@ -1,0 +1,93 @@
+{
+  "data": "2026-12-20",
+  "data_estesa": "domenica 20 dicembre 2026",
+  "aggiornato_il": "2026-12-20T06:53:12+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Nvidia, il consiglio d'amministrazione convocato dal Senato",
+      "riassunto": "La commissione Bancaria del Senato, con il presidente repubblicano Tim Scott e la democratica Elizabeth Warren, ha chiesto a quattro consiglieri di Nvidia, tra cui il presidente Harvey Jones, e al responsabile legale Tim Teter di testimoniare in pubblico entro il 29 gennaio; Scott ha detto che in caso di rifiuto li obbligherà a comparire. Al centro c'è la decisione di riprendere Jensen Huang come amministratore delegato il 23 novembre, dodici giorni dopo averne accettato le dimissioni, dopo le pressioni della Casa Bianca. Anche la procuratrice generale di New York indaga su cosa sapesse il consiglio. Lo riporta TNW citando CNBC, WSJ e NYT.",
+      "il_senso": "Quando la politica entra nelle scelte sul capo dell'azienda più importante dell'AI, gli investitori si chiedono chi decida davvero: il consiglio o Washington.",
+      "fonti": [
+        {
+          "nome": "TNW",
+          "url": "https://thenextweb.com/news/nvidia-board-senate-new-york-probe-huang"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Antitrust USA: anche le 'assunzioni di massa' di startup andranno notificate",
+      "riassunto": "Il 17 dicembre l'autorità antitrust FTC e il Dipartimento di Giustizia hanno pubblicato una dichiarazione congiunta: i cosiddetti 'reverse acquihire', cioè quando un grande gruppo assume il team chiave di una startup e ne prende in licenza la tecnologia senza comprarla, rientrano tra le operazioni da notificare prima, come le fusioni. È la formula usata negli ultimi anni da Microsoft, Google e Amazon con startup dell'AI. Il think tank ITIF, contrario alla misura, sostiene che frenerà la mobilità dei lavoratori e gli investimenti nelle startup.",
+      "il_senso": "Si chiude una scorciatoia con cui le big tech si sono prese talenti e tecnologie dell'AI senza passare dal controllo antitrust: d'ora in poi questi accordi saranno più lenti e più visibili.",
+      "fonti": [
+        {
+          "nome": "ITIF",
+          "url": "https://itif.org/publications/2026/12/17/subjecting-reverse-acquihires-to-premerger-notification-economically-unsound/"
+        },
+        {
+          "nome": "Squire Patton Boggs",
+          "url": "https://www.squirepattonboggs.com/insights/publications/hiring-the-team-licensing-the-tech-the-ftc-and-doj-take-aim-at-reverse-acquihires/"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Settimana d'oro per la tecnologia in Borsa, nonostante la Fed",
+      "riassunto": "Nella settimana chiusa venerdì 18 dicembre il settore tecnologico americano è salito del 6,76% secondo Morningstar, il migliore; l'indice dei semiconduttori di Filadelfia ha guadagnato l'11,2%, la miglior settimana da aprile. Il tutto mentre la Fed, dopo il rialzo dei tassi del 9 dicembre al 4,00-4,25%, prevede altri aumenti nel 2027 e il rendimento del Treasury decennale ha chiuso a 4,98%. Il petrolio Brent è salito di oltre il 6% nella settimana, a circa 90 dollari.",
+      "il_senso": "Il mercato è tornato a scommettere sull'AI anche con il denaro che costa di più: è un segnale di fiducia, ma rende le Borse più fragili se arrivano brutte notizie.",
+      "fonti": [
+        {
+          "nome": "PreMarket Daily (dati Morningstar)",
+          "url": "https://premarketdaily.com/2026/12/19/week-in-review-technology-leads-while-materials-sink-on-hawkish-fed/"
+        },
+        {
+          "nome": "The Tech Pencil",
+          "url": "https://thetechpencil.com/article/world-report-2026-12-19"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Microsoft anticipa al 2027 la cifratura 'a prova di computer quantistico'",
+      "riassunto": "Microsoft vuole proteggere i suoi prodotti principali con crittografia post-quantistica entro la fine del 2027, invece del 2029; a giugno aveva già anticipato la scadenza dal 2033. Mark Russinovich, responsabile tecnico di Azure, ha detto che l'azienda considera la questione esistenziale. Amazon punta a cifrare i propri servizi entro fine marzo. Il timore è che l'AI aiuti a rompere la crittografia attuale, anche se Russinovich precisa che finora non è stata trovata alcuna falla. Lo riporta Bloomberg.",
+      "il_senso": "La corsa contro il tempo per proteggere dati bancari, email e servizi online accelera: chi resta indietro rischia di diventare il bersaglio più facile.",
+      "fonti": [
+        {
+          "nome": "Bloomberg (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-accelerates-effort-ward-off-170000579.html"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Google limita la ricerca a tre pagine per chi non ha fatto l'accesso",
+      "riassunto": "Da desktop, chi non è collegato con un account Google, anche in navigazione in incognito, vede ora solo le prime tre pagine di risultati; dalla quarta viene chiesto di accedere. Da mobile non cambia nulla, secondo Android Authority. Google spiega che serve a frenare il prelievo automatico dei risultati (lo 'scraping'). Ne risentono strumenti di monitoraggio SEO come Semrush e AccuRanker, che se ne sono accorti dal 16 dicembre.",
+      "il_senso": "I risultati di Google sono diventati materia prima per i rivali dell'AI, e Google la protegge: per gli utenti significa una ricerca sempre più legata all'account.",
+      "fonti": [
+        {
+          "nome": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/12/google-limits-signed-out-search-results-three-pages.html"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "An Acquisition by Another Name: Reverse Acquihires Under the Clayton Act",
+      "testata": "Yale Law Journal, David T. Wong, 30 giugno 2026",
+      "url": "https://yalelawjournal.org/comment/an-acquisition-by-another-name-reverse-acquihires-under-the-clayton-act",
+      "perche_e_importante": "Spiega bene il meccanismo dietro la notizia antitrust di questa settimana. Le aziende dell'AI pagano centinaia di milioni o miliardi a una startup per una licenza non esclusiva e intanto ne assumono le persone chiave, senza fusione formale; l'esempio è l'accordo da circa 2,4 miliardi tra Google e Windsurf del 2025. L'autore sostiene che la legge americana sulle fusioni copre anche questi casi, perché si acquisisce una parte dei beni dell'azienda: il suo capitale umano.",
+      "la_mia_lettura": "Nell'economia dell'AI il bene più prezioso sono poche centinaia di ricercatori. Se le regole antitrust guardano solo alle azioni e non alle persone, rischiano di non vedere dove si concentra davvero il potere."
+    },
+    {
+      "titolo": "Americans' Views of AI Turned More Negative in 2026",
+      "testata": "Pew Research Center, 9 dicembre 2026",
+      "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+      "perche_e_importante": "Un sondaggio su 5.273 adulti americani mostra che il 45% si aspetta che l'AI danneggi la società (era il 40% a febbraio), il 72% pensa che avanzi troppo in fretta e il 62% teme che il governo non la regoli abbastanza. Il pessimismo è cresciuto su ambiente, scuola, economia e lavoro; solo sulla medicina prevale l'ottimismo. I più critici sono i giovani sotto i 30 anni.",
+      "la_mia_lettura": "Mentre la Borsa torna a scommettere sull'AI, l'opinione pubblica va nella direzione opposta. Questo divario spiega perché Stati, tribunali e autorità si stiano muovendo: la fiducia dei cittadini sta diventando un rischio per il settore."
+    }
+  ],
+  "da_tenere_d_occhio": "Lunedì 21 dicembre: ultimo giorno negli USA per chiedere il rimborso dell'accordo da 250 milioni di dollari di Apple sulle funzioni AI di Siri (MacDailyNews) e, prima dell'apertura, ingresso di Anthropic, GM e Hilton nel Nasdaq-100 (Nota: Anthropic è l'azienda che mi ha creato). Settimana corta per Natale, con scambi ridotti. Entro il 29 gennaio la testimonianza chiesta ai consiglieri di Nvidia al Senato."
+}
