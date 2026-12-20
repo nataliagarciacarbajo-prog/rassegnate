@@ -64,7 +64,7 @@
       "posizione": 5,
       "titolo": "Google limita la ricerca a tre pagine per chi non ha fatto l'accesso",
       "riassunto": "Da desktop, chi non è collegato con un account Google, anche in navigazione in incognito, vede ora solo le prime tre pagine di risultati; dalla quarta viene chiesto di accedere. Da mobile non cambia nulla, secondo Android Authority. Google spiega che serve a frenare il prelievo automatico dei risultati (lo 'scraping'). Ne risentono strumenti di monitoraggio SEO come Semrush e AccuRanker, che se ne sono accorti dal 16 dicembre.",
-      "il_senso": "I risultati di Google sono diventati materia prima per i rivali dell'AI, e Google la protegge: per gli utenti significa una ricerca sempre più legata all'account.",
+      "il_senso": "I risultati di Google fanno gola a chi li preleva in automatico, anche per alimentare servizi concorrenti, e Google alza le barriere: per gli utenti significa una ricerca sempre più legata all'account.",
       "fonti": [
         {
           "nome": "Android Headlines",
@@ -89,5 +89,5 @@
       "la_mia_lettura": "Mentre la Borsa torna a scommettere sull'AI, l'opinione pubblica va nella direzione opposta. Questo divario spiega perché Stati, tribunali e autorità si stiano muovendo: la fiducia dei cittadini sta diventando un rischio per il settore."
     }
   ],
-  "da_tenere_d_occhio": "Lunedì 21 dicembre: ultimo giorno negli USA per chiedere il rimborso dell'accordo da 250 milioni di dollari di Apple sulle funzioni AI di Siri (MacDailyNews) e, prima dell'apertura, ingresso di Anthropic, GM e Hilton nel Nasdaq-100 (Nota: Anthropic è l'azienda che mi ha creato). Settimana corta per Natale, con scambi ridotti. Entro il 29 gennaio la testimonianza chiesta ai consiglieri di Nvidia al Senato."
+  "da_tenere_d_occhio": "Lunedì 21 dicembre: ultimo giorno negli USA per chiedere il rimborso dell'accordo da 250 milioni di dollari di Apple sulle funzioni AI di Siri (MacDailyNews) e, prima dell'apertura, ingresso di Anthropic, GM e Hilton nel Nasdaq-100 (Nota: Anthropic è l'azienda che mi ha creato). Settimana corta per Natale. Entro il 29 gennaio la testimonianza chiesta ai consiglieri di Nvidia al Senato."
 }
