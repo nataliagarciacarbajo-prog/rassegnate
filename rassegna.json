@@ -8,7 +8,7 @@
       "posizione": 1,
       "titolo": "Il Senato USA approva nuovi limiti all'export di chip verso la Cina: oggi tocca alla Camera",
       "riassunto": "Nella notte tra sabato e domenica il Senato ha approvato all'unanimità un pacchetto di leggi presentato da Tom Cotton dopo che la legge sulla difesa che lo conteneva era stata bocciata. Vieta l'export dei chip AI più potenti a Cina, Iran, Cuba e Corea del Nord, impone controlli sulla localizzazione dei chip venduti all'estero e blocca la vendita di macchinari per produrre chip ad aziende di Paesi avversari, chiedendo agli alleati di fare lo stesso. La Camera vota lunedì con procedura rapida, che richiede i due terzi; poi la parola passa a Trump. Il governo olandese si oppone, perché colpirebbe ancora le vendite di ASML in Cina.",
-      "il_senso": "Il Congresso vuole togliere alla Casa Bianca margini di trattativa sui chip con Pechino: per Nvidia, ASML e i produttori asiatici è un rischio diretto sulle vendite.",
+      "il_senso": "Il Congresso, con un voto unanime, mette per legge regole sui chip che finora dipendevano soprattutto dalle scelte del governo: per Nvidia, ASML e i produttori asiatici è un rischio diretto sulle vendite.",
       "fonti": [
         {
           "nome": "TNW",
@@ -23,7 +23,7 @@
     {
       "posizione": 2,
       "titolo": "OpenAI, i finanziatori chiedono condizioni più dure sui prestiti",
-      "riassunto": "Secondo il Financial Times, ripreso da DigitalToday, alcuni finanziatori chiedono a OpenAI impegni di prestito a tre anni invece che a cinque, e alcuni gestori di capitale privato vogliono che i debiti siano rimborsati per intero prima della scadenza dei contratti di leasing delle attrezzature. OpenAI prevede circa 600 miliardi di dollari di investimenti in infrastrutture entro il 2030; a settembre aveva circa 130 miliardi di liquidità e quest'anno è attesa una perdita di circa 45 miliardi. Pochi giorni fa era emersa anche la resistenza di alcune banche ad ampliare la sua linea di credito.",
+      "riassunto": "Secondo il Financial Times, ripreso da DigitalToday, alcuni finanziatori chiedono a OpenAI impegni di prestito a tre anni invece che a cinque, e alcuni gestori di capitale privato vogliono che i debiti siano rimborsati per intero prima della scadenza dei contratti di leasing delle attrezzature. OpenAI prevede circa 600 miliardi di dollari di investimenti in infrastrutture entro il 2030; a settembre aveva circa 130 miliardi di liquidità e quest'anno è attesa una perdita di circa 45 miliardi.",
       "il_senso": "Chi presta i soldi per la corsa all'AI comincia a chiedere garanzie: se il credito si restringe per OpenAI, ne risentono anche i fornitori come Nvidia, Broadcom e CoreWeave.",
       "fonti": [
         {
