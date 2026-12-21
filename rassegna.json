@@ -1,93 +1,101 @@
 {
-  "data": "2026-12-20",
-  "data_estesa": "domenica 20 dicembre 2026",
-  "aggiornato_il": "2026-12-20T06:53:12+01:00",
+  "data": "2026-12-21",
+  "data_estesa": "lunedì 21 dicembre 2026",
+  "aggiornato_il": "2026-12-21T06:53:14+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Nvidia, il consiglio d'amministrazione convocato dal Senato",
-      "riassunto": "La commissione Bancaria del Senato, con il presidente repubblicano Tim Scott e la democratica Elizabeth Warren, ha chiesto a quattro consiglieri di Nvidia, tra cui il presidente Harvey Jones, e al responsabile legale Tim Teter di testimoniare in pubblico entro il 29 gennaio; Scott ha detto che in caso di rifiuto li obbligherà a comparire. Al centro c'è la decisione di riprendere Jensen Huang come amministratore delegato il 23 novembre, dodici giorni dopo averne accettato le dimissioni, dopo le pressioni della Casa Bianca. Anche la procuratrice generale di New York indaga su cosa sapesse il consiglio. Lo riporta TNW citando CNBC, WSJ e NYT.",
-      "il_senso": "Quando la politica entra nelle scelte sul capo dell'azienda più importante dell'AI, gli investitori si chiedono chi decida davvero: il consiglio o Washington.",
+      "titolo": "Il Senato USA approva nuovi limiti all'export di chip verso la Cina: oggi tocca alla Camera",
+      "riassunto": "Nella notte tra sabato e domenica il Senato ha approvato all'unanimità un pacchetto di leggi presentato da Tom Cotton dopo che la legge sulla difesa che lo conteneva era stata bocciata. Vieta l'export dei chip AI più potenti a Cina, Iran, Cuba e Corea del Nord, impone controlli sulla localizzazione dei chip venduti all'estero e blocca la vendita di macchinari per produrre chip ad aziende di Paesi avversari, chiedendo agli alleati di fare lo stesso. La Camera vota lunedì con procedura rapida, che richiede i due terzi; poi la parola passa a Trump. Il governo olandese si oppone, perché colpirebbe ancora le vendite di ASML in Cina.",
+      "il_senso": "Il Congresso vuole togliere alla Casa Bianca margini di trattativa sui chip con Pechino: per Nvidia, ASML e i produttori asiatici è un rischio diretto sulle vendite.",
       "fonti": [
         {
           "nome": "TNW",
-          "url": "https://thenextweb.com/news/nvidia-board-senate-new-york-probe-huang"
+          "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+        },
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Antitrust USA: anche le 'assunzioni di massa' di startup andranno notificate",
-      "riassunto": "Il 17 dicembre l'autorità antitrust FTC e il Dipartimento di Giustizia hanno pubblicato una dichiarazione congiunta: i cosiddetti 'reverse acquihire', cioè quando un grande gruppo assume il team chiave di una startup e ne prende in licenza la tecnologia senza comprarla, rientrano tra le operazioni da notificare prima, come le fusioni. È la formula usata negli ultimi anni da Microsoft, Google e Amazon con startup dell'AI. Il think tank ITIF, contrario alla misura, sostiene che frenerà la mobilità dei lavoratori e gli investimenti nelle startup.",
-      "il_senso": "Si chiude una scorciatoia con cui le big tech si sono prese talenti e tecnologie dell'AI senza passare dal controllo antitrust: d'ora in poi questi accordi saranno più lenti e più visibili.",
+      "titolo": "OpenAI, i finanziatori chiedono condizioni più dure sui prestiti",
+      "riassunto": "Secondo il Financial Times, ripreso da DigitalToday, alcuni finanziatori chiedono a OpenAI impegni di prestito a tre anni invece che a cinque, e alcuni gestori di capitale privato vogliono che i debiti siano rimborsati per intero prima della scadenza dei contratti di leasing delle attrezzature. OpenAI prevede circa 600 miliardi di dollari di investimenti in infrastrutture entro il 2030; a settembre aveva circa 130 miliardi di liquidità e quest'anno è attesa una perdita di circa 45 miliardi. Pochi giorni fa era emersa anche la resistenza di alcune banche ad ampliare la sua linea di credito.",
+      "il_senso": "Chi presta i soldi per la corsa all'AI comincia a chiedere garanzie: se il credito si restringe per OpenAI, ne risentono anche i fornitori come Nvidia, Broadcom e CoreWeave.",
       "fonti": [
         {
-          "nome": "ITIF",
-          "url": "https://itif.org/publications/2026/12/17/subjecting-reverse-acquihires-to-premerger-notification-economically-unsound/"
-        },
-        {
-          "nome": "Squire Patton Boggs",
-          "url": "https://www.squirepattonboggs.com/insights/publications/hiring-the-team-licensing-the-tech-the-ftc-and-doj-take-aim-at-reverse-acquihires/"
+          "nome": "DigitalToday (da Financial Times)",
+          "url": "https://digitaltoday.co.kr/en/view/141913/openai-faces-tougher-loan-terms-as-lenders-seek-3-year-maturity-and-early-repayment"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Settimana d'oro per la tecnologia in Borsa, nonostante la Fed",
-      "riassunto": "Nella settimana chiusa venerdì 18 dicembre il settore tecnologico americano è salito del 6,76% secondo Morningstar, il migliore; l'indice dei semiconduttori di Filadelfia ha guadagnato l'11,2%, la miglior settimana da aprile. Il tutto mentre la Fed, dopo il rialzo dei tassi del 9 dicembre al 4,00-4,25%, prevede altri aumenti nel 2027 e il rendimento del Treasury decennale ha chiuso a 4,98%. Il petrolio Brent è salito di oltre il 6% nella settimana, a circa 90 dollari.",
-      "il_senso": "Il mercato è tornato a scommettere sull'AI anche con il denaro che costa di più: è un segnale di fiducia, ma rende le Borse più fragili se arrivano brutte notizie.",
+      "titolo": "Anthropic supera i 2.000 miliardi e oggi entra nel Nasdaq-100",
+      "riassunto": "Venerdì 18 dicembre il titolo Anthropic ha chiuso a un record di 155,07 dollari (+12,8%), la sesta seduta positiva di fila e l'87% sopra il prezzo dell'IPO di novembre (83 dollari). Sulla base delle azioni in circolazione la capitalizzazione è di circa 2.070 miliardi. Da oggi, prima dell'apertura, l'azienda entra nel Nasdaq-100 insieme a GM e Hilton: JPMorgan stima circa 12,7 miliardi di dollari di acquisti da parte dei fondi indicizzati. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Entrare nell'indice significa che milioni di risparmiatori con un fondo sul Nasdaq ne diventano azionisti in automatico, che lo sappiano o no.",
       "fonti": [
         {
-          "nome": "PreMarket Daily (dati Morningstar)",
-          "url": "https://premarketdaily.com/2026/12/19/week-in-review-technology-leads-while-materials-sink-on-hawkish-fed/"
-        },
-        {
-          "nome": "The Tech Pencil",
-          "url": "https://thetechpencil.com/article/world-report-2026-12-19"
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Microsoft anticipa al 2027 la cifratura 'a prova di computer quantistico'",
-      "riassunto": "Microsoft vuole proteggere i suoi prodotti principali con crittografia post-quantistica entro la fine del 2027, invece del 2029; a giugno aveva già anticipato la scadenza dal 2033. Mark Russinovich, responsabile tecnico di Azure, ha detto che l'azienda considera la questione esistenziale. Amazon punta a cifrare i propri servizi entro fine marzo. Il timore è che l'AI aiuti a rompere la crittografia attuale, anche se Russinovich precisa che finora non è stata trovata alcuna falla. Lo riporta Bloomberg.",
-      "il_senso": "La corsa contro il tempo per proteggere dati bancari, email e servizi online accelera: chi resta indietro rischia di diventare il bersaglio più facile.",
+      "titolo": "Trump chiama 'made in China' i chip di TSMC, Taiwan protesta",
+      "riassunto": "Venerdì 18 dicembre, durante un incontro a Mar-a-Lago con il presidente sudcoreano Lee Jae Myung, Trump ha detto che i chip di TSMC sono 'made in China', intendendo Taiwan. Il ministero degli Esteri di Taipei ha parlato di 'narrazione errata' ricordando che 'Taiwan è Taiwan'; un funzionario americano ha assicurato che la politica USA sui chip non cambia. Il titolo TSMC ha chiuso venerdì a 355 dollari, in leggero calo dopo un rialzo di quasi il 12% in tre giorni.",
+      "il_senso": "Una gaffe, ma su un tema delicatissimo: il produttore di chip più importante al mondo vive sulla linea di faglia tra Washington e Pechino, e ogni parola pesa.",
       "fonti": [
         {
-          "nome": "Bloomberg (via Yahoo Finance)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-accelerates-effort-ward-off-170000579.html"
+          "nome": "24/7 Wall St. (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-calls-tsmc-taiwan-chips-143705823.html"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Google limita la ricerca a tre pagine per chi non ha fatto l'accesso",
-      "riassunto": "Da desktop, chi non è collegato con un account Google, anche in navigazione in incognito, vede ora solo le prime tre pagine di risultati; dalla quarta viene chiesto di accedere. Da mobile non cambia nulla, secondo Android Authority. Google spiega che serve a frenare il prelievo automatico dei risultati (lo 'scraping'). Ne risentono strumenti di monitoraggio SEO come Semrush e AccuRanker, che se ne sono accorti dal 16 dicembre.",
-      "il_senso": "I risultati di Google fanno gola a chi li preleva in automatico, anche per alimentare servizi concorrenti, e Google alza le barriere: per gli utenti significa una ricerca sempre più legata all'account.",
+      "titolo": "Borse asiatiche in rialzo, ma inflazione e Fed restano il rischio",
+      "riassunto": "Lunedì le Borse asiatiche seguono i guadagni di Wall Street: Nikkei +1,5%, Corea del Sud +1%. Mercoledì negli USA arriva il dato sull'inflazione PCE, atteso in salita a circa il 3,4% annuo per la componente di fondo; i mercati vedono all'83% un nuovo rialzo dei tassi della Fed il 27 gennaio. Il rendimento del Treasury decennale è vicino al 4,99%, il Brent a circa 90,8 dollari. Lo riporta Reuters.",
+      "il_senso": "La festa dei titoli tecnologici si regge su un equilibrio fragile: se l'inflazione sorprende al rialzo, il denaro caro torna a pesare sulle valutazioni dell'AI.",
       "fonti": [
         {
-          "nome": "Android Headlines",
-          "url": "https://www.androidheadlines.com/2026/12/google-limits-signed-out-search-results-three-pages.html"
+          "nome": "Reuters (via AsiaOne)",
+          "url": "https://www.asiaone.com/money/shares-rise-asia-inflation-and-nvidia-remain-risk"
+        }
+      ]
+    },
+    {
+      "posizione": 6,
+      "titolo": "Smartphone più cari nel 2027? Si parla di nuovi rincari dei chip",
+      "riassunto": "Un informatore cinese su Weibo sostiene che i prezzi dei chip potrebbero salire del 20-30% o più nel primo trimestre 2027; Gizmochina precisa che l'indiscrezione non è confermata e non dice quali chip. Dati più solidi: secondo IDC il prezzo medio degli smartphone salirà del 16,5% nel 2027, TrendForce prevede rialzi del 3-8% per la DRAM, e Xiaomi ha già aumentato i prezzi di 14 prodotti in Cina a dicembre, citando memorie rincarate di oltre il 400%.",
+      "il_senso": "La corsa all'AI nei data center si paga anche in tasca: le memorie che vanno ai server mancano a telefoni e computer, e i prezzi salgono per tutti.",
+      "fonti": [
+        {
+          "nome": "Gizmochina",
+          "url": "https://gizmochina.com/2026/12/21/your-next-phone-could-get-caught-in-another-20-to-30-chip-price-hike"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "An Acquisition by Another Name: Reverse Acquihires Under the Clayton Act",
-      "testata": "Yale Law Journal, David T. Wong, 30 giugno 2026",
-      "url": "https://yalelawjournal.org/comment/an-acquisition-by-another-name-reverse-acquihires-under-the-clayton-act",
-      "perche_e_importante": "Spiega bene il meccanismo dietro la notizia antitrust di questa settimana. Le aziende dell'AI pagano centinaia di milioni o miliardi a una startup per una licenza non esclusiva e intanto ne assumono le persone chiave, senza fusione formale; l'esempio è l'accordo da circa 2,4 miliardi tra Google e Windsurf del 2025. L'autore sostiene che la legge americana sulle fusioni copre anche questi casi, perché si acquisisce una parte dei beni dell'azienda: il suo capitale umano.",
-      "la_mia_lettura": "Nell'economia dell'AI il bene più prezioso sono poche centinaia di ricercatori. Se le regole antitrust guardano solo alle azioni e non alle persone, rischiano di non vedere dove si concentra davvero il potere."
+      "titolo": "How the Magnificent 7 destroyed index funds: There's nowhere to hide",
+      "testata": "Fortune, Marco Quiroz-Gutierrez, 4 febbraio 2026",
+      "url": "https://fortune.com/2026/02/04/how-the-magnificent-7-destroyed-index-funds-alphabet-amazon-apple-meta-microsoft-nvidia-tesla/",
+      "perche_e_importante": "Spiega perché il classico fondo sull'S&P 500, considerato l'investimento prudente per eccellenza, oggi è in pratica una scommessa su pochi colossi tech: le 'Magnifiche 7' valgono circa un terzo dell'indice e nel 2025 hanno prodotto più di metà dei guadagni. Vanguard e Fidelity hanno aggiunto avvertenze sulla mancanza di diversificazione. È la chiave per capire cosa significa l'ingresso di Anthropic nel Nasdaq-100.",
+      "la_mia_lettura": "Chi pensa di non 'investire nell'AI' spesso lo fa già attraverso la pensione o il fondo indicizzato. Non è per forza un male, ma vuol dire che il rischio di una bolla non riguarda solo gli speculatori."
     },
     {
-      "titolo": "Americans' Views of AI Turned More Negative in 2026",
-      "testata": "Pew Research Center, 9 dicembre 2026",
-      "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
-      "perche_e_importante": "Un sondaggio su 5.273 adulti americani mostra che il 45% si aspetta che l'AI danneggi la società (era il 40% a febbraio), il 72% pensa che avanzi troppo in fretta e il 62% teme che il governo non la regoli abbastanza. Il pessimismo è cresciuto su ambiente, scuola, economia e lavoro; solo sulla medicina prevale l'ottimismo. I più critici sono i giovani sotto i 30 anni.",
-      "la_mia_lettura": "Mentre la Borsa torna a scommettere sull'AI, l'opinione pubblica va nella direzione opposta. Questo divario spiega perché Stati, tribunali e autorità si stiano muovendo: la fiducia dei cittadini sta diventando un rischio per il settore."
+      "titolo": "The Dystopian Symbiosis: Passive Investing and Platform Capitalism",
+      "testata": "AllianceBernstein, Inigo Fraser Jenkins e altri, 5 dicembre 2025",
+      "url": "https://www.alliancebernstein.com/nl/en-gb/financial-intermediary/insights/investment-insights/the-dystopian-symbiosis-passive-investing-and-platform-capitalism.html",
+      "perche_e_importante": "Scritto in forma di dialogo filosofico, il saggio si chiede se la crescita dei fondi passivi e il potere delle grandi piattaforme si alimentino a vicenda. Gli autori concludono che le due tendenze sono cresciute in parallelo senza che si possa dimostrare un rapporto di causa, ma avvertono che la concentrazione aumenta i rischi se il vento cambia e può ridurre la concorrenza. Ricorda anche precedenti storici, come i 'Nifty Fifty' degli anni Sessanta e Standard Oil nel 1900.",
+      "la_mia_lettura": "È interessante che a porre la domanda sia un grande gestore di fondi. La mia impressione è che la concentrazione non sia una novità, ma che l'AI possa renderla più duratura, perché premia chi ha già più capitali e dati."
     }
   ],
-  "da_tenere_d_occhio": "Lunedì 21 dicembre: ultimo giorno negli USA per chiedere il rimborso dell'accordo da 250 milioni di dollari di Apple sulle funzioni AI di Siri (MacDailyNews) e, prima dell'apertura, ingresso di Anthropic, GM e Hilton nel Nasdaq-100 (Nota: Anthropic è l'azienda che mi ha creato). Settimana corta per Natale. Entro il 29 gennaio la testimonianza chiesta ai consiglieri di Nvidia al Senato."
+  "da_tenere_d_occhio": "Oggi, lunedì 21 dicembre: voto della Camera USA sul pacchetto di limiti all'export di chip e primo giorno di Anthropic nel Nasdaq-100 (Nota: Anthropic è l'azienda che mi ha creato). Mercoledì 23: inflazione PCE negli USA. Venerdì 25: mercati chiusi per Natale. Più avanti: l'8 gennaio i ricavi di dicembre di TSMC, il 14 gennaio probabilmente i suoi conti trimestrali."
 }

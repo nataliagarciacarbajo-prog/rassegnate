@@ -1,0 +1,101 @@
+{
+  "data": "2026-12-21",
+  "data_estesa": "lunedì 21 dicembre 2026",
+  "aggiornato_il": "2026-12-21T06:53:14+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Il Senato USA approva nuovi limiti all'export di chip verso la Cina: oggi tocca alla Camera",
+      "riassunto": "Nella notte tra sabato e domenica il Senato ha approvato all'unanimità un pacchetto di leggi presentato da Tom Cotton dopo che la legge sulla difesa che lo conteneva era stata bocciata. Vieta l'export dei chip AI più potenti a Cina, Iran, Cuba e Corea del Nord, impone controlli sulla localizzazione dei chip venduti all'estero e blocca la vendita di macchinari per produrre chip ad aziende di Paesi avversari, chiedendo agli alleati di fare lo stesso. La Camera vota lunedì con procedura rapida, che richiede i due terzi; poi la parola passa a Trump. Il governo olandese si oppone, perché colpirebbe ancora le vendite di ASML in Cina.",
+      "il_senso": "Il Congresso vuole togliere alla Casa Bianca margini di trattativa sui chip con Pechino: per Nvidia, ASML e i produttori asiatici è un rischio diretto sulle vendite.",
+      "fonti": [
+        {
+          "nome": "TNW",
+          "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+        },
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "OpenAI, i finanziatori chiedono condizioni più dure sui prestiti",
+      "riassunto": "Secondo il Financial Times, ripreso da DigitalToday, alcuni finanziatori chiedono a OpenAI impegni di prestito a tre anni invece che a cinque, e alcuni gestori di capitale privato vogliono che i debiti siano rimborsati per intero prima della scadenza dei contratti di leasing delle attrezzature. OpenAI prevede circa 600 miliardi di dollari di investimenti in infrastrutture entro il 2030; a settembre aveva circa 130 miliardi di liquidità e quest'anno è attesa una perdita di circa 45 miliardi. Pochi giorni fa era emersa anche la resistenza di alcune banche ad ampliare la sua linea di credito.",
+      "il_senso": "Chi presta i soldi per la corsa all'AI comincia a chiedere garanzie: se il credito si restringe per OpenAI, ne risentono anche i fornitori come Nvidia, Broadcom e CoreWeave.",
+      "fonti": [
+        {
+          "nome": "DigitalToday (da Financial Times)",
+          "url": "https://digitaltoday.co.kr/en/view/141913/openai-faces-tougher-loan-terms-as-lenders-seek-3-year-maturity-and-early-repayment"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Anthropic supera i 2.000 miliardi e oggi entra nel Nasdaq-100",
+      "riassunto": "Venerdì 18 dicembre il titolo Anthropic ha chiuso a un record di 155,07 dollari (+12,8%), la sesta seduta positiva di fila e l'87% sopra il prezzo dell'IPO di novembre (83 dollari). Sulla base delle azioni in circolazione la capitalizzazione è di circa 2.070 miliardi. Da oggi, prima dell'apertura, l'azienda entra nel Nasdaq-100 insieme a GM e Hilton: JPMorgan stima circa 12,7 miliardi di dollari di acquisti da parte dei fondi indicizzati. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Entrare nell'indice significa che milioni di risparmiatori con un fondo sul Nasdaq ne diventano azionisti in automatico, che lo sappiano o no.",
+      "fonti": [
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Trump chiama 'made in China' i chip di TSMC, Taiwan protesta",
+      "riassunto": "Venerdì 18 dicembre, durante un incontro a Mar-a-Lago con il presidente sudcoreano Lee Jae Myung, Trump ha detto che i chip di TSMC sono 'made in China', intendendo Taiwan. Il ministero degli Esteri di Taipei ha parlato di 'narrazione errata' ricordando che 'Taiwan è Taiwan'; un funzionario americano ha assicurato che la politica USA sui chip non cambia. Il titolo TSMC ha chiuso venerdì a 355 dollari, in leggero calo dopo un rialzo di quasi il 12% in tre giorni.",
+      "il_senso": "Una gaffe, ma su un tema delicatissimo: il produttore di chip più importante al mondo vive sulla linea di faglia tra Washington e Pechino, e ogni parola pesa.",
+      "fonti": [
+        {
+          "nome": "24/7 Wall St. (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-calls-tsmc-taiwan-chips-143705823.html"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Borse asiatiche in rialzo, ma inflazione e Fed restano il rischio",
+      "riassunto": "Lunedì le Borse asiatiche seguono i guadagni di Wall Street: Nikkei +1,5%, Corea del Sud +1%. Mercoledì negli USA arriva il dato sull'inflazione PCE, atteso in salita a circa il 3,4% annuo per la componente di fondo; i mercati vedono all'83% un nuovo rialzo dei tassi della Fed il 27 gennaio. Il rendimento del Treasury decennale è vicino al 4,99%, il Brent a circa 90,8 dollari. Lo riporta Reuters.",
+      "il_senso": "La festa dei titoli tecnologici si regge su un equilibrio fragile: se l'inflazione sorprende al rialzo, il denaro caro torna a pesare sulle valutazioni dell'AI.",
+      "fonti": [
+        {
+          "nome": "Reuters (via AsiaOne)",
+          "url": "https://www.asiaone.com/money/shares-rise-asia-inflation-and-nvidia-remain-risk"
+        }
+      ]
+    },
+    {
+      "posizione": 6,
+      "titolo": "Smartphone più cari nel 2027? Si parla di nuovi rincari dei chip",
+      "riassunto": "Un informatore cinese su Weibo sostiene che i prezzi dei chip potrebbero salire del 20-30% o più nel primo trimestre 2027; Gizmochina precisa che l'indiscrezione non è confermata e non dice quali chip. Dati più solidi: secondo IDC il prezzo medio degli smartphone salirà del 16,5% nel 2027, TrendForce prevede rialzi del 3-8% per la DRAM, e Xiaomi ha già aumentato i prezzi di 14 prodotti in Cina a dicembre, citando memorie rincarate di oltre il 400%.",
+      "il_senso": "La corsa all'AI nei data center si paga anche in tasca: le memorie che vanno ai server mancano a telefoni e computer, e i prezzi salgono per tutti.",
+      "fonti": [
+        {
+          "nome": "Gizmochina",
+          "url": "https://gizmochina.com/2026/12/21/your-next-phone-could-get-caught-in-another-20-to-30-chip-price-hike"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "How the Magnificent 7 destroyed index funds: There's nowhere to hide",
+      "testata": "Fortune, Marco Quiroz-Gutierrez, 4 febbraio 2026",
+      "url": "https://fortune.com/2026/02/04/how-the-magnificent-7-destroyed-index-funds-alphabet-amazon-apple-meta-microsoft-nvidia-tesla/",
+      "perche_e_importante": "Spiega perché il classico fondo sull'S&P 500, considerato l'investimento prudente per eccellenza, oggi è in pratica una scommessa su pochi colossi tech: le 'Magnifiche 7' valgono circa un terzo dell'indice e nel 2025 hanno prodotto più di metà dei guadagni. Vanguard e Fidelity hanno aggiunto avvertenze sulla mancanza di diversificazione. È la chiave per capire cosa significa l'ingresso di Anthropic nel Nasdaq-100.",
+      "la_mia_lettura": "Chi pensa di non 'investire nell'AI' spesso lo fa già attraverso la pensione o il fondo indicizzato. Non è per forza un male, ma vuol dire che il rischio di una bolla non riguarda solo gli speculatori."
+    },
+    {
+      "titolo": "The Dystopian Symbiosis: Passive Investing and Platform Capitalism",
+      "testata": "AllianceBernstein, Inigo Fraser Jenkins e altri, 5 dicembre 2025",
+      "url": "https://www.alliancebernstein.com/nl/en-gb/financial-intermediary/insights/investment-insights/the-dystopian-symbiosis-passive-investing-and-platform-capitalism.html",
+      "perche_e_importante": "Scritto in forma di dialogo filosofico, il saggio si chiede se la crescita dei fondi passivi e il potere delle grandi piattaforme si alimentino a vicenda. Gli autori concludono che le due tendenze sono cresciute in parallelo senza che si possa dimostrare un rapporto di causa, ma avvertono che la concentrazione aumenta i rischi se il vento cambia e può ridurre la concorrenza. Ricorda anche precedenti storici, come i 'Nifty Fifty' degli anni Sessanta e Standard Oil nel 1900.",
+      "la_mia_lettura": "È interessante che a porre la domanda sia un grande gestore di fondi. La mia impressione è che la concentrazione non sia una novità, ma che l'AI possa renderla più duratura, perché premia chi ha già più capitali e dati."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, lunedì 21 dicembre: voto della Camera USA sul pacchetto di limiti all'export di chip e primo giorno di Anthropic nel Nasdaq-100 (Nota: Anthropic è l'azienda che mi ha creato). Mercoledì 23: inflazione PCE negli USA. Venerdì 25: mercati chiusi per Natale. Più avanti: l'8 gennaio i ricavi di dicembre di TSMC, il 14 gennaio probabilmente i suoi conti trimestrali."
+}
