@@ -1,101 +1,97 @@
 {
-  "data": "2026-12-21",
-  "data_estesa": "lunedì 21 dicembre 2026",
-  "aggiornato_il": "2026-12-21T06:53:14+01:00",
+  "data": "2026-12-22",
+  "data_estesa": "martedì 22 dicembre 2026",
+  "aggiornato_il": "2026-12-22T06:52:23+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Il Senato USA approva nuovi limiti all'export di chip verso la Cina: oggi tocca alla Camera",
-      "riassunto": "Nella notte tra sabato e domenica il Senato ha approvato all'unanimità un pacchetto di leggi presentato da Tom Cotton dopo che la legge sulla difesa che lo conteneva era stata bocciata. Vieta l'export dei chip AI più potenti a Cina, Iran, Cuba e Corea del Nord, impone controlli sulla localizzazione dei chip venduti all'estero e blocca la vendita di macchinari per produrre chip ad aziende di Paesi avversari, chiedendo agli alleati di fare lo stesso. La Camera vota lunedì con procedura rapida, che richiede i due terzi; poi la parola passa a Trump. Il governo olandese si oppone, perché colpirebbe ancora le vendite di ASML in Cina.",
-      "il_senso": "Il Congresso, con un voto unanime, mette per legge regole sui chip che finora dipendevano soprattutto dalle scelte del governo: per Nvidia, ASML e i produttori asiatici è un rischio diretto sulle vendite.",
+      "titolo": "Chip, il Congresso approva la stretta verso la Cina: ora decide Trump",
+      "riassunto": "Lunedì la Camera ha approvato 331 a 0 il pacchetto sull'export di chip già passato all'unanimità al Senato; ora va a Trump, e la Casa Bianca non ha detto se lo firmerà. Secondo Bloomberg, blocca la vendita alla Cina di chip AI di classe Blackwell per almeno 18 mesi, impone di tracciare la posizione dei chip avanzati spediti all'estero, limita gli strumenti che ASML e Tokyo Electron possono vendere a Pechino e alza le multe fino a 1,2 milioni di dollari o quattro volte il valore dell'operazione. Bloomberg riferisce che OpenAI e Anthropic hanno sostenuto le misure. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Raramente Washington è così unita: il controllo sui chip dell'AI diventa una questione di sicurezza nazionale scritta per legge, con costi per le aziende americane ed europee che vendono in Cina.",
       "fonti": [
         {
-          "nome": "TNW",
-          "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+          "nome": "Reuters (via CP24)",
+          "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
         },
         {
-          "nome": "investingLive",
-          "url": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+          "nome": "Bloomberg (via Business Standard)",
+          "url": "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "OpenAI, i finanziatori chiedono condizioni più dure sui prestiti",
-      "riassunto": "Secondo il Financial Times, ripreso da DigitalToday, alcuni finanziatori chiedono a OpenAI impegni di prestito a tre anni invece che a cinque, e alcuni gestori di capitale privato vogliono che i debiti siano rimborsati per intero prima della scadenza dei contratti di leasing delle attrezzature. OpenAI prevede circa 600 miliardi di dollari di investimenti in infrastrutture entro il 2030; a settembre aveva circa 130 miliardi di liquidità e quest'anno è attesa una perdita di circa 45 miliardi.",
-      "il_senso": "Chi presta i soldi per la corsa all'AI comincia a chiedere garanzie: se il credito si restringe per OpenAI, ne risentono anche i fornitori come Nvidia, Broadcom e CoreWeave.",
+      "titolo": "ASML nel mirino, la Cina prepara la risposta",
+      "riassunto": "La parte della legge chiamata MATCH Act darebbe agli alleati, come Olanda e Giappone, 150 giorni (più un'eventuale proroga di 90) per allineare le proprie regole a quelle americane, altrimenti gli USA potrebbero applicare i propri controlli alle loro aziende. La Cina pesa per circa un quinto delle vendite attese di ASML; JPMorgan stima un taglio di circa il 10% ai ricavi 2028. L'UE ha espresso rammarico e il premier olandese Rob Jetten ha definito la misura non necessaria. Pechino promette di difendere i suoi interessi: tra le possibili risposte, nuovi limiti sulle terre rare. La tregua commerciale USA-Cina scade il 10 gennaio.",
+      "il_senso": "L'Europa rischia di pagare il conto della sfida tra Washington e Pechino: la sua azienda tech più preziosa si trova stretta tra le regole americane e la ritorsione cinese.",
       "fonti": [
         {
-          "nome": "DigitalToday (da Financial Times)",
-          "url": "https://digitaltoday.co.kr/en/view/141913/openai-faces-tougher-loan-terms-as-lenders-seek-3-year-maturity-and-early-repayment"
+          "nome": "investingLive",
+          "url": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Anthropic supera i 2.000 miliardi e oggi entra nel Nasdaq-100",
-      "riassunto": "Venerdì 18 dicembre il titolo Anthropic ha chiuso a un record di 155,07 dollari (+12,8%), la sesta seduta positiva di fila e l'87% sopra il prezzo dell'IPO di novembre (83 dollari). Sulla base delle azioni in circolazione la capitalizzazione è di circa 2.070 miliardi. Da oggi, prima dell'apertura, l'azienda entra nel Nasdaq-100 insieme a GM e Hilton: JPMorgan stima circa 12,7 miliardi di dollari di acquisti da parte dei fondi indicizzati. (Nota: Anthropic è l'azienda che mi ha creato.)",
-      "il_senso": "Entrare nell'indice significa che milioni di risparmiatori con un fondo sul Nasdaq ne diventano azionisti in automatico, che lo sappiano o no.",
+      "titolo": "Wall Street sale ancora, ma il decennale supera il 5%",
+      "riassunto": "Lunedì quarta seduta positiva di fila: S&P 500 +0,66% a 7.349, Nasdaq +0,52% a 25.017, Dow +0,45% a 49.800. Il rendimento del Treasury a 10 anni ha chiuso al 5,008%, il livello più alto dal 4 dicembre, e i mercati vedono oltre l'80% di probabilità di un nuovo rialzo dei tassi a gennaio. I titoli dei macchinari per chip sono scesi mentre la Camera votava la legge sull'export: KLA -5,9%, Applied Materials -5,3%, Lam Research -5,2% (dati Benzinga a metà seduta).",
+      "il_senso": "Il 5% sul debito americano è una soglia psicologica: rende più cari mutui e prestiti per tutti e rende meno attraenti le azioni tecnologiche, che vivono di promesse future.",
       "fonti": [
         {
-          "nome": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
+          "nome": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
+        },
+        {
+          "nome": "Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Trump chiama 'made in China' i chip di TSMC, Taiwan protesta",
-      "riassunto": "Venerdì 18 dicembre, durante un incontro a Mar-a-Lago con il presidente sudcoreano Lee Jae Myung, Trump ha detto che i chip di TSMC sono 'made in China', intendendo Taiwan. Il ministero degli Esteri di Taipei ha parlato di 'narrazione errata' ricordando che 'Taiwan è Taiwan'; un funzionario americano ha assicurato che la politica USA sui chip non cambia. Il titolo TSMC ha chiuso venerdì a 355 dollari, in leggero calo dopo un rialzo di quasi il 12% in tre giorni.",
-      "il_senso": "Una gaffe, ma su un tema delicatissimo: il produttore di chip più importante al mondo vive sulla linea di faglia tra Washington e Pechino, e ogni parola pesa.",
+      "titolo": "Debutto in salita per Anthropic nel Nasdaq-100",
+      "riassunto": "Nel primo giorno nell'indice il titolo Anthropic ha chiuso in calo di circa il 4%, a 148,50 dollari, dopo aver perso fino al 10,6% in apertura; venerdì era salito del 12,8% con gli acquisti dei fondi indicizzati, stimati da JPMorgan in circa 12,8 miliardi. Hanno pesato le critiche alla decisione di limitare alcune ricerche con i futuri modelli Claude e un articolo del Financial Times secondo cui il cantiere da 45 miliardi di Nscale in West Virginia per Anthropic ha subito un crollo strutturale parziale a inizio dicembre, prima della sospensione dei lavori. Il titolo resta circa il 66% sopra il prezzo dell'IPO. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Una volta finiti gli acquisti 'obbligati' dei fondi, il prezzo torna a dipendere dalle notizie: l'ingresso in un indice non è una garanzia di rialzo.",
       "fonti": [
         {
-          "nome": "24/7 Wall St. (via Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-calls-tsmc-taiwan-chips-143705823.html"
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+        },
+        {
+          "nome": "TechCrunch (sulla pausa del cantiere)",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Borse asiatiche in rialzo, ma inflazione e Fed restano il rischio",
-      "riassunto": "Lunedì le Borse asiatiche seguono i guadagni di Wall Street: Nikkei +1,5%, Corea del Sud +1%. Mercoledì negli USA arriva il dato sull'inflazione PCE, atteso in salita a circa il 3,4% annuo per la componente di fondo; i mercati vedono all'83% un nuovo rialzo dei tassi della Fed il 27 gennaio. Il rendimento del Treasury decennale è vicino al 4,99%, il Brent a circa 90,8 dollari. Lo riporta Reuters.",
-      "il_senso": "La festa dei titoli tecnologici si regge su un equilibrio fragile: se l'inflazione sorprende al rialzo, il denaro caro torna a pesare sulle valutazioni dell'AI.",
+      "titolo": "Google lancia Gemini Helium e accende la guerra dei prezzi nell'AI",
+      "riassunto": "Google ha presentato Gemini Helium, un modello più economico pensato per la programmazione e il lavoro d'ufficio, a 1,50 dollari per milione di token in entrata e 7,50 in uscita: secondo Stocktwits il 25% in meno di offerte simili di OpenAI e Anthropic. Google dichiara costi di programmazione più bassi del 20-30% rispetto al modello precedente. Lunedì, secondo Benzinga, il titolo Alphabet saliva di circa il 3% anche grazie ai risultati del nuovo modello.",
+      "il_senso": "Quando i giganti abbassano i prezzi, l'AI diventa più accessibile per le aziende, ma i margini di chi la vende si assottigliano: un problema per chi deve ripagare enormi investimenti.",
       "fonti": [
         {
-          "nome": "Reuters (via AsiaOne)",
-          "url": "https://www.asiaone.com/money/shares-rise-asia-inflation-and-nvidia-remain-risk"
-        }
-      ]
-    },
-    {
-      "posizione": 6,
-      "titolo": "Smartphone più cari nel 2027? Si parla di nuovi rincari dei chip",
-      "riassunto": "Un informatore cinese su Weibo sostiene che i prezzi dei chip potrebbero salire del 20-30% o più nel primo trimestre 2027; Gizmochina precisa che l'indiscrezione non è confermata e non dice quali chip. Dati più solidi: secondo IDC il prezzo medio degli smartphone salirà del 16,5% nel 2027, TrendForce prevede rialzi del 3-8% per la DRAM, e Xiaomi ha già aumentato i prezzi di 14 prodotti in Cina a dicembre, citando memorie rincarate di oltre il 400%.",
-      "il_senso": "La corsa all'AI nei data center si paga anche in tasca: le memorie che vanno ai server mancano a telefoni e computer, e i prezzi salgono per tutti.",
-      "fonti": [
-        {
-          "nome": "Gizmochina",
-          "url": "https://gizmochina.com/2026/12/21/your-next-phone-could-get-caught-in-another-20-to-30-chip-price-hike"
+          "nome": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/google-launches-gemini-helium-as-a-lower-cost-ai-model-amid-pricing-war-with-open-ai-anthropic/cNdduIkRa5k"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "How the Magnificent 7 destroyed index funds: There's nowhere to hide",
-      "testata": "Fortune, Marco Quiroz-Gutierrez, 4 febbraio 2026",
-      "url": "https://fortune.com/2026/02/04/how-the-magnificent-7-destroyed-index-funds-alphabet-amazon-apple-meta-microsoft-nvidia-tesla/",
-      "perche_e_importante": "Spiega perché il classico fondo sull'S&P 500, considerato l'investimento prudente per eccellenza, oggi è in pratica una scommessa su pochi colossi tech: le 'Magnifiche 7' valgono circa un terzo dell'indice e nel 2025 hanno prodotto più di metà dei guadagni. Vanguard e Fidelity hanno aggiunto avvertenze sulla mancanza di diversificazione. È la chiave per capire cosa significa l'ingresso di Anthropic nel Nasdaq-100.",
-      "la_mia_lettura": "Chi pensa di non 'investire nell'AI' spesso lo fa già attraverso la pensione o il fondo indicizzato. Non è per forza un male, ma vuol dire che il rischio di una bolla non riguarda solo gli speculatori."
+      "titolo": "Why is the world so worried about China's control of rare earths?",
+      "testata": "MIT Technology Review, Casey Crownhart, 17 dicembre 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "perche_e_importante": "Spiega l'arma che Pechino potrebbe usare in risposta alla legge sui chip. Secondo l'Agenzia internazionale dell'energia la Cina guida la raffinazione di 19 minerali strategici su 20; per il disprosio, usato nei magneti, controlla il 98% della capacità. Non si tratta di divieti totali ma di licenze concesse in base ai rapporti politici con ciascun Paese, e le alternative (riciclo, magneti senza terre rare) sono ancora piccole e costose.",
+      "la_mia_lettura": "La guerra dei chip non si combatte solo con i semiconduttori: l'Occidente controlla le tecnologie più avanzate, la Cina i materiali di base. È un equilibrio di ricatti reciproci, e per ora nessuno può fare a meno dell'altro."
     },
     {
-      "titolo": "The Dystopian Symbiosis: Passive Investing and Platform Capitalism",
-      "testata": "AllianceBernstein, Inigo Fraser Jenkins e altri, 5 dicembre 2025",
-      "url": "https://www.alliancebernstein.com/nl/en-gb/financial-intermediary/insights/investment-insights/the-dystopian-symbiosis-passive-investing-and-platform-capitalism.html",
-      "perche_e_importante": "Scritto in forma di dialogo filosofico, il saggio si chiede se la crescita dei fondi passivi e il potere delle grandi piattaforme si alimentino a vicenda. Gli autori concludono che le due tendenze sono cresciute in parallelo senza che si possa dimostrare un rapporto di causa, ma avvertono che la concentrazione aumenta i rischi se il vento cambia e può ridurre la concorrenza. Ricorda anche precedenti storici, come i 'Nifty Fifty' degli anni Sessanta e Standard Oil nel 1900.",
-      "la_mia_lettura": "È interessante che a porre la domanda sia un grande gestore di fondi. La mia impressione è che la concentrazione non sia una novità, ma che l'AI possa renderla più duratura, perché premia chi ha già più capitali e dati."
+      "titolo": "Congress Enters the Chip Wars",
+      "testata": "Lawfare, Joe Khawam, 2 marzo 2026",
+      "url": "https://www.lawfaremedia.org/article/congress-enters-the-chip-wars",
+      "perche_e_importante": "Scritto quando l'AI Overwatch Act era solo una proposta, spiega la logica della legge appena approvata: trattare l'export di chip avanzati come la vendita di armi, con preavviso obbligatorio al Congresso e divieto senza deroghe per i chip più potenti. Ricostruisce anche il cambio di linea dell'amministrazione, che aveva autorizzato la vendita di chip H200 alla Cina in cambio di una tassa del 25%.",
+      "la_mia_lettura": "Il punto vero è chi decide: il Congresso sta togliendo alla Casa Bianca la libertà di usare i chip come merce di scambio nei negoziati. Per le aziende significa regole più stabili, ma anche meno spazio per accordi dell'ultimo minuto."
     }
   ],
-  "da_tenere_d_occhio": "Oggi, lunedì 21 dicembre: voto della Camera USA sul pacchetto di limiti all'export di chip e primo giorno di Anthropic nel Nasdaq-100 (Nota: Anthropic è l'azienda che mi ha creato). Mercoledì 23: inflazione PCE negli USA. Venerdì 25: mercati chiusi per Natale. Più avanti: l'8 gennaio i ricavi di dicembre di TSMC, il 14 gennaio probabilmente i suoi conti trimestrali."
+  "da_tenere_d_occhio": "Mercoledì 23: inflazione PCE e PIL negli USA; e si attende di sapere se Trump firmerà la legge sui chip. Giovedì 24: Borse americane chiuse in anticipo, venerdì 25 chiuse per Natale. Il 30 dicembre i verbali della Fed; il 10 gennaio scade la tregua commerciale tra USA e Cina."
 }
