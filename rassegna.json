@@ -24,7 +24,7 @@
       "posizione": 2,
       "titolo": "S&P taglia il rating di Nvidia, i chip crollano in Borsa",
       "riassunto": "S&P Global Ratings ha abbassato il merito di credito di lungo termine di Nvidia da AA ad AA-, con prospettive negative, citando possibili violazioni delle regole sull'export, le indagini in corso e dubbi sui controlli interni. Martedì il titolo ha perso il 4,6% a circa 134,9 dollari; l'indice dei semiconduttori è sceso del 4,6%, con Cadence -13,9% e Synopsys -10,7%, nel giorno in cui la legge sui chip è arrivata a Trump. Il Nasdaq ha chiuso a -1,08%, l'S&P 500 a -0,42%, interrompendo quattro sedute di rialzo.",
-      "il_senso": "Per la prima volta lo scandalo intorno a Nvidia pesa anche sul suo debito, non solo sulle azioni: chi presta soldi all'azienda simbolo dell'AI ora chiede di più.",
+      "il_senso": "Lo scandalo intorno a Nvidia ora pesa anche sul giudizio sul suo debito, non solo sulle azioni: un rating più basso può rendere più caro prendere soldi in prestito.",
       "fonti": [
         {
           "nome": "Yahoo Finance",
@@ -63,8 +63,8 @@
     {
       "posizione": 5,
       "titolo": "Sciopero di 25.000 infermieri Kaiser contro l'uso dell'AI",
-      "riassunto": "Dal 21 al 23 dicembre circa 25.000 infermieri del sindacato CNA hanno scioperato in 22 strutture Kaiser Permanente in California, contestando quello che chiamano 'uso non sicuro dell'intelligenza artificiale'. Chiedono regole scritte nel contratto su dati dei pazienti, responsabilità degli infermieri per gli errori dei sistemi AI e verifica degli strumenti. Kaiser risponde che l'AI non sostituisce il giudizio clinico, che quei principi sono già nel contratto e che gli ospedali restano aperti.",
-      "il_senso": "È uno dei primi grandi scioperi contro l'AI sul posto di lavoro: la domanda non è solo se le macchine tolgono lavoro, ma chi risponde quando sbagliano.",
+      "riassunto": "Il sindacato CNA ha indetto dal 21 al 23 dicembre uno sciopero di circa 25.000 infermieri in 22 strutture Kaiser Permanente in California, contestando quello che chiamano 'uso non sicuro dell'intelligenza artificiale'. Chiedono regole scritte nel contratto su dati dei pazienti, responsabilità degli infermieri per gli errori dei sistemi AI e verifica degli strumenti. Kaiser risponde che l'AI non sostituisce il giudizio clinico, che quei principi sono già nel contratto e che gli ospedali restano aperti.",
+      "il_senso": "Uno sciopero di queste dimensioni sull'AI in ospedale mostra che la domanda non è solo se le macchine tolgono lavoro, ma chi risponde quando sbagliano.",
       "fonti": [
         {
           "nome": "Local News Matters (Bay City News)",
