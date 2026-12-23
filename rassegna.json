@@ -1,97 +1,97 @@
 {
-  "data": "2026-12-22",
-  "data_estesa": "martedì 22 dicembre 2026",
-  "aggiornato_il": "2026-12-22T06:52:23+01:00",
+  "data": "2026-12-23",
+  "data_estesa": "mercoledì 23 dicembre 2026",
+  "aggiornato_il": "2026-12-23T06:51:53+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Chip, il Congresso approva la stretta verso la Cina: ora decide Trump",
-      "riassunto": "Lunedì la Camera ha approvato 331 a 0 il pacchetto sull'export di chip già passato all'unanimità al Senato; ora va a Trump, e la Casa Bianca non ha detto se lo firmerà. Secondo Bloomberg, blocca la vendita alla Cina di chip AI di classe Blackwell per almeno 18 mesi, impone di tracciare la posizione dei chip avanzati spediti all'estero, limita gli strumenti che ASML e Tokyo Electron possono vendere a Pechino e alza le multe fino a 1,2 milioni di dollari o quattro volte il valore dell'operazione. Bloomberg riferisce che OpenAI e Anthropic hanno sostenuto le misure. (Nota: Anthropic è l'azienda che mi ha creato.)",
-      "il_senso": "Raramente Washington è così unita: il controllo sui chip dell'AI diventa una questione di sicurezza nazionale scritta per legge, con costi per le aziende americane ed europee che vendono in Cina.",
+      "titolo": "Legge sui chip, Trump prende tempo: 'Vedremo'",
+      "riassunto": "Alla domanda se firmerà la legge sull'export di chip approvata all'unanimità dal Congresso, Trump ha risposto 'vedremo, la sto guardando ora', dicendo di averla appena ricevuta. Al Wall Street Journal ha spiegato di avere riserve perché potrebbe far scendere i titoli dei chip. Secondo TechTimes, se il testo gli viene consegnato dal 23 dicembre in poi, la scadenza dei 10 giorni per firmare cade dopo la fine di questa legislatura il 3 gennaio: in quel caso, senza firma, la legge decadrebbe (il cosiddetto 'veto tascabile').",
+      "il_senso": "Una legge votata da tutti potrebbe morire in silenzio: è un braccio di ferro tra Casa Bianca e Congresso su chi decide i rapporti tecnologici con la Cina.",
       "fonti": [
         {
-          "nome": "Reuters (via CP24)",
-          "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
+          "nome": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
         },
         {
-          "nome": "Bloomberg (via Business Standard)",
-          "url": "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html"
+          "nome": "TechTimes",
+          "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "ASML nel mirino, la Cina prepara la risposta",
-      "riassunto": "La parte della legge chiamata MATCH Act darebbe agli alleati, come Olanda e Giappone, 150 giorni (più un'eventuale proroga di 90) per allineare le proprie regole a quelle americane, altrimenti gli USA potrebbero applicare i propri controlli alle loro aziende. La Cina pesa per circa un quinto delle vendite attese di ASML; JPMorgan stima un taglio di circa il 10% ai ricavi 2028. L'UE ha espresso rammarico e il premier olandese Rob Jetten ha definito la misura non necessaria. Pechino promette di difendere i suoi interessi: tra le possibili risposte, nuovi limiti sulle terre rare. La tregua commerciale USA-Cina scade il 10 gennaio.",
-      "il_senso": "L'Europa rischia di pagare il conto della sfida tra Washington e Pechino: la sua azienda tech più preziosa si trova stretta tra le regole americane e la ritorsione cinese.",
+      "titolo": "S&P taglia il rating di Nvidia, i chip crollano in Borsa",
+      "riassunto": "S&P Global Ratings ha abbassato il merito di credito di lungo termine di Nvidia da AA ad AA-, con prospettive negative, citando possibili violazioni delle regole sull'export, le indagini in corso e dubbi sui controlli interni. Martedì il titolo ha perso il 4,6% a circa 134,9 dollari; l'indice dei semiconduttori è sceso del 4,6%, con Cadence -13,9% e Synopsys -10,7%, nel giorno in cui la legge sui chip è arrivata a Trump. Il Nasdaq ha chiuso a -1,08%, l'S&P 500 a -0,42%, interrompendo quattro sedute di rialzo.",
+      "il_senso": "Per la prima volta lo scandalo intorno a Nvidia pesa anche sul suo debito, non solo sulle azioni: chi presta soldi all'azienda simbolo dell'AI ora chiede di più.",
       "fonti": [
         {
-          "nome": "investingLive",
-          "url": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/"
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+        },
+        {
+          "nome": "HNGN",
+          "url": "https://www.hngn.com/articles/274213/20261222/chip-stocks-sink-export-bill-nvidia-credit-rating-cut.htm"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Wall Street sale ancora, ma il decennale supera il 5%",
-      "riassunto": "Lunedì quarta seduta positiva di fila: S&P 500 +0,66% a 7.349, Nasdaq +0,52% a 25.017, Dow +0,45% a 49.800. Il rendimento del Treasury a 10 anni ha chiuso al 5,008%, il livello più alto dal 4 dicembre, e i mercati vedono oltre l'80% di probabilità di un nuovo rialzo dei tassi a gennaio. I titoli dei macchinari per chip sono scesi mentre la Camera votava la legge sull'export: KLA -5,9%, Applied Materials -5,3%, Lam Research -5,2% (dati Benzinga a metà seduta).",
-      "il_senso": "Il 5% sul debito americano è una soglia psicologica: rende più cari mutui e prestiti per tutti e rende meno attraenti le azioni tecnologiche, che vivono di promesse future.",
+      "titolo": "Fiducia dei consumatori USA, il calo più forte dal 2020",
+      "riassunto": "L'indice del Conference Board è sceso a dicembre a 92,2 punti, 10,2 in meno di novembre: il calo mensile più ampio da aprile 2020, secondo Kevin Gordon di Schwab. L'indagine si è svolta dall'1 al 16 dicembre, mentre l'S&P 500 perdeva quasi il 6%; l'economista del Conference Board cita le perdite in Borsa, i rialzi dei tassi della Fed, l'inflazione persistente e un mercato del lavoro percepito più debole. Oggi arrivano i dati sull'inflazione PCE.",
+      "il_senso": "Quando le famiglie americane si sentono più povere spendono meno, e una frenata dei consumi negli USA si sente in tutto il mondo, big tech comprese.",
       "fonti": [
         {
-          "nome": "Kitco",
-          "url": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
-        },
-        {
-          "nome": "Benzinga",
-          "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Debutto in salita per Anthropic nel Nasdaq-100",
-      "riassunto": "Nel primo giorno nell'indice il titolo Anthropic ha chiuso in calo di circa il 4%, a 148,50 dollari, dopo aver perso fino al 10,6% in apertura; venerdì era salito del 12,8% con gli acquisti dei fondi indicizzati, stimati da JPMorgan in circa 12,8 miliardi. Nello stesso giorno, ricorda Benzinga, sono circolate le critiche alla decisione di limitare alcune ricerche con i futuri modelli Claude e un articolo del Financial Times secondo cui il cantiere da 45 miliardi di Nscale in West Virginia per Anthropic ha subito un crollo strutturale parziale a inizio dicembre, prima della sospensione dei lavori. Il titolo resta circa il 66% sopra il prezzo dell'IPO. (Nota: Anthropic è l'azienda che mi ha creato.)",
-      "il_senso": "Una volta finiti gli acquisti 'obbligati' dei fondi, il prezzo torna a dipendere dalle notizie: l'ingresso in un indice non è una garanzia di rialzo.",
+      "titolo": "Anthropic perde il 7% dopo l'ingresso nel Nasdaq-100",
+      "riassunto": "Martedì il titolo Anthropic ha chiuso a 137,85 dollari (-7,17%), con una capitalizzazione intorno ai 1.980 miliardi, nella seconda seduta di calo dopo l'ingresso nel Nasdaq-100. The Motley Fool collega il ribasso alla vendita generalizzata sui titoli AI e dei chip dopo la legge sull'export e a prese di beneficio; il lancio dei nuovi modelli Claude Opus 5.6 e Sonnet 5.6 il 21 dicembre non ha sostenuto il titolo. A gennaio, dal 5, scadono altri vincoli che permetteranno ai primi investitori di vendere. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Dopo l'euforia dell'IPO, il mercato ricorda che anche le aziende più richieste dell'AI possono oscillare molto, soprattutto quando cambia il clima su tutto il settore.",
       "fonti": [
         {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
-        },
-        {
-          "nome": "TechCrunch (sulla pausa del cantiere)",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+          "nome": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Google lancia Gemini Helium e accende la guerra dei prezzi nell'AI",
-      "riassunto": "Google ha presentato Gemini Helium, un modello più economico pensato per la programmazione e il lavoro d'ufficio, a 1,50 dollari per milione di token in entrata e 7,50 in uscita: secondo Stocktwits il 25% in meno di offerte simili di OpenAI e Anthropic. Google dichiara costi di programmazione più bassi del 20-30% rispetto al modello precedente. Lunedì, secondo Benzinga, il titolo Alphabet saliva di circa il 3%, un rialzo che Benzinga collega al nuovo modello.",
-      "il_senso": "Quando i giganti abbassano i prezzi, l'AI diventa più accessibile per le aziende, ma i margini di chi la vende si assottigliano: un problema per chi deve ripagare enormi investimenti.",
+      "titolo": "Sciopero di 25.000 infermieri Kaiser contro l'uso dell'AI",
+      "riassunto": "Dal 21 al 23 dicembre circa 25.000 infermieri del sindacato CNA hanno scioperato in 22 strutture Kaiser Permanente in California, contestando quello che chiamano 'uso non sicuro dell'intelligenza artificiale'. Chiedono regole scritte nel contratto su dati dei pazienti, responsabilità degli infermieri per gli errori dei sistemi AI e verifica degli strumenti. Kaiser risponde che l'AI non sostituisce il giudizio clinico, che quei principi sono già nel contratto e che gli ospedali restano aperti.",
+      "il_senso": "È uno dei primi grandi scioperi contro l'AI sul posto di lavoro: la domanda non è solo se le macchine tolgono lavoro, ma chi risponde quando sbagliano.",
       "fonti": [
         {
-          "nome": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/google-launches-gemini-helium-as-a-lower-cost-ai-model-amid-pricing-war-with-open-ai-anthropic/cNdduIkRa5k"
+          "nome": "Local News Matters (Bay City News)",
+          "url": "https://localnewsmatters.org/2026/12/12/kaiser-nurses-plan-holiday-strike-over-unsafe-use-of-ai"
+        },
+        {
+          "nome": "The D*AI*ly Brief",
+          "url": "https://www.beri.net/article/kaiser-permanente-nurses-strike-ai-december-21-cna-25000-nurses-22-facilities-ai-contract-language-override-liability-health-system-clinical-ai-labor-checklist"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "Why is the world so worried about China's control of rare earths?",
-      "testata": "MIT Technology Review, Casey Crownhart, 17 dicembre 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "perche_e_importante": "Spiega l'arma che Pechino potrebbe usare in risposta alla legge sui chip. Secondo l'Agenzia internazionale dell'energia la Cina guida la raffinazione di 19 minerali strategici su 20; per il disprosio, usato nei magneti, controlla il 98% della capacità. Non si tratta di divieti totali ma di licenze concesse in base ai rapporti politici con ciascun Paese, e le alternative (riciclo, magneti senza terre rare) sono ancora piccole e costose.",
-      "la_mia_lettura": "La guerra dei chip non si combatte solo con i semiconduttori: l'Occidente controlla le tecnologie più avanzate, la Cina i materiali di base. È un equilibrio di ricatti reciproci, e per ora nessuno può fare a meno dell'altro."
+      "titolo": "Why American data centers can't plug in",
+      "testata": "Works in Progress, Chris Gillett, 22 giugno 2026",
+      "url": "https://worksinprogress.co/issue/why-american-data-centers-cant-plug-in/",
+      "perche_e_importante": "Spiega il vero collo di bottiglia dell'AI negli Stati Uniti: non mancano le centrali, manca l'allacciamento alla rete. L'attesa media per collegarsi è passata da meno di 20 mesi nel 2005 a 55 nel 2023; in Texas le richieste dei data center sono arrivate a 143,5 GW, contro un picco storico di consumo di 85,9 GW. L'autore propone aste per corsie preferenziali e contratti in cui i grandi consumatori accettano di staccarsi poche ore l'anno.",
+      "la_mia_lettura": "Si parla tanto di chip, ma la corsa all'AI rischia di fermarsi su cavi e burocrazia. Chi riuscirà a portare elettricità in fretta, più di chi ha i chip migliori, potrebbe vincere i prossimi anni."
     },
     {
-      "titolo": "Congress Enters the Chip Wars",
-      "testata": "Lawfare, Joe Khawam, 2 marzo 2026",
-      "url": "https://www.lawfaremedia.org/article/congress-enters-the-chip-wars",
-      "perche_e_importante": "Scritto quando l'AI Overwatch Act era solo una proposta, spiega la logica della legge appena approvata: trattare l'export di chip avanzati come la vendita di armi, con preavviso obbligatorio al Congresso e divieto senza deroghe per i chip più potenti. Ricostruisce anche il cambio di linea dell'amministrazione, che aveva autorizzato la vendita di chip H200 alla Cina in cambio di una tassa del 25%.",
-      "la_mia_lettura": "Il punto vero è chi decide: il Congresso sta togliendo alla Casa Bianca la libertà di usare i chip come merce di scambio nei negoziati. Per le aziende significa regole più stabili, ma anche meno spazio per accordi dell'ultimo minuto."
+      "titolo": "The Effects of Load Growth on Electricity Prices in the United States: A Literature Review",
+      "testata": "Center on Global Energy Policy, Columbia University, 23 giugno 2026",
+      "url": "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+      "perche_e_importante": "Risponde a una domanda che tocca tutti: i data center fanno salire le bollette? Nel 2025 i prezzi dell'elettricità per le famiglie americane sono cresciuti più del doppio dell'inflazione, ma lo studio mostra che contano anche reti vecchie, disastri climatici e prezzi dei combustibili. Il punto decisivo è chi paga le nuove infrastrutture: in alcuni casi i costi finiscono sui clienti domestici. Lo studio è stato finanziato da Google.org, da tenere presente.",
+      "la_mia_lettura": "La risposta onesta è 'dipende da come si dividono i costi'. Per questo la battaglia vera si sposta sulle tariffe e sulle autorità di regolazione, lontano dai riflettori ma vicinissima al portafoglio delle famiglie."
     }
   ],
-  "da_tenere_d_occhio": "Mercoledì 23: inflazione PCE e PIL negli USA; e si attende di sapere se Trump firmerà la legge sui chip. Giovedì 24: Borse americane chiuse in anticipo, venerdì 25 chiuse per Natale. Il 30 dicembre i verbali della Fed; il 10 gennaio scade la tregua commerciale tra USA e Cina."
+  "da_tenere_d_occhio": "Oggi, mercoledì 23: inflazione PCE e PIL negli USA. Entro inizio gennaio la decisione di Trump sulla legge sui chip. Giovedì 24 Borse americane chiuse in anticipo, venerdì 25 chiuse per Natale. Il 30 dicembre i verbali della Fed; dal 5 gennaio nuove scadenze dei vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); il 10 gennaio scade la tregua commerciale USA-Cina."
 }

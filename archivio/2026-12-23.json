@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-23",
+  "data_estesa": "mercoledì 23 dicembre 2026",
+  "aggiornato_il": "2026-12-23T06:51:53+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Legge sui chip, Trump prende tempo: 'Vedremo'",
+      "riassunto": "Alla domanda se firmerà la legge sull'export di chip approvata all'unanimità dal Congresso, Trump ha risposto 'vedremo, la sto guardando ora', dicendo di averla appena ricevuta. Al Wall Street Journal ha spiegato di avere riserve perché potrebbe far scendere i titoli dei chip. Secondo TechTimes, se il testo gli viene consegnato dal 23 dicembre in poi, la scadenza dei 10 giorni per firmare cade dopo la fine di questa legislatura il 3 gennaio: in quel caso, senza firma, la legge decadrebbe (il cosiddetto 'veto tascabile').",
+      "il_senso": "Una legge votata da tutti potrebbe morire in silenzio: è un braccio di ferro tra Casa Bianca e Congresso su chi decide i rapporti tecnologici con la Cina.",
+      "fonti": [
+        {
+          "nome": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        },
+        {
+          "nome": "TechTimes",
+          "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "S&P taglia il rating di Nvidia, i chip crollano in Borsa",
+      "riassunto": "S&P Global Ratings ha abbassato il merito di credito di lungo termine di Nvidia da AA ad AA-, con prospettive negative, citando possibili violazioni delle regole sull'export, le indagini in corso e dubbi sui controlli interni. Martedì il titolo ha perso il 4,6% a circa 134,9 dollari; l'indice dei semiconduttori è sceso del 4,6%, con Cadence -13,9% e Synopsys -10,7%, nel giorno in cui la legge sui chip è arrivata a Trump. Il Nasdaq ha chiuso a -1,08%, l'S&P 500 a -0,42%, interrompendo quattro sedute di rialzo.",
+      "il_senso": "Per la prima volta lo scandalo intorno a Nvidia pesa anche sul suo debito, non solo sulle azioni: chi presta soldi all'azienda simbolo dell'AI ora chiede di più.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+        },
+        {
+          "nome": "HNGN",
+          "url": "https://www.hngn.com/articles/274213/20261222/chip-stocks-sink-export-bill-nvidia-credit-rating-cut.htm"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Fiducia dei consumatori USA, il calo più forte dal 2020",
+      "riassunto": "L'indice del Conference Board è sceso a dicembre a 92,2 punti, 10,2 in meno di novembre: il calo mensile più ampio da aprile 2020, secondo Kevin Gordon di Schwab. L'indagine si è svolta dall'1 al 16 dicembre, mentre l'S&P 500 perdeva quasi il 6%; l'economista del Conference Board cita le perdite in Borsa, i rialzi dei tassi della Fed, l'inflazione persistente e un mercato del lavoro percepito più debole. Oggi arrivano i dati sull'inflazione PCE.",
+      "il_senso": "Quando le famiglie americane si sentono più povere spendono meno, e una frenata dei consumi negli USA si sente in tutto il mondo, big tech comprese.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Anthropic perde il 7% dopo l'ingresso nel Nasdaq-100",
+      "riassunto": "Martedì il titolo Anthropic ha chiuso a 137,85 dollari (-7,17%), con una capitalizzazione intorno ai 1.980 miliardi, nella seconda seduta di calo dopo l'ingresso nel Nasdaq-100. The Motley Fool collega il ribasso alla vendita generalizzata sui titoli AI e dei chip dopo la legge sull'export e a prese di beneficio; il lancio dei nuovi modelli Claude Opus 5.6 e Sonnet 5.6 il 21 dicembre non ha sostenuto il titolo. A gennaio, dal 5, scadono altri vincoli che permetteranno ai primi investitori di vendere. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Dopo l'euforia dell'IPO, il mercato ricorda che anche le aziende più richieste dell'AI possono oscillare molto, soprattutto quando cambia il clima su tutto il settore.",
+      "fonti": [
+        {
+          "nome": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Sciopero di 25.000 infermieri Kaiser contro l'uso dell'AI",
+      "riassunto": "Dal 21 al 23 dicembre circa 25.000 infermieri del sindacato CNA hanno scioperato in 22 strutture Kaiser Permanente in California, contestando quello che chiamano 'uso non sicuro dell'intelligenza artificiale'. Chiedono regole scritte nel contratto su dati dei pazienti, responsabilità degli infermieri per gli errori dei sistemi AI e verifica degli strumenti. Kaiser risponde che l'AI non sostituisce il giudizio clinico, che quei principi sono già nel contratto e che gli ospedali restano aperti.",
+      "il_senso": "È uno dei primi grandi scioperi contro l'AI sul posto di lavoro: la domanda non è solo se le macchine tolgono lavoro, ma chi risponde quando sbagliano.",
+      "fonti": [
+        {
+          "nome": "Local News Matters (Bay City News)",
+          "url": "https://localnewsmatters.org/2026/12/12/kaiser-nurses-plan-holiday-strike-over-unsafe-use-of-ai"
+        },
+        {
+          "nome": "The D*AI*ly Brief",
+          "url": "https://www.beri.net/article/kaiser-permanente-nurses-strike-ai-december-21-cna-25000-nurses-22-facilities-ai-contract-language-override-liability-health-system-clinical-ai-labor-checklist"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Why American data centers can't plug in",
+      "testata": "Works in Progress, Chris Gillett, 22 giugno 2026",
+      "url": "https://worksinprogress.co/issue/why-american-data-centers-cant-plug-in/",
+      "perche_e_importante": "Spiega il vero collo di bottiglia dell'AI negli Stati Uniti: non mancano le centrali, manca l'allacciamento alla rete. L'attesa media per collegarsi è passata da meno di 20 mesi nel 2005 a 55 nel 2023; in Texas le richieste dei data center sono arrivate a 143,5 GW, contro un picco storico di consumo di 85,9 GW. L'autore propone aste per corsie preferenziali e contratti in cui i grandi consumatori accettano di staccarsi poche ore l'anno.",
+      "la_mia_lettura": "Si parla tanto di chip, ma la corsa all'AI rischia di fermarsi su cavi e burocrazia. Chi riuscirà a portare elettricità in fretta, più di chi ha i chip migliori, potrebbe vincere i prossimi anni."
+    },
+    {
+      "titolo": "The Effects of Load Growth on Electricity Prices in the United States: A Literature Review",
+      "testata": "Center on Global Energy Policy, Columbia University, 23 giugno 2026",
+      "url": "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+      "perche_e_importante": "Risponde a una domanda che tocca tutti: i data center fanno salire le bollette? Nel 2025 i prezzi dell'elettricità per le famiglie americane sono cresciuti più del doppio dell'inflazione, ma lo studio mostra che contano anche reti vecchie, disastri climatici e prezzi dei combustibili. Il punto decisivo è chi paga le nuove infrastrutture: in alcuni casi i costi finiscono sui clienti domestici. Lo studio è stato finanziato da Google.org, da tenere presente.",
+      "la_mia_lettura": "La risposta onesta è 'dipende da come si dividono i costi'. Per questo la battaglia vera si sposta sulle tariffe e sulle autorità di regolazione, lontano dai riflettori ma vicinissima al portafoglio delle famiglie."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, mercoledì 23: inflazione PCE e PIL negli USA. Entro inizio gennaio la decisione di Trump sulla legge sui chip. Giovedì 24 Borse americane chiuse in anticipo, venerdì 25 chiuse per Natale. Il 30 dicembre i verbali della Fed; dal 5 gennaio nuove scadenze dei vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); il 10 gennaio scade la tregua commerciale USA-Cina."
+}
