@@ -1,0 +1,101 @@
+{
+  "data": "2026-12-24",
+  "data_estesa": "giovedì 24 dicembre 2026",
+  "aggiornato_il": "2026-12-24T06:51:18+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "USA e Cina prorogano la tregua commerciale di sei mesi",
+      "riassunto": "Il segretario al Tesoro Scott Bessent e il rappresentante per il commercio Jamieson Greer hanno annunciato mercoledì che la tregua commerciale con la Cina, in scadenza il 10 gennaio, è prorogata fino al 10 luglio 2027. Con la tregua i dazi americani cumulativi sui prodotti cinesi erano scesi dal 145% al 30% e quelli cinesi dal 125% al 10%; Pechino aveva allentato alcuni limiti sull'export di minerali critici. Secondo Al Jazeera, al momento dell'annuncio la Cina non aveva ancora confermato.",
+      "il_senso": "Sei mesi di respiro per le catene di fornitura globali, dai telefoni alle auto: ma la proroga arriva mentre a Washington si discute una legge sui chip che Pechino considera una provocazione.",
+      "fonti": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Trump: la legge sui chip 'potrebbe scatenare una guerra commerciale'",
+      "riassunto": "In un'intervista al Wall Street Journal Trump ha detto che la legge sull'export di chip approvata all'unanimità dal Congresso potrebbe probabilmente causare 'una guerra commerciale su larga scala', danneggiare i produttori americani di chip e l'agricoltura, lasciando intendere un possibile veto. La Casa Bianca ha diffuso un memo secondo cui le leggi esistenti bastano. Il leader democratico Hakeem Jeffries e altri deputati gli chiedono di firmare; i democratici, che dal 3 gennaio avranno la maggioranza, promettono di ripresentarla. Un sondaggio YouGov citato da Newsweek indica che il 63% degli americani è contrario a vendere chip e tecnologia AI alla Cina.",
+      "il_senso": "Raro caso in cui il presidente si trova contro un Congresso compatto, anche del suo partito: in gioco c'è chi detta la politica tecnologica verso Pechino.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"
+        },
+        {
+          "nome": "Newsweek (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-may-veto-republican-ai-171423199.html"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Il Dow supera per la prima volta quota 50.000, nonostante l'inflazione",
+      "riassunto": "Mercoledì il Dow Jones ha chiuso per la prima volta sopra i 50.000 punti (50.106, +0,65%); S&P 500 +0,82% a 7.378, Nasdaq +1,14% a 25.029. Nvidia è risalita di circa il 3-4% dopo il calo del giorno prima e Anthropic di circa il 10%, a 152,91 dollari. Eppure l'inflazione PCE di fondo è salita al 3,4% annuo a novembre, il livello più alto da ottobre 2023, e il decennale resta sopra il 5%. Oggi Borse americane chiuse in anticipo, domani chiuse per Natale. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Wall Street chiude l'anno con ottimismo, ma su basi fragili: inflazione alta e tassi in salita sono i rischi che il mercato per ora sceglie di ignorare.",
+      "fonti": [
+        {
+          "nome": "Vista Partners",
+          "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+        },
+        {
+          "nome": "Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Terre rare, volano i titoli americani: Pechino pensa a nuovi limiti",
+      "riassunto": "Un articolo di Reuters secondo cui la Cina potrebbe limitare l'export di terre rare in risposta alla legge americana sui chip ha fatto salire mercoledì titoli come MP Materials, USA Rare Earth e Critical Metals. Il ministero del Commercio cinese ha criticato la legge e Pechino promette 'contromisure risolute' se diventerà legge. La sospensione dei controlli cinesi sulle terre rare decisi nell'ottobre 2025 era legata alla tregua commerciale.",
+      "il_senso": "Le terre rare sono l'arma più forte della Cina: servono per chip, auto elettriche e difesa, e senza di esse molte fabbriche occidentali si fermerebbero.",
+      "fonti": [
+        {
+          "nome": "EconCurrents",
+          "url": "https://econcurrents.substack.com/p/23-december-2026-market-close-and"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "OpenAI prepara negozi per il dispositivo di Jony Ive",
+      "riassunto": "Secondo Fortune, alcune offerte di lavoro di OpenAI descrivono spazi di vendita propri e accordi con negozi terzi per mostrare e vendere il dispositivo progettato da Jony Ive, la cui presentazione è slittata al 2027. Secondo Bloomberg sarebbe un altoparlante portatile senza schermo. Non è chiaro se si tratterà di veri negozi o di piccoli punti vendita. OpenAI, valutata 1.250 miliardi, prepara anche la quotazione in Borsa, attesa nel 2027.",
+      "il_senso": "OpenAI vuole uscire dallo schermo del telefono e avere un oggetto suo, come fece Apple con l'iPhone: è una scommessa costosa, e i gadget AI finora non hanno sfondato.",
+      "fonti": [
+        {
+          "nome": "Fortune",
+          "url": "https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "'Hostile, but hooked': What's behind the US-China trade truce extension?",
+      "testata": "Al Jazeera, Urooba Jamal, 24 settembre 2026",
+      "url": "https://www.aljazeera.com/economy/2026/9/24/hostile-but-hooked-whats-behind-the-us-china-trade-truce-extension",
+      "perche_e_importante": "Scritto alla precedente proroga, spiega bene la logica di questa tregua a rate: ogni estensione rimanda i problemi senza risolverli. Gli analisti intervistati la definiscono 'teatro transazionale' o un 'utile passo intermedio', e notano che la Cina detiene circa il 60% dei giacimenti noti di terre rare e ne lavora circa il 90%. La formula del titolo riassume tutto: Washington è ostile, ma dipendente.",
+      "la_mia_lettura": "La proroga di ieri conferma lo schema: nessuno dei due vuole lo scontro totale, ma nessuno cede sul punto chiave, la tecnologia. È una pace armata, e i chip ne sono il confine."
+    },
+    {
+      "titolo": "China no longer buys US exports: Drawing the right lessons for the next Trump-Xi deal",
+      "testata": "PIIE, Chad P. Bown, 3 marzo 2026",
+      "url": "https://www.piie.com/blogs/realtime-economics/2026/china-no-longer-buys-us-exports-drawing-right-lessons-next-trump-xi",
+      "perche_e_importante": "Uno dei maggiori esperti di commercio mostra con i dati che le guerre commerciali non hanno funzionato: nel 2025 le esportazioni americane verso la Cina dei beni coperti dall'accordo del 2020 sono scese del 19%, ai minimi da oltre un decennio, e senza i dazi sarebbero state circa il 60% più alte. Anche l'accordo di 'fase uno' aveva raggiunto solo il 58% degli acquisti promessi. Bown suggerisce di coordinarsi con gli alleati invece di agire da soli.",
+      "la_mia_lettura": "La lezione è utile anche per i chip: le misure unilaterali hanno costi alti e risultati incerti. Non a caso la nuova legge prova a coinvolgere gli alleati, ma rischia di farlo con la forza più che con l'accordo."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi, giovedì 24: Borse USA chiuse alle 19 italiane; domani chiuse per Natale. Entro inizio gennaio la decisione di Trump su firma o veto della legge sui chip; il 3 gennaio si insedia il nuovo Congresso. Il 30 dicembre i verbali della Fed; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato). Buon Natale!"
+}
