@@ -7,7 +7,7 @@
     {
       "posizione": 1,
       "titolo": "Svolta di Trump: firmerà la legge sull'export di chip",
-      "riassunto": "Dopo giorni di dubbi, Trump ha detto a NBC News e poi ai giornalisti a Mar-a-Lago che firmerà l'Export Controls Modernization Act, approvato all'unanimità dal Congresso: 'Può causare molti problemi, ma la firmerò'. La legge crea due fasce: i chip 'riservati' (come i Blackwell di Nvidia) non potranno essere venduti a società cinesi, quelli 'coperti' (come l'H200) solo con licenza e 15 giorni di preavviso al Congresso. Colpisce anche l'affitto di chip americani via cloud e impone il tracciamento delle spedizioni. Dopo la notizia Nvidia ha perso circa lo 0,7% negli scambi fuori orario.",
+      "riassunto": "Dopo giorni di dubbi, Trump ha detto a NBC News e ai giornalisti a Mar-a-Lago che firmerà l'Export Controls Modernization Act, approvato all'unanimità dal Congresso: 'Può causare molti problemi, ma la firmerò'. La legge crea due fasce: i chip 'riservati' (come i Blackwell di Nvidia) non potranno essere venduti a società cinesi, quelli 'coperti' (come l'H200) solo con licenza e 15 giorni di preavviso al Congresso. Colpisce anche l'affitto di chip americani via cloud e impone il tracciamento delle spedizioni. Dopo la notizia Nvidia ha perso circa lo 0,7% negli scambi fuori orario.",
       "il_senso": "È la stretta più ampia sull'export tecnologico dal 2018: da qui in poi la vendita di chip avanzati alla Cina passa dal controllo del Congresso, non solo della Casa Bianca.",
       "fonti": [
         {
@@ -24,7 +24,7 @@
       "posizione": 2,
       "titolo": "Pechino prepara la risposta: possibile stop totale alle terre rare",
       "riassunto": "Secondo Reuters, che cita due fonti, la Cina valuta nuove restrizioni ampie sull'export di terre rare, forse un divieto totale, ed estendere i controlli ai macchinari per chip stranieri che contengono terre rare cinesi. Le misure scatterebbero solo se la legge americana diventa effettiva; Reuters non ha potuto confermare una decisione. Secondo l'IEA la Cina produceva nel 2024 il 94% dei magneti permanenti ad alte prestazioni. ASML dice di prepararsi a queste restrizioni dall'inizio del 2024.",
-      "il_senso": "Con la firma di Trump la palla passa a Pechino: se usa l'arma delle terre rare, i costi ricadono su auto, elettronica e difesa di tutto il mondo, Europa compresa.",
+      "il_senso": "Se Trump firma, la palla passa a Pechino: se usa l'arma delle terre rare, i costi ricadono su auto, elettronica e difesa di tutto il mondo, Europa compresa.",
       "fonti": [
         {
           "nome": "Reuters via Taipei Times",
@@ -40,7 +40,7 @@
       "posizione": 3,
       "titolo": "Tribunale olandese blocca la vendita degli occhiali smart di Meta",
       "riassunto": "Il 24 dicembre il tribunale di Amsterdam ha ordinato in via provvisoria a Meta di smettere subito di vendere nei Paesi Bassi i suoi occhiali con telecamera, su ricorso di tre organizzazioni tra cui l'associazione dei consumatori. Dal 18 gennaio scattano penali di 100.000 euro al giorno, fino a 10 milioni. Meta non potrà usare le registrazioni dei residenti olandesi per addestrare l'AI; chi possiede già gli occhiali può continuare a usarli. Il giudice ha respinto la tesi che l'abuso sia solo responsabilità di chi li indossa. Meta farà ricorso.",
-      "il_senso": "È il primo grande stop in Europa a un prodotto AI 'da indossare': la privacy di chi viene filmato senza saperlo diventa un problema legale, non solo etico.",
+      "il_senso": "È uno dei primi stop in Europa a un prodotto AI 'da indossare': la privacy di chi viene filmato senza saperlo diventa un problema legale, non solo etico.",
       "fonti": [
         {
           "nome": "Gadget Review via Yahoo News",
@@ -63,7 +63,7 @@
     {
       "posizione": 5,
       "titolo": "Vigilia di Natale in rialzo a Wall Street, ma il mercato teme la Fed",
-      "riassunto": "Nella seduta corta del 24 dicembre l'S&P 500 ha chiuso a 7.430,93 (+0,71%), il Dow a 50.539 (+0,86%) e il Nasdaq a 25.187 (+0,63%), spinti dalla proroga della tregua commerciale con la Cina. Il decennale resta al 5,03%. Secondo Vista Partners, dopo l'inflazione PCE più alta del previsto gli operatori stimano all'85% la probabilità di un rialzo dei tassi della Fed a gennaio. Borse chiuse oggi, riapertura lunedì 28.",
+      "riassunto": "Nella seduta corta del 24 dicembre l'S&P 500 ha chiuso a 7.430,93 (+0,71%), il Dow a 50.539 (+0,86%) e il Nasdaq a 25.187 (+0,63%); secondo Vista Partners la spinta principale è venuta dalla proroga della tregua commerciale con la Cina. Il decennale resta al 5,03%. Sempre secondo Vista, dopo l'inflazione PCE più alta del previsto gli operatori stimano all'85% la probabilità di un rialzo dei tassi della Fed a gennaio. Borse chiuse oggi, riapertura lunedì 28.",
       "il_senso": "Le Borse fanno festa, ma un aumento dei tassi a gennaio renderebbe più cari i prestiti per famiglie e imprese, e pesa soprattutto sui titoli tech.",
       "fonti": [
         {
