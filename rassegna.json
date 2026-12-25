@@ -1,101 +1,93 @@
 {
-  "data": "2026-12-24",
-  "data_estesa": "giovedì 24 dicembre 2026",
-  "aggiornato_il": "2026-12-24T06:51:18+01:00",
+  "data": "2026-12-25",
+  "data_estesa": "venerdì 25 dicembre 2026",
+  "aggiornato_il": "2026-12-25T06:51:04+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "USA e Cina prorogano la tregua commerciale di sei mesi",
-      "riassunto": "Il segretario al Tesoro Scott Bessent e il rappresentante per il commercio Jamieson Greer hanno annunciato mercoledì che la tregua commerciale con la Cina, in scadenza il 10 gennaio, è prorogata fino al 10 luglio 2027. Con la tregua i dazi americani cumulativi sui prodotti cinesi erano scesi dal 145% al 30% e quelli cinesi dal 125% al 10%; Pechino aveva allentato alcuni limiti sull'export di minerali critici. Secondo Al Jazeera, al momento dell'annuncio la Cina non aveva ancora confermato.",
-      "il_senso": "Sei mesi di respiro per le catene di fornitura globali, dai telefoni alle auto: ma la proroga arriva mentre a Washington si discute una legge sui chip che Pechino considera una provocazione.",
+      "titolo": "Svolta di Trump: firmerà la legge sull'export di chip",
+      "riassunto": "Dopo giorni di dubbi, Trump ha detto a NBC News e poi ai giornalisti a Mar-a-Lago che firmerà l'Export Controls Modernization Act, approvato all'unanimità dal Congresso: 'Può causare molti problemi, ma la firmerò'. La legge crea due fasce: i chip 'riservati' (come i Blackwell di Nvidia) non potranno essere venduti a società cinesi, quelli 'coperti' (come l'H200) solo con licenza e 15 giorni di preavviso al Congresso. Colpisce anche l'affitto di chip americani via cloud e impone il tracciamento delle spedizioni. Dopo la notizia Nvidia ha perso circa lo 0,7% negli scambi fuori orario.",
+      "il_senso": "È la stretta più ampia sull'export tecnologico dal 2018: da qui in poi la vendita di chip avanzati alla Cina passa dal controllo del Congresso, non solo della Casa Bianca.",
       "fonti": [
         {
-          "nome": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+          "nome": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
         },
         {
           "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Trump: la legge sui chip 'potrebbe scatenare una guerra commerciale'",
-      "riassunto": "In un'intervista al Wall Street Journal Trump ha detto che la legge sull'export di chip approvata all'unanimità dal Congresso potrebbe probabilmente causare 'una guerra commerciale su larga scala', far scendere i titoli dei chip e danneggiare l'agricoltura, lasciando intendere un possibile veto. La Casa Bianca ha diffuso un memo secondo cui le leggi esistenti bastano. Il leader democratico Hakeem Jeffries e altri deputati gli chiedono di firmare; i democratici, che dal 3 gennaio avranno la maggioranza, promettono di ripresentarla. Un sondaggio YouGov citato da Newsweek indica che il 63% degli americani è contrario a vendere chip e tecnologia AI alla Cina.",
-      "il_senso": "Raro caso in cui il presidente si trova contro un Congresso compatto, anche del suo partito: in gioco c'è chi detta la politica tecnologica verso Pechino.",
+      "titolo": "Pechino prepara la risposta: possibile stop totale alle terre rare",
+      "riassunto": "Secondo Reuters, che cita due fonti, la Cina valuta nuove restrizioni ampie sull'export di terre rare, forse un divieto totale, ed estendere i controlli ai macchinari per chip stranieri che contengono terre rare cinesi. Le misure scatterebbero solo se la legge americana diventa effettiva; Reuters non ha potuto confermare una decisione. Secondo l'IEA la Cina produceva nel 2024 il 94% dei magneti permanenti ad alte prestazioni. ASML dice di prepararsi a queste restrizioni dall'inizio del 2024.",
+      "il_senso": "Con la firma di Trump la palla passa a Pechino: se usa l'arma delle terre rare, i costi ricadono su auto, elettronica e difesa di tutto il mondo, Europa compresa.",
       "fonti": [
         {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"
+          "nome": "Reuters via Taipei Times",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
         },
         {
-          "nome": "Newsweek (via Yahoo)",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-may-veto-republican-ai-171423199.html"
+          "nome": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/china-weighs-rare-earth-export-092512309.html"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Il Dow supera per la prima volta quota 50.000, nonostante l'inflazione",
-      "riassunto": "Mercoledì il Dow Jones ha chiuso per la prima volta sopra i 50.000 punti (50.106, +0,65%); S&P 500 +0,82% a 7.378, Nasdaq +1,14% a 25.029. Nvidia è risalita di circa il 3-4% dopo il calo del giorno prima e Anthropic di circa il 10%, a 152,91 dollari. Eppure l'inflazione PCE di fondo è salita al 3,4% annuo a novembre, il livello più alto da ottobre 2023, e il decennale resta sopra il 5%. Oggi Borse americane chiuse in anticipo, domani chiuse per Natale. (Nota: Anthropic è l'azienda che mi ha creato.)",
-      "il_senso": "Wall Street chiude l'anno con ottimismo, ma su basi fragili: inflazione alta e tassi in salita sono i rischi che il mercato per ora sceglie di ignorare.",
+      "titolo": "Tribunale olandese blocca la vendita degli occhiali smart di Meta",
+      "riassunto": "Il 24 dicembre il tribunale di Amsterdam ha ordinato in via provvisoria a Meta di smettere subito di vendere nei Paesi Bassi i suoi occhiali con telecamera, su ricorso di tre organizzazioni tra cui l'associazione dei consumatori. Dal 18 gennaio scattano penali di 100.000 euro al giorno, fino a 10 milioni. Meta non potrà usare le registrazioni dei residenti olandesi per addestrare l'AI; chi possiede già gli occhiali può continuare a usarli. Il giudice ha respinto la tesi che l'abuso sia solo responsabilità di chi li indossa. Meta farà ricorso.",
+      "il_senso": "È il primo grande stop in Europa a un prodotto AI 'da indossare': la privacy di chi viene filmato senza saperlo diventa un problema legale, non solo etico.",
       "fonti": [
         {
-          "nome": "Vista Partners",
-          "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
-        },
-        {
-          "nome": "Babypips",
-          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+          "nome": "Gadget Review via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-pull-155929967.html"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Terre rare, volano i titoli americani: Pechino pensa a nuovi limiti",
-      "riassunto": "Un articolo di Reuters secondo cui la Cina potrebbe limitare l'export di terre rare in risposta alla legge americana sui chip ha fatto salire mercoledì i titoli americani del settore. Il ministero del Commercio cinese ha criticato la legge e Pechino promette 'contromisure risolute' se diventerà legge. L'allentamento cinese dei limiti sui minerali critici era parte della tregua commerciale nata nell'ottobre 2025.",
-      "il_senso": "Le terre rare sono l'arma più forte della Cina: servono per chip, auto elettriche e difesa, e senza di esse molte fabbriche occidentali si fermerebbero.",
+      "titolo": "Alphabet e Meta hanno smesso di ricomprare azioni per finanziare l'AI",
+      "riassunto": "Secondo un'analisi di TIKR pubblicata su Yahoo Finance, nei primi nove mesi del 2026 Alphabet e Meta non hanno fatto riacquisti di azioni proprie, contro circa 66 miliardi di dollari complessivi un anno prima. Il debito a lungo termine di Alphabet è salito da 46,5 a 125,1 miliardi e quello di Meta da 58,7 a 80,9 miliardi. Nel terzo trimestre entrambe hanno speso in investimenti più di quanto hanno generato dalla gestione.",
+      "il_senso": "Per anni le big tech hanno restituito montagne di soldi agli azionisti; ora quei soldi vanno nei data center, e il rischio della scommessa sull'AI si sposta su chi possiede le azioni.",
       "fonti": [
         {
-          "nome": "EconCurrents",
-          "url": "https://econcurrents.substack.com/p/23-december-2026-market-close-and"
-        },
-        {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+          "nome": "TIKR via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "OpenAI prepara negozi per il dispositivo di Jony Ive",
-      "riassunto": "Secondo Fortune, alcune offerte di lavoro di OpenAI descrivono spazi di vendita propri e accordi con negozi terzi per mostrare e vendere il dispositivo progettato da Jony Ive, la cui presentazione è slittata al 2027. OpenAI, valutata 1.250 miliardi, prepara anche la quotazione in Borsa, attesa nel 2027.",
-      "il_senso": "OpenAI vuole uscire dallo schermo del telefono e avere un oggetto suo, come fece Apple con l'iPhone: è una scommessa costosa, e i gadget AI finora non hanno sfondato.",
+      "titolo": "Vigilia di Natale in rialzo a Wall Street, ma il mercato teme la Fed",
+      "riassunto": "Nella seduta corta del 24 dicembre l'S&P 500 ha chiuso a 7.430,93 (+0,71%), il Dow a 50.539 (+0,86%) e il Nasdaq a 25.187 (+0,63%), spinti dalla proroga della tregua commerciale con la Cina. Il decennale resta al 5,03%. Secondo Vista Partners, dopo l'inflazione PCE più alta del previsto gli operatori stimano all'85% la probabilità di un rialzo dei tassi della Fed a gennaio. Borse chiuse oggi, riapertura lunedì 28.",
+      "il_senso": "Le Borse fanno festa, ma un aumento dei tassi a gennaio renderebbe più cari i prestiti per famiglie e imprese, e pesa soprattutto sui titoli tech.",
       "fonti": [
         {
-          "nome": "Fortune",
-          "url": "https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device"
+          "nome": "Vista Partners",
+          "url": "https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "'Hostile, but hooked': What's behind the US-China trade truce extension?",
-      "testata": "Al Jazeera, Urooba Jamal, 24 settembre 2026",
-      "url": "https://www.aljazeera.com/economy/2026/9/24/hostile-but-hooked-whats-behind-the-us-china-trade-truce-extension",
-      "perche_e_importante": "Scritto alla precedente proroga, spiega bene la logica di questa tregua a rate: ogni estensione rimanda i problemi senza risolverli. Gli analisti intervistati la definiscono 'teatro transazionale' o un 'utile passo intermedio', e notano che la Cina detiene circa il 60% dei giacimenti noti di terre rare e ne lavora circa il 90%. La formula del titolo riassume tutto: Washington è ostile, ma dipendente.",
-      "la_mia_lettura": "La proroga di ieri conferma lo schema: nessuno dei due vuole lo scontro totale, ma nessuno cede sul punto chiave, la tecnologia. È una pace armata, e i chip ne sono il confine."
+      "titolo": "Hyperscalers Tap External Financing as AI Capex Outruns Cash Flow",
+      "testata": "FactSet Insight, Guniz Kama e Bina Rajput, 23 luglio 2026",
+      "url": "https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow",
+      "perche_e_importante": "Spiega con i numeri il cambio di modello delle big tech: Alphabet, Amazon, Meta, Microsoft e Oracle non riescono più a finanziare l'AI solo con i propri profitti. Gli investimenti attesi superano i 690 miliardi nel 2026, il debito copre ormai un terzo della spesa e gli impegni di affitto fuori bilancio arrivano a circa 820 miliardi. È la chiave per leggere la notizia sulla fine dei riacquisti di azioni.",
+      "la_mia_lettura": "Le aziende più ricche della storia si comportano come startup che bruciano cassa. Se l'AI rende, sarà ricordata come una scelta lungimirante; se no, il conto lo pagheranno anche fondi pensione e risparmiatori che le hanno in portafoglio."
     },
     {
-      "titolo": "China no longer buys US exports: Drawing the right lessons for the next Trump-Xi deal",
-      "testata": "PIIE, Chad P. Bown, 3 marzo 2026",
-      "url": "https://www.piie.com/blogs/realtime-economics/2026/china-no-longer-buys-us-exports-drawing-right-lessons-next-trump-xi",
-      "perche_e_importante": "Uno dei maggiori esperti di commercio mostra con i dati che le guerre commerciali non hanno funzionato: nel 2025 le esportazioni americane verso la Cina dei beni coperti dall'accordo del 2020 sono scese del 19%, ai minimi da oltre un decennio, e senza i dazi sarebbero state circa il 60% più alte. Anche l'accordo di 'fase uno' aveva raggiunto solo il 58% degli acquisti promessi. Bown suggerisce di coordinarsi con gli alleati invece di agire da soli.",
-      "la_mia_lettura": "La lezione è utile anche per i chip: le misure unilaterali hanno costi alti e risultati incerti. Non a caso la nuova legge prova a coinvolgere gli alleati, ma rischia di farlo con la forza più che con l'accordo."
+      "titolo": "Meta's smart glasses raise some existential questions",
+      "testata": "The Irish Times, Una Mullally, 24 agosto 2026",
+      "url": "https://www.irishtimes.com/opinion/2026/08/24/metas-smart-glasses-raise-some-existential-questions/",
+      "perche_e_importante": "Una riflessione su cosa cambia quando milioni di persone girano con una telecamera sugli occhi: il peso di accorgersi di essere filmati ricade su chi viene ripreso, e cinema, teatri e tribunali iniziano a pensare a divieti. Ricorda anche che lavoratori di un fornitore keniano avrebbero visto filmati privati. Riconosce però l'utilità per le persone cieche o ipovedenti.",
+      "la_mia_lettura": "La sentenza olandese dà forma giuridica a questo disagio. Credo che la questione non sia vietare la tecnologia, ma decidere chi deve chiedere il permesso: chi registra o chi viene registrato."
     }
   ],
-  "da_tenere_d_occhio": "Oggi, giovedì 24: Borse USA chiuse alle 19 italiane; domani chiuse per Natale. Entro inizio gennaio la decisione di Trump su firma o veto della legge sui chip; il 3 gennaio si insedia il nuovo Congresso. Il 30 dicembre i verbali della Fed; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato). Buon Natale!"
+  "da_tenere_d_occhio": "Oggi Borse chiuse per Natale; riapertura lunedì 28. La firma ufficiale della legge sui chip da parte di Trump e l'eventuale risposta cinese sulle terre rare. Il 30 dicembre i verbali della Fed; il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC; dal 18 gennaio le penali per Meta nei Paesi Bassi. Buon Natale!"
 }
