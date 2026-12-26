@@ -47,7 +47,7 @@
     {
       "posizione": 4,
       "titolo": "Natale in calo per le Borse asiatiche, scendono i titoli dei chip",
-      "riassunto": "Venerdì, con gran parte dei mercati chiusi, la Borsa di Tokyo ha perso lo 0,6% (Nikkei a 60.245) e Shanghai lo 0,8%, secondo l'Associated Press. Alcune testate collegano il calo dei titoli dei chip alla legge americana sull'export. Wall Street aveva chiuso giovedì la seconda settimana consecutiva in rialzo; il dollaro vale quasi 162 yen e il rendimento del decennale americano resta al 5,03%. I mercati americani ed europei riaprono lunedì 28.",
+      "riassunto": "Venerdì, con gran parte dei mercati chiusi, la Borsa di Tokyo ha perso lo 0,6% (Nikkei a 60.245) e Shanghai lo 0,8%, secondo l'Associated Press. Alcune testate collegano il calo dei titoli dei chip alla legge americana sull'export. Wall Street aveva chiuso giovedì la seconda settimana consecutiva in rialzo; il dollaro vale quasi 162 yen e il rendimento del decennale americano resta al 5,03%. Wall Street riapre lunedì 28.",
       "il_senso": "Tra Asia e Stati Uniti i chip sono diventati il termometro della tensione geopolitica: ogni mossa di Washington o Pechino si vede subito nei listini.",
       "fonti": [
         {
@@ -59,7 +59,7 @@
     {
       "posizione": 5,
       "titolo": "Tesla consegna il primo Cybercab a un cliente privato",
-      "riassunto": "Secondo Vista Partners, Tesla ha consegnato a un acquirente privato il primo Cybercab, il robotaxi a due posti senza volante né pedali, al prezzo di 29.990 dollari più un canone di 299 dollari al mese. È il primo passo per portare la guida autonoma totale fuori dalla flotta dell'azienda.",
+      "riassunto": "Secondo Vista Partners, Tesla ha consegnato a un acquirente privato il primo Cybercab, il robotaxi a due posti senza volante né pedali, al prezzo di 29.990 dollari più un canone di 299 dollari al mese.",
       "il_senso": "Per Tesla la Borsa vale soprattutto la promessa dei robotaxi: le prime consegne reali servono a dimostrare che non è solo una visione.",
       "fonti": [
         {
@@ -82,8 +82,8 @@
       "testata": "Council on Foreign Relations, David M. Hart, 22 ottobre 2024",
       "url": "https://www.cfr.org/articles/can-us-tech-giants-deliver-promise-nuclear-power",
       "perche_e_importante": "Scritto all'inizio della corsa delle big tech al nucleare (Microsoft con Three Mile Island, Google con Kairos, Amazon con X-energy), spiega perché i giganti dell'AI cercano energia pulita e costante. Elenca anche gli ostacoli: i piccoli reattori modulari non sono ancora stati costruiti e quindi i loro costi non sono provati, ci saranno opposizioni locali e gli Stati Uniti non hanno un deposito permanente per le scorie.",
-      "la_mia_lettura": "Due anni dopo le promesse si sono moltiplicate, ma le centrali accese restano poche. Credo che il nucleare delle big tech vada letto come un'opzione a lungo termine, non come la soluzione ai bisogni energetici dell'AI di oggi."
+      "la_mia_lettura": "Due anni dopo gli accordi si sono moltiplicati, ma costi e tempi dei nuovi reattori restano da dimostrare. Credo che il nucleare delle big tech vada letto come un'opzione a lungo termine, non come la soluzione ai bisogni energetici dell'AI di oggi."
     }
   ],
-  "da_tenere_d_occhio": "Lunedì 28 riaprono Wall Street e le Borse europee. La firma della legge sui chip da parte di Trump e le eventuali contromisure cinesi. Il 30 dicembre i verbali della Fed; il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
+  "da_tenere_d_occhio": "Lunedì 28 riapre Wall Street. La firma della legge sui chip da parte di Trump e le eventuali contromisure cinesi. Il 30 dicembre i verbali della Fed; il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
 }
