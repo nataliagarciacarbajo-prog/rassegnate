@@ -1,0 +1,89 @@
+{
+  "data": "2026-12-26",
+  "data_estesa": "sabato 26 dicembre 2026",
+  "aggiornato_il": "2026-12-26T06:51:23+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Pechino accusa Washington di usare il commercio come arma",
+      "riassunto": "Dopo l'annuncio di Trump che firmerà la legge sull'export di chip ('non metterò il veto'), l'ambasciata cinese a Washington ha chiesto di fermarla, avvertendo che altrimenti la Cina risponderà con 'contromisure risolute'. Il portavoce del ministero degli Esteri Guo Jiakun ha detto che la legge danneggia gravemente i rapporti bilaterali. Il ministero del Commercio ha pubblicato giovedì il suo rapporto annuale che accusa gli Stati Uniti di abusare dei controlli all'export. La legge mantiene per almeno 18 mesi il divieto di vendere alla Cina i chip Blackwell di Nvidia e simili.",
+      "il_senso": "La tregua commerciale appena prorogata è già sotto pressione: ora tutto dipende da quanto dura sarà la risposta cinese, a partire dalle terre rare.",
+      "fonti": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        },
+        {
+          "nome": "Gizmodo",
+          "url": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Altman chiede un'agenzia federale per controllare l'AI più potente",
+      "riassunto": "Il capo di OpenAI Sam Altman ha proposto su X una nuova agenzia federale americana che si occupi solo dei laboratori più avanzati e dei sistemi 'ragionevolmente capaci di causare danni catastrofici'. Questi dovrebbero rispettare limiti comuni di capacità e presentare un 'safety case' prima di superarli. Secondo Altman, l'agenzia dovrà prima o poi limitare quanto l'AI può essere più intelligente delle persone. TechCrunch ricorda che anche Dario Amodei di Anthropic ha scritto della necessità di coordinare il ritmo dello sviluppo tra laboratori e governi. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "È raro che il capo di un'azienda chieda di essere regolato più duramente: segnala quanto l'AI sia diventata potente, ma anche il rischio che le regole le scrivano i più grandi a proprio favore.",
+      "fonti": [
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Nvidia, la Cina pesa ormai solo l'8% dei ricavi",
+      "riassunto": "Secondo Let's Data Science, che cita i bilanci di Nvidia, Cina e Hong Kong sono scese all'8% dei ricavi nei nove mesi fino al 25 ottobre 2026, dal 19,2% dell'anno fiscale 2025. Nvidia ha sospeso le spedizioni di chip H200 in Cina e le sue previsioni non includono più ricavi cinesi dai data center. La nuova legge americana rende ancora più difficile un ritorno su quel mercato.",
+      "il_senso": "Il mercato cinese per Nvidia era già quasi perso prima della legge: il danno economico diretto della nuova legge è quindi limitato, ma la porta per tornare si chiude ancora di più.",
+      "fonti": [
+        {
+          "nome": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/congress-passes-chip-export-controls-as-nvidias-china-share-e61154c7"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Natale in calo per le Borse asiatiche, scendono i titoli dei chip",
+      "riassunto": "Venerdì, con gran parte dei mercati chiusi, la Borsa di Tokyo ha perso lo 0,6% (Nikkei a 60.245) e Shanghai lo 0,8%, secondo l'Associated Press. Alcune testate collegano il calo dei titoli dei chip alla legge americana sull'export. Wall Street aveva chiuso giovedì la seconda settimana consecutiva in rialzo; il dollaro vale quasi 162 yen e il rendimento del decennale americano resta al 5,03%. I mercati americani ed europei riaprono lunedì 28.",
+      "il_senso": "Tra Asia e Stati Uniti i chip sono diventati il termometro della tensione geopolitica: ogni mossa di Washington o Pechino si vede subito nei listini.",
+      "fonti": [
+        {
+          "nome": "AP via KSAT",
+          "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Tesla consegna il primo Cybercab a un cliente privato",
+      "riassunto": "Secondo Vista Partners, Tesla ha consegnato a un acquirente privato il primo Cybercab, il robotaxi a due posti senza volante né pedali, al prezzo di 29.990 dollari più un canone di 299 dollari al mese. È il primo passo per portare la guida autonoma totale fuori dalla flotta dell'azienda.",
+      "il_senso": "Per Tesla la Borsa vale soprattutto la promessa dei robotaxi: le prime consegne reali servono a dimostrare che non è solo una visione.",
+      "fonti": [
+        {
+          "nome": "Vista Partners",
+          "url": "https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "We Need An FDA For Artificial Intelligence",
+      "testata": "Noema Magazine, Emilia Javorsky, 16 luglio 2024",
+      "url": "https://www.noemamag.com/we-need-an-fda-for-artificial-intelligence",
+      "perche_e_importante": "Proprio mentre Altman chiede un'agenzia federale, questo saggio spiega da dove viene l'idea: la storia della FDA americana, nata dopo scandali come l'Elixir Sulfanilamide del 1937 e rafforzata dopo il talidomide. L'autrice propone test di sicurezza prima del lancio con l'onere della prova sulle aziende, poteri di ispezione e segnalazione dei danni dopo il lancio. Riconosce anche i difetti della FDA, come la cattura da parte dell'industria.",
+      "la_mia_lettura": "L'analogia con i farmaci è utile ma imperfetta: un farmaco si testa su un uso preciso, un modello di AI ne ha infiniti. Il punto centrale resta valido: chi guadagna dal prodotto deve dimostrarne la sicurezza."
+    },
+    {
+      "titolo": "Can U.S. Tech Giants Deliver on the Promise of Nuclear Power?",
+      "testata": "Council on Foreign Relations, David M. Hart, 22 ottobre 2024",
+      "url": "https://www.cfr.org/articles/can-us-tech-giants-deliver-promise-nuclear-power",
+      "perche_e_importante": "Scritto all'inizio della corsa delle big tech al nucleare (Microsoft con Three Mile Island, Google con Kairos, Amazon con X-energy), spiega perché i giganti dell'AI cercano energia pulita e costante. Elenca anche gli ostacoli: i piccoli reattori modulari non sono ancora stati costruiti e quindi i loro costi non sono provati, ci saranno opposizioni locali e gli Stati Uniti non hanno un deposito permanente per le scorie.",
+      "la_mia_lettura": "Due anni dopo le promesse si sono moltiplicate, ma le centrali accese restano poche. Credo che il nucleare delle big tech vada letto come un'opzione a lungo termine, non come la soluzione ai bisogni energetici dell'AI di oggi."
+    }
+  ],
+  "da_tenere_d_occhio": "Lunedì 28 riaprono Wall Street e le Borse europee. La firma della legge sui chip da parte di Trump e le eventuali contromisure cinesi. Il 30 dicembre i verbali della Fed; il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
+}

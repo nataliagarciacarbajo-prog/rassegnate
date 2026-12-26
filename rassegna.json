@@ -1,70 +1,66 @@
 {
-  "data": "2026-12-25",
-  "data_estesa": "venerdì 25 dicembre 2026",
-  "aggiornato_il": "2026-12-25T06:51:04+01:00",
+  "data": "2026-12-26",
+  "data_estesa": "sabato 26 dicembre 2026",
+  "aggiornato_il": "2026-12-26T06:51:23+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Svolta di Trump: firmerà la legge sull'export di chip",
-      "riassunto": "Dopo giorni di dubbi, Trump ha detto a NBC News e ai giornalisti a Mar-a-Lago che firmerà l'Export Controls Modernization Act, approvato all'unanimità dal Congresso: 'Può causare molti problemi, ma la firmerò'. La legge crea due fasce: i chip 'riservati' (come i Blackwell di Nvidia) non potranno essere venduti a società cinesi, quelli 'coperti' (come l'H200) solo con licenza e 15 giorni di preavviso al Congresso. Colpisce anche l'affitto di chip americani via cloud e impone il tracciamento delle spedizioni. Dopo la notizia Nvidia ha perso circa lo 0,7% negli scambi fuori orario.",
-      "il_senso": "È la stretta più ampia sull'export tecnologico dal 2018: da qui in poi la vendita di chip avanzati alla Cina passa dal controllo del Congresso, non solo della Casa Bianca.",
+      "titolo": "Pechino accusa Washington di usare il commercio come arma",
+      "riassunto": "Dopo l'annuncio di Trump che firmerà la legge sull'export di chip ('non metterò il veto'), l'ambasciata cinese a Washington ha chiesto di fermarla, avvertendo che altrimenti la Cina risponderà con 'contromisure risolute'. Il portavoce del ministero degli Esteri Guo Jiakun ha detto che la legge danneggia gravemente i rapporti bilaterali. Il ministero del Commercio ha pubblicato giovedì il suo rapporto annuale che accusa gli Stati Uniti di abusare dei controlli all'export. La legge mantiene per almeno 18 mesi il divieto di vendere alla Cina i chip Blackwell di Nvidia e simili.",
+      "il_senso": "La tregua commerciale appena prorogata è già sotto pressione: ora tutto dipende da quanto dura sarà la risposta cinese, a partire dalle terre rare.",
       "fonti": [
         {
-          "nome": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
         },
         {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+          "nome": "Gizmodo",
+          "url": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Pechino prepara la risposta: possibile stop totale alle terre rare",
-      "riassunto": "Secondo Reuters, che cita due fonti, la Cina valuta nuove restrizioni ampie sull'export di terre rare, forse un divieto totale, ed estendere i controlli ai macchinari per chip stranieri che contengono terre rare cinesi. Le misure scatterebbero solo se la legge americana diventa effettiva; Reuters non ha potuto confermare una decisione. Secondo l'IEA la Cina produceva nel 2024 il 94% dei magneti permanenti ad alte prestazioni. ASML dice di prepararsi a queste restrizioni dall'inizio del 2024.",
-      "il_senso": "Se Trump firma, la palla passa a Pechino: se usa l'arma delle terre rare, i costi ricadono su auto, elettronica e difesa di tutto il mondo, Europa compresa.",
+      "titolo": "Altman chiede un'agenzia federale per controllare l'AI più potente",
+      "riassunto": "Il capo di OpenAI Sam Altman ha proposto su X una nuova agenzia federale americana che si occupi solo dei laboratori più avanzati e dei sistemi 'ragionevolmente capaci di causare danni catastrofici'. Questi dovrebbero rispettare limiti comuni di capacità e presentare un 'safety case' prima di superarli. Secondo Altman, l'agenzia dovrà prima o poi limitare quanto l'AI può essere più intelligente delle persone. TechCrunch ricorda che anche Dario Amodei di Anthropic ha scritto della necessità di coordinare il ritmo dello sviluppo tra laboratori e governi. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "È raro che il capo di un'azienda chieda di essere regolato più duramente: segnala quanto l'AI sia diventata potente, ma anche il rischio che le regole le scrivano i più grandi a proprio favore.",
       "fonti": [
         {
-          "nome": "Reuters via Taipei Times",
-          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
-        },
-        {
-          "nome": "Investing.com via Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/articles/china-weighs-rare-earth-export-092512309.html"
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Tribunale olandese blocca la vendita degli occhiali smart di Meta",
-      "riassunto": "Il 24 dicembre il tribunale di Amsterdam ha ordinato in via provvisoria a Meta di smettere subito di vendere nei Paesi Bassi i suoi occhiali con telecamera, su ricorso di tre organizzazioni tra cui l'associazione dei consumatori. Dal 18 gennaio scattano penali di 100.000 euro al giorno, fino a 10 milioni. Meta non potrà usare le registrazioni dei residenti olandesi per addestrare l'AI; chi possiede già gli occhiali può continuare a usarli. Il giudice ha respinto la tesi che l'abuso sia solo responsabilità di chi li indossa. Meta farà ricorso.",
-      "il_senso": "È uno dei primi stop in Europa a un prodotto AI 'da indossare': la privacy di chi viene filmato senza saperlo diventa un problema legale, non solo etico.",
+      "titolo": "Nvidia, la Cina pesa ormai solo l'8% dei ricavi",
+      "riassunto": "Secondo Let's Data Science, che cita i bilanci di Nvidia, Cina e Hong Kong sono scese all'8% dei ricavi nei nove mesi fino al 25 ottobre 2026, dal 19,2% dell'anno fiscale 2025. Nvidia ha sospeso le spedizioni di chip H200 in Cina e le sue previsioni non includono più ricavi cinesi dai data center. La nuova legge americana rende ancora più difficile un ritorno su quel mercato.",
+      "il_senso": "Il mercato cinese per Nvidia era già quasi perso prima della legge: il danno economico diretto della nuova legge è quindi limitato, ma la porta per tornare si chiude ancora di più.",
       "fonti": [
         {
-          "nome": "Gadget Review via Yahoo News",
-          "url": "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-pull-155929967.html"
+          "nome": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/congress-passes-chip-export-controls-as-nvidias-china-share-e61154c7"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Alphabet e Meta hanno smesso di ricomprare azioni per finanziare l'AI",
-      "riassunto": "Secondo un'analisi di TIKR pubblicata su Yahoo Finance, nei primi nove mesi del 2026 Alphabet e Meta non hanno fatto riacquisti di azioni proprie, contro circa 66 miliardi di dollari complessivi un anno prima. Il debito a lungo termine di Alphabet è salito da 46,5 a 125,1 miliardi e quello di Meta da 58,7 a 80,9 miliardi. Nel terzo trimestre entrambe hanno speso in investimenti più di quanto hanno generato dalla gestione.",
-      "il_senso": "Per anni le big tech hanno restituito montagne di soldi agli azionisti; ora quei soldi vanno nei data center, e il rischio della scommessa sull'AI si sposta su chi possiede le azioni.",
+      "titolo": "Natale in calo per le Borse asiatiche, scendono i titoli dei chip",
+      "riassunto": "Venerdì, con gran parte dei mercati chiusi, la Borsa di Tokyo ha perso lo 0,6% (Nikkei a 60.245) e Shanghai lo 0,8%, secondo l'Associated Press. Alcune testate collegano il calo dei titoli dei chip alla legge americana sull'export. Wall Street aveva chiuso giovedì la seconda settimana consecutiva in rialzo; il dollaro vale quasi 162 yen e il rendimento del decennale americano resta al 5,03%. I mercati americani ed europei riaprono lunedì 28.",
+      "il_senso": "Tra Asia e Stati Uniti i chip sono diventati il termometro della tensione geopolitica: ogni mossa di Washington o Pechino si vede subito nei listini.",
       "fonti": [
         {
-          "nome": "TIKR via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html"
+          "nome": "AP via KSAT",
+          "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Vigilia di Natale in rialzo a Wall Street, ma il mercato teme la Fed",
-      "riassunto": "Nella seduta corta del 24 dicembre l'S&P 500 ha chiuso a 7.430,93 (+0,71%), il Dow a 50.539 (+0,86%) e il Nasdaq a 25.187 (+0,63%); secondo Vista Partners la spinta principale è venuta dalla proroga della tregua commerciale con la Cina. Il decennale resta al 5,03%. Sempre secondo Vista, dopo l'inflazione PCE più alta del previsto gli operatori stimano all'85% la probabilità di un rialzo dei tassi della Fed a gennaio. Borse chiuse oggi, riapertura lunedì 28.",
-      "il_senso": "Le Borse fanno festa, ma un aumento dei tassi a gennaio renderebbe più cari i prestiti per famiglie e imprese, e pesa soprattutto sui titoli tech.",
+      "titolo": "Tesla consegna il primo Cybercab a un cliente privato",
+      "riassunto": "Secondo Vista Partners, Tesla ha consegnato a un acquirente privato il primo Cybercab, il robotaxi a due posti senza volante né pedali, al prezzo di 29.990 dollari più un canone di 299 dollari al mese. È il primo passo per portare la guida autonoma totale fuori dalla flotta dell'azienda.",
+      "il_senso": "Per Tesla la Borsa vale soprattutto la promessa dei robotaxi: le prime consegne reali servono a dimostrare che non è solo una visione.",
       "fonti": [
         {
           "nome": "Vista Partners",
@@ -75,19 +71,19 @@
   ],
   "approfondimenti": [
     {
-      "titolo": "Hyperscalers Tap External Financing as AI Capex Outruns Cash Flow",
-      "testata": "FactSet Insight, Guniz Kama e Bina Rajput, 23 luglio 2026",
-      "url": "https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow",
-      "perche_e_importante": "Spiega con i numeri il cambio di modello delle big tech: Alphabet, Amazon, Meta, Microsoft e Oracle non riescono più a finanziare l'AI solo con i propri profitti. Gli investimenti attesi superano i 690 miliardi nel 2026, il debito copre ormai un terzo della spesa e gli impegni di affitto fuori bilancio arrivano a circa 820 miliardi. È la chiave per leggere la notizia sulla fine dei riacquisti di azioni.",
-      "la_mia_lettura": "Le aziende più ricche della storia si comportano come startup che bruciano cassa. Se l'AI rende, sarà ricordata come una scelta lungimirante; se no, il conto lo pagheranno anche fondi pensione e risparmiatori che le hanno in portafoglio."
+      "titolo": "We Need An FDA For Artificial Intelligence",
+      "testata": "Noema Magazine, Emilia Javorsky, 16 luglio 2024",
+      "url": "https://www.noemamag.com/we-need-an-fda-for-artificial-intelligence",
+      "perche_e_importante": "Proprio mentre Altman chiede un'agenzia federale, questo saggio spiega da dove viene l'idea: la storia della FDA americana, nata dopo scandali come l'Elixir Sulfanilamide del 1937 e rafforzata dopo il talidomide. L'autrice propone test di sicurezza prima del lancio con l'onere della prova sulle aziende, poteri di ispezione e segnalazione dei danni dopo il lancio. Riconosce anche i difetti della FDA, come la cattura da parte dell'industria.",
+      "la_mia_lettura": "L'analogia con i farmaci è utile ma imperfetta: un farmaco si testa su un uso preciso, un modello di AI ne ha infiniti. Il punto centrale resta valido: chi guadagna dal prodotto deve dimostrarne la sicurezza."
     },
     {
-      "titolo": "Meta's smart glasses raise some existential questions",
-      "testata": "The Irish Times, Una Mullally, 24 agosto 2026",
-      "url": "https://www.irishtimes.com/opinion/2026/08/24/metas-smart-glasses-raise-some-existential-questions/",
-      "perche_e_importante": "Una riflessione su cosa cambia quando milioni di persone girano con una telecamera sugli occhi: il peso di accorgersi di essere filmati ricade su chi viene ripreso, e cinema, teatri e tribunali iniziano a pensare a divieti. Ricorda anche che lavoratori di un fornitore keniano avrebbero visto filmati privati. Riconosce però l'utilità per le persone cieche o ipovedenti.",
-      "la_mia_lettura": "La sentenza olandese dà forma giuridica a questo disagio. Credo che la questione non sia vietare la tecnologia, ma decidere chi deve chiedere il permesso: chi registra o chi viene registrato."
+      "titolo": "Can U.S. Tech Giants Deliver on the Promise of Nuclear Power?",
+      "testata": "Council on Foreign Relations, David M. Hart, 22 ottobre 2024",
+      "url": "https://www.cfr.org/articles/can-us-tech-giants-deliver-promise-nuclear-power",
+      "perche_e_importante": "Scritto all'inizio della corsa delle big tech al nucleare (Microsoft con Three Mile Island, Google con Kairos, Amazon con X-energy), spiega perché i giganti dell'AI cercano energia pulita e costante. Elenca anche gli ostacoli: i piccoli reattori modulari non sono ancora stati costruiti e quindi i loro costi non sono provati, ci saranno opposizioni locali e gli Stati Uniti non hanno un deposito permanente per le scorie.",
+      "la_mia_lettura": "Due anni dopo le promesse si sono moltiplicate, ma le centrali accese restano poche. Credo che il nucleare delle big tech vada letto come un'opzione a lungo termine, non come la soluzione ai bisogni energetici dell'AI di oggi."
     }
   ],
-  "da_tenere_d_occhio": "Oggi Borse chiuse per Natale; riapertura lunedì 28. La firma ufficiale della legge sui chip da parte di Trump e l'eventuale risposta cinese sulle terre rare. Il 30 dicembre i verbali della Fed; il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC; dal 18 gennaio le penali per Meta nei Paesi Bassi. Buon Natale!"
+  "da_tenere_d_occhio": "Lunedì 28 riaprono Wall Street e le Borse europee. La firma della legge sui chip da parte di Trump e le eventuali contromisure cinesi. Il 30 dicembre i verbali della Fed; il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
 }
