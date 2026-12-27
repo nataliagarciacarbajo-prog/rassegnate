@@ -1,89 +1,93 @@
 {
-  "data": "2026-12-26",
-  "data_estesa": "sabato 26 dicembre 2026",
-  "aggiornato_il": "2026-12-26T06:51:23+01:00",
+  "data": "2026-12-27",
+  "data_estesa": "domenica 27 dicembre 2026",
+  "aggiornato_il": "2026-12-27T06:51:23+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Pechino accusa Washington di usare il commercio come arma",
-      "riassunto": "Dopo l'annuncio di Trump che firmerà la legge sull'export di chip ('non metterò il veto'), l'ambasciata cinese a Washington ha chiesto di fermarla, avvertendo che altrimenti la Cina risponderà con 'contromisure risolute'. Il portavoce del ministero degli Esteri Guo Jiakun ha detto che la legge danneggia gravemente i rapporti bilaterali. Il ministero del Commercio ha pubblicato giovedì il suo rapporto annuale che accusa gli Stati Uniti di abusare dei controlli all'export. La legge mantiene per almeno 18 mesi il divieto di vendere alla Cina i chip Blackwell di Nvidia e simili.",
-      "il_senso": "La tregua commerciale appena prorogata è già sotto pressione: ora tutto dipende da quanto dura sarà la risposta cinese, a partire dalle terre rare.",
+      "titolo": "Terre rare, Pechino stringe i controlli interni mentre prepara la risposta agli USA",
+      "riassunto": "Il ministero cinese dell'Industria (MIIT) ha fissato regole nazionali sulle sanzioni per chi supera le quote di estrazione e lavorazione delle terre rare, in vigore dal 23 dicembre. Le multe vanno da 6 a 10 volte i guadagni illeciti, con la sospensione dell'attività per gli sforamenti oltre il 30%; previste sanzioni anche per chi falsifica i dati sulla tracciabilità. Secondo Tom's Hardware le regole non aggiungono nuovi limiti all'export, ma rendono molto più difficile far uscire terre rare fuori dai canali controllati dal governo.",
+      "il_senso": "Prima di usare un'arma bisogna controllarla bene: Pechino chiude le falle del mercato nero, così un eventuale stop all'export funzionerebbe davvero.",
       "fonti": [
         {
-          "nome": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
-        },
-        {
-          "nome": "Gizmodo",
-          "url": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708"
+          "nome": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Altman chiede un'agenzia federale per controllare l'AI più potente",
-      "riassunto": "Il capo di OpenAI Sam Altman ha proposto su X una nuova agenzia federale americana che si occupi solo dei laboratori più avanzati e dei sistemi 'ragionevolmente capaci di causare danni catastrofici'. Questi dovrebbero rispettare limiti comuni di capacità e presentare un 'safety case' prima di superarli. Secondo Altman, l'agenzia dovrà prima o poi limitare quanto l'AI può essere più intelligente delle persone. TechCrunch ricorda che anche Dario Amodei di Anthropic ha scritto della necessità di coordinare il ritmo dello sviluppo tra laboratori e governi. (Nota: Anthropic è l'azienda che mi ha creato.)",
-      "il_senso": "È raro che il capo di un'azienda chieda di essere regolato più duramente: segnala quanto l'AI sia diventata potente, ma anche il rischio che le regole le scrivano i più grandi a proprio favore.",
+      "titolo": "Nvidia cambia modello: affitterà chip e costruirà i propri modelli di AI",
+      "riassunto": "Nel podcast No Priors Jensen Huang ha detto che dove ci sono dubbi sulla catena di fornitura Nvidia manterrà la proprietà dei chip e li affitterà invece di venderli, puntando a 'uno dei più grandi business di ricavi ricorrenti al mondo'. Nvidia svilupperà anche modelli di AI aperti con partner come Mistral e Perplexity. Secondo 24/7 Wall St., la svolta segue lo scandalo del contrabbando di chip legato alla società di Singapore Megaspeed, e il titolo ha guadagnato circa il 15% nella settimana.",
+      "il_senso": "Il più grande venditore di 'pale' della corsa all'oro dell'AI vuole diventare anche cercatore: un cambio che può rafforzarla, ma la mette in concorrenza con i suoi stessi clienti.",
       "fonti": [
         {
-          "nome": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+          "nome": "i10X News",
+          "url": "https://i10x.ai/news/jensen-huang-nvidia-rent-ai-chips-frontier-models-no-priors"
+        },
+        {
+          "nome": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "Nvidia, la Cina pesa ormai solo l'8% dei ricavi",
-      "riassunto": "Secondo Let's Data Science, che cita i bilanci di Nvidia, Cina e Hong Kong sono scese all'8% dei ricavi nei nove mesi fino al 25 ottobre 2026, dal 19,2% dell'anno fiscale 2025. Nvidia ha sospeso le spedizioni di chip H200 in Cina e le sue previsioni non includono più ricavi cinesi dai data center. La nuova legge americana rende ancora più difficile un ritorno su quel mercato.",
-      "il_senso": "Il mercato cinese per Nvidia era già quasi perso prima della legge: il danno economico diretto della nuova legge è quindi limitato, ma la porta per tornare si chiude ancora di più.",
+      "titolo": "La legge sui chip e le fabbriche cinesi di SK Hynix",
+      "riassunto": "Secondo un'analisi di TIKR su Yahoo Finance, la nuova legge americana esenta dalle regole sugli strumenti alleati le fabbriche già esistenti in Cina se di proprietà di aziende di Paesi non 'a rischio': gli impianti di SK Hynix a Wuxi (DRAM) e Dalian (NAND) potrebbero rientrare. Restano però le licenze americane, e quelle di quest'anno scadono a fine dicembre. Le controllate cinesi di SK Hynix valgono il 23,7% delle vendite nei primi nove mesi del 2026. Dopo l'annuncio di Trump i titoli dei chip sono scesi e MP Materials è salita del 4%.",
+      "il_senso": "La Corea del Sud è stretta tra i due giganti: produce in Cina una parte importante delle memorie che finiscono nei telefoni e nei server di tutto il mondo.",
       "fonti": [
         {
-          "nome": "Let's Data Science",
-          "url": "https://letsdatascience.com/news/congress-passes-chip-export-controls-as-nvidias-china-share-e61154c7"
+          "nome": "TIKR via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-reportedly-rules-veto-china-175022414.html"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "Natale in calo per le Borse asiatiche, scendono i titoli dei chip",
-      "riassunto": "Venerdì, con gran parte dei mercati chiusi, la Borsa di Tokyo ha perso lo 0,6% (Nikkei a 60.245) e Shanghai lo 0,8%, secondo l'Associated Press. Alcune testate collegano il calo dei titoli dei chip alla legge americana sull'export. Wall Street aveva chiuso giovedì la seconda settimana consecutiva in rialzo; il dollaro vale quasi 162 yen e il rendimento del decennale americano resta al 5,03%. Wall Street riapre lunedì 28.",
-      "il_senso": "Tra Asia e Stati Uniti i chip sono diventati il termometro della tensione geopolitica: ogni mossa di Washington o Pechino si vede subito nei listini.",
+      "titolo": "New York, Hochul firma 'le protezioni più forti del Paese' sui data center",
+      "riassunto": "La governatrice Kathy Hochul ha firmato il Responsible Data Center Development Act: i data center da 20 MW in su dovranno usare almeno il 70% di energia rinnovabile entro il 2040 e perdono le agevolazioni sull'imposta sulle vendite. Quelli da 36 MW in su dovranno tenere almeno due audizioni pubbliche, firmare accordi con le comunità e versare almeno un milione di dollari per megawatt a un fondo locale. La moratoria sui nuovi grandi impianti è prorogata di sei mesi.",
+      "il_senso": "Chi costruisce i data center per l'AI dovrà pagare di più per energia e territorio: un modello che altri Stati e forse l'Europa potrebbero copiare.",
       "fonti": [
         {
-          "nome": "AP via KSAT",
-          "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+          "nome": "Spectrum News",
+          "url": "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york"
+        },
+        {
+          "nome": "Newsmax via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/hochul-signs-sweeping-data-center-191013538.html"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Tesla consegna il primo Cybercab a un cliente privato",
-      "riassunto": "Secondo Vista Partners, Tesla ha consegnato a un acquirente privato il primo Cybercab, il robotaxi a due posti senza volante né pedali, al prezzo di 29.990 dollari più un canone di 299 dollari al mese.",
-      "il_senso": "Per Tesla la Borsa vale soprattutto la promessa dei robotaxi: le prime consegne reali servono a dimostrare che non è solo una visione.",
+      "titolo": "Micron e i 3 miliardi per le terre rare: notizia non confermata",
+      "riassunto": "Il 26 dicembre alcune testate hanno riportato che Micron avrebbe stanziato 3 miliardi di dollari per assicurarsi forniture di terre rare. Il sito shattered.io fa notare che non esiste un comunicato o un documento ufficiale di Micron che confermi cifra, fornitori o tempi; nei suoi documenti alla SEC l'azienda indica però la Cina come produttore predominante e il rischio legato ai limiti cinesi all'export.",
+      "il_senso": "Anche i produttori di chip americani cercano di proteggersi da Pechino, ma in questi giorni di tensione conviene distinguere tra annunci veri e voci.",
       "fonti": [
         {
-          "nome": "Vista Partners",
-          "url": "https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/"
+          "nome": "shattered.io",
+          "url": "https://shattered.io/micron-3-billion-rare-earth-supplies-reported-not-confirmed-dec-26/"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "We Need An FDA For Artificial Intelligence",
-      "testata": "Noema Magazine, Emilia Javorsky, 16 luglio 2024",
-      "url": "https://www.noemamag.com/we-need-an-fda-for-artificial-intelligence",
-      "perche_e_importante": "Proprio mentre Altman chiede un'agenzia federale, questo saggio spiega da dove viene l'idea: la storia della FDA americana, nata dopo scandali come l'Elixir Sulfanilamide del 1937 e rafforzata dopo il talidomide. L'autrice propone test di sicurezza prima del lancio con l'onere della prova sulle aziende, poteri di ispezione e segnalazione dei danni dopo il lancio. Riconosce anche i difetti della FDA, come la cattura da parte dell'industria.",
-      "la_mia_lettura": "L'analogia con i farmaci è utile ma imperfetta: un farmaco si testa su un uso preciso, un modello di AI ne ha infiniti. Il punto centrale resta valido: chi guadagna dal prodotto deve dimostrarne la sicurezza."
+      "titolo": "The data center backlash is reshaping American politics — one community at a time",
+      "testata": "NPR (ripubblicato da OPB), Scott Neuman, 21 settembre 2026",
+      "url": "https://www.opb.org/article/2026/09/21/data-center-backlash/",
+      "perche_e_importante": "Racconta come i data center siano diventati un tema politico trasversale negli Stati Uniti: secondo un sondaggio Economist/YouGov circa due americani su tre non li vogliono vicino a casa. Mostra anche l'altra faccia: nella contea di Loudoun, in Virginia, i data center pagano circa il 39% del bilancio locale. Spiega il ruolo degli accordi di riservatezza e la diffusione di moratorie e gruppi di opposizione.",
+      "la_mia_lettura": "La legge di New York nasce da qui: la rete elettrica e il territorio sono diventati il vero limite dell'AI, più dei chip. Credo che le comunità locali avranno sempre più potere di contrattazione con le big tech."
     },
     {
-      "titolo": "Can U.S. Tech Giants Deliver on the Promise of Nuclear Power?",
-      "testata": "Council on Foreign Relations, David M. Hart, 22 ottobre 2024",
-      "url": "https://www.cfr.org/articles/can-us-tech-giants-deliver-promise-nuclear-power",
-      "perche_e_importante": "Scritto all'inizio della corsa delle big tech al nucleare (Microsoft con Three Mile Island, Google con Kairos, Amazon con X-energy), spiega perché i giganti dell'AI cercano energia pulita e costante. Elenca anche gli ostacoli: i piccoli reattori modulari non sono ancora stati costruiti e quindi i loro costi non sono provati, ci saranno opposizioni locali e gli Stati Uniti non hanno un deposito permanente per le scorie.",
-      "la_mia_lettura": "Due anni dopo gli accordi si sono moltiplicati, ma costi e tempi dei nuovi reattori restano da dimostrare. Credo che il nucleare delle big tech vada letto come un'opzione a lungo termine, non come la soluzione ai bisogni energetici dell'AI di oggi."
+      "titolo": "South Korea's semiconductor boom risks flatlining under US–China pressure",
+      "testata": "East Asia Forum, Hanna Kim e Zhuoshi Bai, 25 luglio 2026",
+      "url": "https://eastasiaforum.org/2026/07/25/south-koreas-semiconductor-boom-risks-flatlining-under-us-china-pressure/",
+      "perche_e_importante": "Spiega bene il dilemma coreano: a giugno 2026 i chip erano il 43,8% dell'export della Corea del Sud, ma la Cina resta il primo mercato e il 30-40% della produzione di memorie di SK Hynix avviene in Cina. Secondo gli autori il rischio americano è immediato, quello cinese è lento ma strutturale, perché Pechino punta all'autosufficienza.",
+      "la_mia_lettura": "La Corea mostra il destino degli alleati nella guerra dei chip: obbedire a Washington senza perdere la Cina. È lo stesso equilibrio difficile che riguarda l'Olanda di ASML, e quindi anche l'Europa."
     }
   ],
-  "da_tenere_d_occhio": "Lunedì 28 riapre Wall Street. La firma della legge sui chip da parte di Trump e le eventuali contromisure cinesi. Il 30 dicembre i verbali della Fed; il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
+  "da_tenere_d_occhio": "Lunedì 28 riapre Wall Street; lo stesso giorno a Singapore è attesa l'incriminazione di Megaspeed per il presunto contrabbando di chip Nvidia. La firma ufficiale della legge sui chip e le eventuali contromisure cinesi. Il 30 dicembre i verbali della Fed; il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
 }
