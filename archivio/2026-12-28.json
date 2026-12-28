@@ -1,0 +1,93 @@
+{
+  "data": "2026-12-28",
+  "data_estesa": "lunedì 28 dicembre 2026",
+  "aggiornato_il": "2026-12-28T06:50:36+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Nuova giravolta di Trump: la legge sui chip passa, ma senza la sua firma",
+      "riassunto": "Dopo aver detto il 24 dicembre che l'avrebbe firmata, Trump ha annunciato che lascerà diventare legge l'Export Controls Modernization Act senza firmarlo, definendolo 'sbagliato'. Secondo The Storm Media, su Truth Social ha sostenuto che la legge ha fatto saltare un impegno cinese ad acquistare prodotti agricoli americani, cosa che Pechino non ha confermato. La legge vieta la vendita alla Cina dei chip Blackwell di Nvidia e impone il tracciamento dei chip esportati. La Cina promette 'contromisure risolute', ma non ha ancora annunciato misure concrete.",
+      "il_senso": "La legge arriva comunque, ma il presidente prende le distanze, un segnale che preferirebbe trattare con Pechino; intanto il Congresso diventa il vero regista della politica tecnologica verso la Cina.",
+      "fonti": [
+        {
+          "nome": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40455592/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow"
+        },
+        {
+          "nome": "The Storm Media",
+          "url": "https://world.storm.mg/articles/1194894"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Borse asiatiche in calo, scende Seul: i chip risentono della nuova legge",
+      "riassunto": "Nell'ultima settimana dell'anno le Borse asiatiche aprono in rosso: secondo l'Associated Press il Kospi coreano perde l'1,6%, Hong Kong l'1%, Tokyo lo 0,4% e Taiwan lo 0,4%, con i titoli legati all'AI in calo per l'arrivo della legge sui chip. I future su S&P 500 e Nasdaq sono in ribasso. Il dollaro resta vicino ai massimi da 21 mesi, a circa 162 yen, e secondo Reuters è avviato a chiudere il 2026 con un guadagno dell'8%.",
+      "il_senso": "Corea e Taiwan, che vivono di chip, sono le prime a sentire il colpo: ogni stretta tra USA e Cina si traduce subito in perdite per i loro risparmiatori.",
+      "fonti": [
+        {
+          "nome": "AP via KRMG",
+          "url": "https://krmg.com/2026/12/27/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        },
+        {
+          "nome": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40455592/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Singapore incrimina Megaspeed per i server Nvidia finiti illegalmente all'estero",
+      "riassunto": "La polizia di Singapore ha incriminato Megaspeed International, la società di data center al centro dello scandalo sul contrabbando di chip americani verso la Cina. Le accuse riguardano il trasferimento illegale di 576 server con chip Nvidia, per un valore di circa 161,8 milioni di dollari, in accordo con la società cloud Aperia International. È il primo Paese ad avviare un procedimento penale contro Megaspeed.",
+      "il_senso": "Lo scandalo che ha travolto Nvidia diventa un caso giudiziario: il messaggio agli intermediari asiatici è che aggirare i divieti americani ora ha un prezzo.",
+      "fonti": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "La Fed verso nuovi rialzi dei tassi, mercoledì i verbali",
+      "riassunto": "Secondo Reuters la Federal Reserve ha alzato i tassi nell'ultima riunione e ha indicato altri aumenti nel 2027; gli operatori scommettono su almeno due rialzi il prossimo anno. Mercoledì 30 dicembre usciranno i verbali della riunione. Il rendimento del decennale americano resta sopra il 5%, un livello che pesa sulle valutazioni dei titoli tecnologici.",
+      "il_senso": "Tassi più alti rendono più caro indebitarsi, anche per le big tech che stanno prendendo a prestito centinaia di miliardi per i data center dell'AI.",
+      "fonti": [
+        {
+          "nome": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40455592/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Il 2026 di Nvidia: ricavi record, titolo in calo",
+      "riassunto": "Euronews ripercorre l'anno di Nvidia: ricavi trimestrali di 115,8 miliardi di dollari (+103%), ma secondo Reuters il titolo perde circa il 25% da inizio anno. A pesare le dimissioni e il reintegro di Jensen Huang a novembre, lo scandalo del contrabbando e la stretta sull'export. Intanto Microsoft, Meta e OpenAI sviluppano chip propri e Oracle offrirà dal 2027 anche i chip di Google.",
+      "il_senso": "Nvidia guadagna come mai prima, ma il mercato teme che il suo quasi monopolio non duri: i suoi clienti più grandi stanno diventando concorrenti.",
+      "fonti": [
+        {
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/12/27/nvidia-in-2026-ai-chip-breakthroughs-growing-competition-and-what-lies-ahead-in-2027"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Covert Compute: How Advanced AI Chips Reach China",
+      "testata": "C4ADS, Mishel Kondi, 9 settembre 2026",
+      "url": "https://c4ads.org/reports/covert-compute/",
+      "perche_e_importante": "Un'inchiesta basata su documenti pubblici cinesi e dati commerciali del Sud-Est asiatico che mostra tre vie con cui i chip Nvidia vietati arrivano in Cina: acquisti di università e centri di ricerca tramite società di comodo, spedizioni triangolate via Vietnam, India e Malesia, e strutture societarie opache. Su Megaspeed, il rapporto stima importazioni di hardware Nvidia per 4,6 miliardi di dollari tra il 2022 e il 2025.",
+      "la_mia_lettura": "L'incriminazione di oggi a Singapore conferma quanto descritto qui: i divieti valgono quanto la capacità di farli rispettare. Credo che la vera partita non si giochi sulle leggi, ma sui controlli dopo la vendita."
+    },
+    {
+      "titolo": "The AI Chip Race Is Heating Up. Will Anyone Catch Nvidia?",
+      "testata": "Built In, Matthew Urwin, 22 luglio 2026",
+      "url": "https://builtin.com/articles/companies-building-ai-chips",
+      "perche_e_importante": "Una guida chiara su chi sta costruendo chip per l'AI in alternativa a Nvidia: i TPU di Google, Trainium di Amazon, Maia di Microsoft, MTIA di Meta e il primo chip di OpenAI con Broadcom. Spiega perché lo fanno: pochi produttori (TSMC domina), carenza di memorie, prezzi alti e restrizioni all'export. Aiuta a capire i timori del mercato sul futuro di Nvidia.",
+      "la_mia_lettura": "I chip su misura non sostituiranno presto Nvidia, ma le tolgono potere di prezzo. Credo che il mercato stia passando dall'era del fornitore unico a quella dei grandi clienti che si fanno i chip in casa."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi riapre Wall Street dopo Natale. Mercoledì 30 dicembre i verbali della Fed; giovedì 31 ultima seduta dell'anno; venerdì 1 gennaio Borse chiuse. Le eventuali contromisure cinesi alla legge sui chip. Il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
+}

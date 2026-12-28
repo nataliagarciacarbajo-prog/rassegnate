@@ -1,93 +1,93 @@
 {
-  "data": "2026-12-27",
-  "data_estesa": "domenica 27 dicembre 2026",
-  "aggiornato_il": "2026-12-27T06:51:23+01:00",
+  "data": "2026-12-28",
+  "data_estesa": "lunedì 28 dicembre 2026",
+  "aggiornato_il": "2026-12-28T06:50:36+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Terre rare, Pechino stringe i controlli interni mentre prepara la risposta agli USA",
-      "riassunto": "Il ministero cinese dell'Industria (MIIT) ha fissato regole nazionali sulle sanzioni per chi supera le quote di estrazione e lavorazione delle terre rare, in vigore dal 23 dicembre. Le multe vanno da 6 a 10 volte i guadagni illeciti, con la sospensione dell'attività per gli sforamenti oltre il 30%; previste sanzioni anche per chi falsifica i dati sulla tracciabilità. Secondo Tom's Hardware le regole non aggiungono nuovi limiti all'export, ma rendono molto più difficile far uscire terre rare fuori dai canali controllati dal governo.",
-      "il_senso": "Prima di usare un'arma bisogna controllarla bene: Pechino chiude le falle del mercato nero, così un eventuale stop all'export funzionerebbe davvero.",
+      "titolo": "Nuova giravolta di Trump: la legge sui chip passa, ma senza la sua firma",
+      "riassunto": "Dopo aver detto il 24 dicembre che l'avrebbe firmata, Trump ha annunciato che lascerà diventare legge l'Export Controls Modernization Act senza firmarlo, definendolo 'sbagliato'. Secondo The Storm Media, su Truth Social ha sostenuto che la legge ha fatto saltare un impegno cinese ad acquistare prodotti agricoli americani, cosa che Pechino non ha confermato. La legge vieta la vendita alla Cina dei chip Blackwell di Nvidia e impone il tracciamento dei chip esportati. La Cina promette 'contromisure risolute', ma non ha ancora annunciato misure concrete.",
+      "il_senso": "La legge arriva comunque, ma il presidente prende le distanze, un segnale che preferirebbe trattare con Pechino; intanto il Congresso diventa il vero regista della politica tecnologica verso la Cina.",
       "fonti": [
         {
-          "nome": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+          "nome": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40455592/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow"
+        },
+        {
+          "nome": "The Storm Media",
+          "url": "https://world.storm.mg/articles/1194894"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Nvidia cambia modello: affitterà chip e costruirà i propri modelli di AI",
-      "riassunto": "Nel podcast No Priors Jensen Huang ha detto che dove ci sono dubbi sulla catena di fornitura Nvidia manterrà la proprietà dei chip e li affitterà invece di venderli, puntando a 'uno dei più grandi business di ricavi ricorrenti al mondo'. Nvidia svilupperà anche modelli di AI aperti con partner come Mistral e Perplexity. Secondo 24/7 Wall St., la svolta segue lo scandalo del contrabbando di chip legato alla società di Singapore Megaspeed, e il titolo ha guadagnato circa il 15% nella settimana.",
-      "il_senso": "Il più grande venditore di 'pale' della corsa all'oro dell'AI vuole diventare anche cercatore: un cambio che può rafforzarla, ma la mette in concorrenza con i suoi stessi clienti.",
+      "titolo": "Borse asiatiche in calo, scende Seul: i chip risentono della nuova legge",
+      "riassunto": "Nell'ultima settimana dell'anno le Borse asiatiche aprono in rosso: secondo l'Associated Press il Kospi coreano perde l'1,6%, Hong Kong l'1%, Tokyo lo 0,4% e Taiwan lo 0,4%, con i titoli legati all'AI in calo per l'arrivo della legge sui chip. I future su S&P 500 e Nasdaq sono in ribasso. Il dollaro resta vicino ai massimi da 21 mesi, a circa 162 yen, e secondo Reuters è avviato a chiudere il 2026 con un guadagno dell'8%.",
+      "il_senso": "Corea e Taiwan, che vivono di chip, sono le prime a sentire il colpo: ogni stretta tra USA e Cina si traduce subito in perdite per i loro risparmiatori.",
       "fonti": [
         {
-          "nome": "i10X News",
-          "url": "https://i10x.ai/news/jensen-huang-nvidia-rent-ai-chips-frontier-models-no-priors"
+          "nome": "AP via KRMG",
+          "url": "https://krmg.com/2026/12/27/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
         },
         {
-          "nome": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/"
+          "nome": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40455592/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "La legge sui chip e le fabbriche cinesi di SK Hynix",
-      "riassunto": "Secondo un'analisi di TIKR su Yahoo Finance, la nuova legge americana esenta dalle regole sugli strumenti alleati le fabbriche già esistenti in Cina se di proprietà di aziende di Paesi non 'a rischio': gli impianti di SK Hynix a Wuxi (DRAM) e Dalian (NAND) potrebbero rientrare. Restano però le licenze americane, e quelle di quest'anno scadono a fine dicembre. Le controllate cinesi di SK Hynix valgono il 23,7% delle vendite nei primi nove mesi del 2026. Dopo l'annuncio di Trump i titoli dei chip sono scesi e MP Materials è salita del 4%.",
-      "il_senso": "La Corea del Sud è stretta tra i due giganti: produce in Cina una parte importante delle memorie che finiscono nei telefoni e nei server di tutto il mondo.",
+      "titolo": "Singapore incrimina Megaspeed per i server Nvidia finiti illegalmente all'estero",
+      "riassunto": "La polizia di Singapore ha incriminato Megaspeed International, la società di data center al centro dello scandalo sul contrabbando di chip americani verso la Cina. Le accuse riguardano il trasferimento illegale di 576 server con chip Nvidia, per un valore di circa 161,8 milioni di dollari, in accordo con la società cloud Aperia International. È il primo Paese ad avviare un procedimento penale contro Megaspeed.",
+      "il_senso": "Lo scandalo che ha travolto Nvidia diventa un caso giudiziario: il messaggio agli intermediari asiatici è che aggirare i divieti americani ora ha un prezzo.",
       "fonti": [
         {
-          "nome": "TIKR via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-reportedly-rules-veto-china-175022414.html"
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "New York, Hochul firma 'le protezioni più forti del Paese' sui data center",
-      "riassunto": "La governatrice Kathy Hochul ha firmato il Responsible Data Center Development Act: i data center da 20 MW in su dovranno usare almeno il 70% di energia rinnovabile entro il 2040 e perdono le agevolazioni sull'imposta sulle vendite. Quelli da 36 MW in su dovranno tenere almeno due audizioni pubbliche, firmare accordi con le comunità e versare almeno un milione di dollari per megawatt a un fondo locale. La moratoria sui nuovi grandi impianti è prorogata di sei mesi.",
-      "il_senso": "Chi costruisce i data center per l'AI dovrà pagare di più per energia e territorio: un modello che altri Stati e forse l'Europa potrebbero copiare.",
+      "titolo": "La Fed verso nuovi rialzi dei tassi, mercoledì i verbali",
+      "riassunto": "Secondo Reuters la Federal Reserve ha alzato i tassi nell'ultima riunione e ha indicato altri aumenti nel 2027; gli operatori scommettono su almeno due rialzi il prossimo anno. Mercoledì 30 dicembre usciranno i verbali della riunione. Il rendimento del decennale americano resta sopra il 5%, un livello che pesa sulle valutazioni dei titoli tecnologici.",
+      "il_senso": "Tassi più alti rendono più caro indebitarsi, anche per le big tech che stanno prendendo a prestito centinaia di miliardi per i data center dell'AI.",
       "fonti": [
         {
-          "nome": "Spectrum News",
-          "url": "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york"
-        },
-        {
-          "nome": "Newsmax via Yahoo",
-          "url": "https://www.yahoo.com/news/politics/articles/hochul-signs-sweeping-data-center-191013538.html"
+          "nome": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40455592/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Micron e i 3 miliardi per le terre rare: notizia non confermata",
-      "riassunto": "Il 26 dicembre alcune testate hanno riportato che Micron avrebbe stanziato 3 miliardi di dollari per assicurarsi forniture di terre rare. Il sito shattered.io fa notare che non esiste un comunicato o un documento ufficiale di Micron che confermi cifra, fornitori o tempi; nei suoi documenti alla SEC l'azienda indica però la Cina come produttore predominante e il rischio legato ai limiti cinesi all'export.",
-      "il_senso": "Anche i produttori di chip americani cercano di proteggersi da Pechino, ma in questi giorni di tensione conviene distinguere tra annunci veri e voci.",
+      "titolo": "Il 2026 di Nvidia: ricavi record, titolo in calo",
+      "riassunto": "Euronews ripercorre l'anno di Nvidia: ricavi trimestrali di 115,8 miliardi di dollari (+103%), ma secondo Reuters il titolo perde circa il 25% da inizio anno. A pesare le dimissioni e il reintegro di Jensen Huang a novembre, lo scandalo del contrabbando e la stretta sull'export. Intanto Microsoft, Meta e OpenAI sviluppano chip propri e Oracle offrirà dal 2027 anche i chip di Google.",
+      "il_senso": "Nvidia guadagna come mai prima, ma il mercato teme che il suo quasi monopolio non duri: i suoi clienti più grandi stanno diventando concorrenti.",
       "fonti": [
         {
-          "nome": "shattered.io",
-          "url": "https://shattered.io/micron-3-billion-rare-earth-supplies-reported-not-confirmed-dec-26/"
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/12/27/nvidia-in-2026-ai-chip-breakthroughs-growing-competition-and-what-lies-ahead-in-2027"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "The data center backlash is reshaping American politics — one community at a time",
-      "testata": "NPR (ripubblicato da OPB), Scott Neuman, 21 settembre 2026",
-      "url": "https://www.opb.org/article/2026/09/21/data-center-backlash/",
-      "perche_e_importante": "Racconta come i data center siano diventati un tema politico trasversale negli Stati Uniti: secondo un sondaggio Economist/YouGov circa due americani su tre non li vogliono vicino a casa. Mostra anche l'altra faccia: nella contea di Loudoun, in Virginia, i data center pagano circa il 39% del bilancio locale. Spiega il ruolo degli accordi di riservatezza e la diffusione di moratorie e gruppi di opposizione.",
-      "la_mia_lettura": "La legge di New York nasce da qui: la rete elettrica e il territorio sono diventati il vero limite dell'AI, più dei chip. Credo che le comunità locali avranno sempre più potere di contrattazione con le big tech."
+      "titolo": "Covert Compute: How Advanced AI Chips Reach China",
+      "testata": "C4ADS, Mishel Kondi, 9 settembre 2026",
+      "url": "https://c4ads.org/reports/covert-compute/",
+      "perche_e_importante": "Un'inchiesta basata su documenti pubblici cinesi e dati commerciali del Sud-Est asiatico che mostra tre vie con cui i chip Nvidia vietati arrivano in Cina: acquisti di università e centri di ricerca tramite società di comodo, spedizioni triangolate via Vietnam, India e Malesia, e strutture societarie opache. Su Megaspeed, il rapporto stima importazioni di hardware Nvidia per 4,6 miliardi di dollari tra il 2022 e il 2025.",
+      "la_mia_lettura": "L'incriminazione di oggi a Singapore conferma quanto descritto qui: i divieti valgono quanto la capacità di farli rispettare. Credo che la vera partita non si giochi sulle leggi, ma sui controlli dopo la vendita."
     },
     {
-      "titolo": "South Korea's semiconductor boom risks flatlining under US–China pressure",
-      "testata": "East Asia Forum, Hanna Kim e Zhuoshi Bai, 25 luglio 2026",
-      "url": "https://eastasiaforum.org/2026/07/25/south-koreas-semiconductor-boom-risks-flatlining-under-us-china-pressure/",
-      "perche_e_importante": "Spiega bene il dilemma coreano: a giugno 2026 i chip erano il 43,8% dell'export della Corea del Sud, ma la Cina resta il primo mercato e il 30-40% della produzione di memorie di SK Hynix avviene in Cina. Secondo gli autori il rischio americano è immediato, quello cinese è lento ma strutturale, perché Pechino punta all'autosufficienza.",
-      "la_mia_lettura": "La Corea mostra il destino degli alleati nella guerra dei chip: obbedire a Washington senza perdere la Cina. È lo stesso equilibrio difficile che riguarda l'Olanda di ASML, e quindi anche l'Europa."
+      "titolo": "The AI Chip Race Is Heating Up. Will Anyone Catch Nvidia?",
+      "testata": "Built In, Matthew Urwin, 22 luglio 2026",
+      "url": "https://builtin.com/articles/companies-building-ai-chips",
+      "perche_e_importante": "Una guida chiara su chi sta costruendo chip per l'AI in alternativa a Nvidia: i TPU di Google, Trainium di Amazon, Maia di Microsoft, MTIA di Meta e il primo chip di OpenAI con Broadcom. Spiega perché lo fanno: pochi produttori (TSMC domina), carenza di memorie, prezzi alti e restrizioni all'export. Aiuta a capire i timori del mercato sul futuro di Nvidia.",
+      "la_mia_lettura": "I chip su misura non sostituiranno presto Nvidia, ma le tolgono potere di prezzo. Credo che il mercato stia passando dall'era del fornitore unico a quella dei grandi clienti che si fanno i chip in casa."
     }
   ],
-  "da_tenere_d_occhio": "Lunedì 28 riapre Wall Street; lo stesso giorno a Singapore è attesa l'incriminazione di Megaspeed per il presunto contrabbando di chip Nvidia. La firma ufficiale della legge sui chip e le eventuali contromisure cinesi. Il 30 dicembre i verbali della Fed; il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
+  "da_tenere_d_occhio": "Oggi riapre Wall Street dopo Natale. Mercoledì 30 dicembre i verbali della Fed; giovedì 31 ultima seduta dell'anno; venerdì 1 gennaio Borse chiuse. Le eventuali contromisure cinesi alla legge sui chip. Il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
 }
