@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-30",
+  "data_estesa": "mercoledì 30 dicembre 2026",
+  "aggiornato_il": "2026-12-30T06:51:32+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Google: un hacker ha rubato il codice di due modelli Gemini",
+      "riassunto": "Alphabet ha comunicato alla SEC che tra il 24 e il 25 dicembre un attaccante, sfruttando una vulnerabilità legata alla credenziale di un dipendente, è entrato in un ambiente di test nel cloud e ha copiato il codice dei modelli Gemini 4 Hydrogen e Gemini 4 Carbon. Google dice di aver bloccato l'accesso, di non avere prove di furto di dati di clienti, utenti o addestramento, né di accessi ai modelli non ancora lanciati, e collabora con le forze dell'ordine. Non ha chiarito se siano stati sottratti anche i 'pesi' dei modelli, che sono cosa diversa dal codice.",
+      "il_senso": "I modelli di AI sono ormai tra i beni più preziosi al mondo, e quindi bersagli: la loro sicurezza diventa una questione economica e di sicurezza nazionale.",
+      "fonti": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
+        },
+        {
+          "nome": "TNW",
+          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Wall Street in calo, pesano i titoli tech e Micron",
+      "riassunto": "Martedì l'S&P 500 ha perso lo 0,3% a 7.393, il Nasdaq lo 0,6% a 24.936 e il Dow lo 0,1%, secondo l'Associated Press. In calo Micron (-4,5%), Alphabet (-1,6%), AMD e Nvidia, che perde circa il 25% da inizio anno; Cisco ha toccato un massimo storico. Il rendimento del decennale americano è salito al 5,06%. Secondo Bloomberg, mercoledì in Asia la tecnologia è stata l'unico settore in calo, con Seul e Taipei deboli.",
+      "il_senso": "A fine anno i titoli tech, protagonisti del boom dell'AI, sono quelli che soffrono di più: tassi alti, regole sui chip e incidenti di sicurezza sembrano pesare sulle aspettative.",
+      "fonti": [
+        {
+          "nome": "AP via Pittsburgh Post-Gazette",
+          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+        },
+        {
+          "nome": "Bloomberg via swissinfo",
+          "url": "https://www.swissinfo.ch/eng/asian-stocks-mixed-as-2026-nears-end,-bonds-steady:-markets-wrap/92612489"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "La Cina presenta la sua prima legge nazionale sull'AI",
+      "riassunto": "Secondo Xinhua, ripresa da Reuters, la bozza di legge nazionale cinese sull'intelligenza artificiale, 81 articoli in sei capitoli, è stata letta per la prima volta lunedì davanti al Comitato permanente dell'Assemblea nazionale del popolo. Prevede una vigilanza graduata per categorie di rischio, responsabilità legali per chi non rispetta gli obblighi di sicurezza, un meccanismo nazionale di coordinamento e la valutazione dell'impatto sociale dell'AI. Non è ancora noto quando sarà pubblicato il testo completo.",
+      "il_senso": "Dopo l'Europa con l'AI Act, anche la Cina si dà una legge quadro: chi scrive per primo le regole dell'AI prova a influenzare anche quelle del resto del mondo.",
+      "fonti": [
+        {
+          "nome": "Resultsense (via Reuters)",
+          "url": "https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "La legge americana sui chip punta anche ai modelli AI aperti cinesi",
+      "riassunto": "Secondo il South China Morning Post, l'Export Controls Modernization Act, che diventa legge senza la firma di Trump, prende di mira anche i modelli di AI cinesi a pesi aperti, e potrebbe allargare fino a nove mesi il divario tecnologico con gli Stati Uniti. Gli analisti interpellati si chiedono però fin dove possa arrivare il potere di Washington su modelli che chiunque può scaricare.",
+      "il_senso": "Non si combatte più solo sui chip ma anche sui modelli: e i modelli aperti, per natura, sono difficilissimi da fermare con le frontiere.",
+      "fonti": [
+        {
+          "nome": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Fed, oggi i verbali: il mercato vede quasi certo un rialzo a gennaio",
+      "riassunto": "Secondo Bloomberg, i contratti swap indicano una probabilità vicina al 90% di un aumento dei tassi di un quarto di punto a gennaio. Oggi alle 20 italiane la Fed pubblica i verbali della riunione di dicembre. Secondo l'Associated Press, l'ultimo rapporto sul lavoro ha mostrato un calo di 6.000 posti a novembre, mentre l'inflazione resta alta.",
+      "il_senso": "Una Fed che alza i tassi con un mercato del lavoro che rallenta è un mix delicato: rende più caro il debito per famiglie, imprese e big tech.",
+      "fonti": [
+        {
+          "nome": "Bloomberg via swissinfo",
+          "url": "https://www.swissinfo.ch/eng/asian-stocks-mixed-as-2026-nears-end,-bonds-steady:-markets-wrap/92612489"
+        },
+        {
+          "nome": "AP via Pittsburgh Post-Gazette",
+          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "A Playbook for Securing AI Model Weights",
+      "testata": "RAND Corporation, Sella Nevo e altri, 21 novembre 2024",
+      "url": "https://www.rand.org/pubs/research_briefs/RBA2849-1.html",
+      "perche_e_importante": "Il riferimento per capire il furto subito da Google. RAND spiega perché i 'pesi' di un modello di AI sono il vero tesoro da proteggere: chi li ruba controlla interamente il modello. Individua 38 tipi di attacco, la maggior parte già usati nella realtà, e cinque livelli di sicurezza, fino a quello capace di resistere agli Stati più potenti, che secondo gli autori oggi non è raggiungibile.",
+      "la_mia_lettura": "Il caso Gemini mostra che anche le aziende più attrezzate sono vulnerabili, spesso attraverso le persone più che la tecnologia. Credo che la sicurezza dei modelli diventerà presto un obbligo di legge, come lo è per le banche."
+    },
+    {
+      "titolo": "China's AI Regulations and How They Get Made",
+      "testata": "Carnegie Endowment for International Peace, Matt Sheehan, 10 luglio 2023",
+      "url": "https://carnegieendowment.org/research/2023/07/chinas-ai-regulations-and-how-they-get-made",
+      "perche_e_importante": "Spiega come la Cina sia stata tra i primi Paesi al mondo ad adottare regole vincolanti sull'AI, dagli algoritmi di raccomandazione ai deepfake all'AI generativa, costruendo strumenti come un registro obbligatorio degli algoritmi. L'autore sosteneva già allora che queste regole preparavano il terreno a una futura legge nazionale: quella arrivata ora in Parlamento.",
+      "la_mia_lettura": "In Occidente si tende a liquidare le regole cinesi come pura censura, ma questo studio mostra che sono anche un laboratorio. Credo che per capire la legge di oggi serva guardare a questi passi precedenti."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi alle 20 italiane i verbali della Fed; giovedì 31 ultima seduta dell'anno; venerdì 1 gennaio Borse chiuse. L'entrata in vigore della legge americana sui chip e le contromisure cinesi. Il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
+}
