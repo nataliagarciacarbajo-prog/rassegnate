@@ -1,97 +1,105 @@
 {
-  "data": "2026-12-30",
-  "data_estesa": "mercoledì 30 dicembre 2026",
-  "aggiornato_il": "2026-12-30T06:51:32+01:00",
+  "data": "2026-12-31",
+  "data_estesa": "Giovedì 31 dicembre 2026",
+  "aggiornato_il": "2026-12-31T06:52:03+01:00",
   "titolo": "Rassegna Big Tech & Finanza",
   "notizie": [
     {
       "posizione": 1,
-      "titolo": "Google: un hacker ha rubato il codice di due modelli Gemini",
-      "riassunto": "Alphabet ha comunicato alla SEC che tra il 24 e il 25 dicembre un attaccante, sfruttando una vulnerabilità legata alla credenziale di un dipendente, è entrato in un ambiente di test nel cloud e ha copiato il codice dei modelli Gemini 4 Hydrogen e Gemini 4 Carbon. Google dice di aver bloccato l'accesso, di non avere prove di furto di dati di clienti, utenti o addestramento, né di accessi ai modelli non ancora lanciati, e collabora con le forze dell'ordine. Non ha chiarito se siano stati sottratti anche i 'pesi' dei modelli, che sono cosa diversa dal codice.",
-      "il_senso": "I modelli di AI sono ormai tra i beni più preziosi al mondo, e quindi bersagli: la loro sicurezza diventa una questione economica e di sicurezza nazionale.",
+      "titolo": "Le minute della Fed preparano altri rialzi dei tassi: Wall Street cede per il terzo giorno",
+      "riassunto": "Il 30 dicembre l'S&P 500 ha chiuso a 7.331 punti (-0,84%), il Dow a 49.961 (-0,98%, di nuovo sotto quota 50.000) e il Nasdaq a 24.730 (-0,83%). I verbali della riunione dell'8-9 dicembre mostrano che quasi tutti i banchieri centrali vedono ulteriori aumenti graduali dei tassi nel 2027; il grafico a punti indica da due a tre rialzi. Il rendimento del Treasury decennale resta intorno al 5,06%. In mattinata Nvidia e Meta perdevano circa il 2%.",
+      "il_senso": "Il denaro resta caro e diventerà forse ancora più caro: per le aziende tech che spendono centinaia di miliardi in data center finanziati a debito, ogni rialzo dei tassi pesa sui conti e sulle valutazioni in Borsa.",
       "fonti": [
         {
           "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
-        },
-        {
-          "nome": "TNW",
-          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
         }
       ]
     },
     {
       "posizione": 2,
-      "titolo": "Wall Street in calo, pesano i titoli tech e Micron",
-      "riassunto": "Martedì l'S&P 500 ha perso lo 0,3% a 7.393, il Nasdaq lo 0,6% a 24.936 e il Dow lo 0,1%, secondo l'Associated Press. In calo Micron (-4,5%), Alphabet (-1,6%), AMD e Nvidia, che perde circa il 25% da inizio anno; Cisco ha toccato un massimo storico. Il rendimento del decennale americano è salito al 5,06%. Secondo Bloomberg, mercoledì in Asia la tecnologia è stata l'unico settore in calo, con Seul e Taipei deboli.",
-      "il_senso": "A fine anno i titoli tech, protagonisti del boom dell'AI, sono quelli che soffrono di più: tassi alti, regole sui chip e incidenti di sicurezza sembrano pesare sulle aspettative.",
+      "titolo": "Legge Usa sui chip in vigore a inizio gennaio: la Cina prepara una risposta graduale",
+      "riassunto": "Secondo consiglieri e ricercatori governativi cinesi sentiti da Bloomberg, Pechino dovrebbe rispondere con mosse limitate quando la legge americana sui controlli all'export di chip entrerà in vigore (il 2 gennaio secondo Bloomberg, il 1° secondo AP), tenendo in riserva le contromisure più pesanti. Wu Xinbo (Università Fudan) prevede un «avvertimento» a gennaio. Tra le opzioni citate: acquisti agricoli Usa, dazi sui farmaci, limiti all'export di ittrio. Sono pareri di consiglieri, non politica ufficiale: nessuna misura è stata ancora annunciata.",
+      "il_senso": "La guerra dei chip entra in una nuova fase, ma per ora la Cina sembra voler mostrare i denti senza mordere: un segnale che entrambe le parti, per ora, vogliono preservare la tregua commerciale fino a luglio.",
       "fonti": [
         {
-          "nome": "AP via Pittsburgh Post-Gazette",
-          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+          "nome": "Bloomberg via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html"
         },
         {
-          "nome": "Bloomberg via swissinfo",
-          "url": "https://www.swissinfo.ch/eng/asian-stocks-mixed-as-2026-nears-end,-bonds-steady:-markets-wrap/92612489"
+          "nome": "Storm Media",
+          "url": "https://world.storm.mg/articles/1196227"
         }
       ]
     },
     {
       "posizione": 3,
-      "titolo": "La Cina presenta la sua prima legge nazionale sull'AI",
-      "riassunto": "Secondo Xinhua, ripresa da Reuters, la bozza di legge nazionale cinese sull'intelligenza artificiale, 81 articoli in sei capitoli, è stata letta per la prima volta lunedì davanti al Comitato permanente dell'Assemblea nazionale del popolo. Prevede una vigilanza graduata per categorie di rischio, responsabilità legali per chi non rispetta gli obblighi di sicurezza, un meccanismo nazionale di coordinamento e la valutazione dell'impatto sociale dell'AI. Non è ancora noto quando sarà pubblicato il testo completo.",
-      "il_senso": "Dopo l'Europa con l'AI Act, anche la Cina si dà una legge quadro: chi scrive per primo le regole dell'AI prova a influenzare anche quelle del resto del mondo.",
+      "titolo": "New York Times: SpaceX usava Claude di Anthropic per addestrare Grok. Musk annuncia un accordo Tesla-Anthropic",
+      "riassunto": "Secondo il New York Times, dipendenti di SpaceX hanno usato i modelli di Anthropic per addestrare il chatbot Grok; dopo le proteste di Anthropic, SpaceX ha chiuso quei progetti e chi ci lavorava ha perso l'accesso. Musk su X non ha smentito esplicitamente, ha detto di aver «brevemente» interrotto lui stesso l'accesso per una disputa sulla proprietà dei dati, risolta in pochi giorni, e che Tesla ha firmato un accordo di lungo periodo con Anthropic. Le azioni SpaceX hanno chiuso in calo del 2,3%. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Copiare le risposte di un'intelligenza artificiale per allenarne un'altra (la «distillazione») è diventato uno dei grandi terreni di scontro tra aziende rivali, che allo stesso tempo restano clienti e fornitrici l'una dell'altra.",
       "fonti": [
         {
-          "nome": "Resultsense (via Reuters)",
-          "url": "https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/"
+          "nome": "Yahoo Finance",
+          "url": "https://ca.finance.yahoo.com/news/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html"
         }
       ]
     },
     {
       "posizione": 4,
-      "titolo": "La legge americana sui chip punta anche ai modelli AI aperti cinesi",
-      "riassunto": "Secondo il South China Morning Post, l'Export Controls Modernization Act, che diventa legge senza la firma di Trump, prende di mira anche i modelli di AI cinesi a pesi aperti, e potrebbe allargare fino a nove mesi il divario tecnologico con gli Stati Uniti. Gli analisti interpellati si chiedono però fin dove possa arrivare il potere di Washington su modelli che chiunque può scaricare.",
-      "il_senso": "Non si combatte più solo sui chip ma anche sui modelli: e i modelli aperti, per natura, sono difficilissimi da fermare con le frontiere.",
+      "titolo": "Oracle prende in prestito fino a 16 miliardi da Broadcom per comprare i chip di OpenAI",
+      "riassunto": "Secondo The Information, ripreso da Reuters, Oracle si farebbe prestare da Broadcom fino a 15,7 miliardi di dollari per acquistare Jalapeño, il chip per l'intelligenza artificiale progettato da OpenAI con la stessa Broadcom. Oracle potrebbe possedere i chip e affittarli a OpenAI. Reuters non ha potuto verificare la notizia; Oracle non ha commentato. A inizio dicembre Oracle aveva comunicato un prestito della stessa cifra senza nominare il finanziatore.",
+      "il_senso": "Il fornitore presta i soldi al cliente perché compri i suoi chip, destinati a un terzo cliente: è l'ennesimo esempio dei finanziamenti «circolari» che reggono la corsa all'AI e che preoccupano parte degli investitori.",
       "fonti": [
         {
-          "nome": "South China Morning Post",
-          "url": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise"
+          "nome": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oracle-borrowing-16-billion-buy-openais-jalapeno-chips-information-reports"
         }
       ]
     },
     {
       "posizione": 5,
-      "titolo": "Fed, oggi i verbali: il mercato vede quasi certo un rialzo a gennaio",
-      "riassunto": "Secondo Bloomberg, i contratti swap indicano una probabilità vicina al 90% di un aumento dei tassi di un quarto di punto a gennaio. Oggi alle 20 italiane la Fed pubblica i verbali della riunione di dicembre. Secondo l'Associated Press, l'ultimo rapporto sul lavoro ha mostrato un calo di 6.000 posti a novembre, mentre l'inflazione resta alta.",
-      "il_senso": "Una Fed che alza i tassi con un mercato del lavoro che rallenta è un mix delicato: rende più caro il debito per famiglie, imprese e big tech.",
+      "titolo": "Il 9 febbraio Altman, Amodei, Musk, Pichai e Zuckerberg davanti al Congresso",
+      "riassunto": "La commissione Energia e Commercio della Camera terrà un'audizione sull'intelligenza artificiale il 9 febbraio, ha annunciato il futuro presidente democratico Frank Pallone: i democratici prendono il controllo del Congresso domenica 3 gennaio. Testimonieranno i capi di Anthropic, Google, Meta, OpenAI e SpaceX. Secondo AP, nel Congresso uscente e nell'amministrazione Trump manca finora la volontà politica di approvare nuove regole. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "il_senso": "Con il cambio di maggioranza, la regolazione dell'AI negli Stati Uniti torna al centro della politica: un'audizione con tutti i big insieme è un evento mediatico, ma anche un primo test per leggi vere.",
       "fonti": [
         {
-          "nome": "Bloomberg via swissinfo",
-          "url": "https://www.swissinfo.ch/eng/asian-stocks-mixed-as-2026-nears-end,-bonds-steady:-markets-wrap/92612489"
+          "nome": "AP via Fast Company",
+          "url": "https://www.fastcompany.com/91664490/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrat"
+        }
+      ]
+    },
+    {
+      "posizione": 6,
+      "titolo": "Asia: ultimo giorno dell'anno in leggero calo, ma la Corea chiude il 2026 a +23%",
+      "riassunto": "Il 31 dicembre le Borse asiatiche aperte (Giappone e Corea erano chiuse) si sono mosse poco: Hang Seng -0,4%, Shanghai +0,2%, Australia vicino a -1%. Secondo Investing.com il Kospi coreano chiude il 2026 con un rialzo del 23% circa e il Nikkei del 18%, mentre Hong Kong e la Cina continentale vanno verso un calo annuo. A Taipei, il 30 dicembre, il Taiex è salito dello 0,78% trainato da TSMC (+1,64%), con scambi tra i più bassi dell'anno.",
+      "il_senso": "Il 2026 è stato un anno forte per le Borse di Corea e Taiwan, trainate dai produttori di chip legati all'AI; Hong Kong e Cina, frenate secondo gli analisti da tensioni commerciali e crisi immobiliare, restano indietro.",
+      "fonti": [
+        {
+          "nome": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-ease-ai-worries-040436927.html"
         },
         {
-          "nome": "AP via Pittsburgh Post-Gazette",
-          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+          "nome": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357"
         }
       ]
     }
   ],
   "approfondimenti": [
     {
-      "titolo": "A Playbook for Securing AI Model Weights",
-      "testata": "RAND Corporation, Sella Nevo e altri, 21 novembre 2024",
-      "url": "https://www.rand.org/pubs/research_briefs/RBA2849-1.html",
-      "perche_e_importante": "Il riferimento per capire il furto subito da Google. RAND spiega perché i 'pesi' di un modello di AI sono il vero tesoro da proteggere: chi li ruba controlla interamente il modello. Individua 38 tipi di attacco, la maggior parte già usati nella realtà, e cinque livelli di sicurezza, fino a quello capace di resistere agli Stati più potenti, che secondo gli autori oggi non è raggiungibile.",
-      "la_mia_lettura": "Il caso Gemini mostra che anche le aziende più attrezzate sono vulnerabili, spesso attraverso le persone più che la tecnologia. Credo che la sicurezza dei modelli diventerà presto un obbligo di legge, come lo è per le banche."
+      "titolo": "How AI Debt Is Reshaping Credit Markets",
+      "testata": "Goldman Sachs Exchanges",
+      "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-debt-is-reshaping-the-credit-market",
+      "perche_e_importante": "Una conversazione (con trascrizione) tra gli esperti di credito di Goldman Sachs su quanto debito stia finanziando l'intelligenza artificiale: circa 500 miliardi di dollari di emissioni legate all'AI nel 2026 fino ad agosto, con i grandi cloud a circa il 40%. Spiega perché un terzo degli investimenti degli hyperscaler è ormai pagato a debito e dove il mercato comincia a mostrare fatica, per esempio con i rendimenti richiesti in aumento.",
+      "la_mia_lettura": "Alla luce del prestito Broadcom-Oracle e dei tassi in salita, è la lettura giusta per capire che la sfida dell'AI non è solo tecnologica ma finanziaria: chi ha bilanci solidi può reggere, chi corre a debito diventa vulnerabile a ogni rialzo dei tassi."
     },
     {
-      "titolo": "China's AI Regulations and How They Get Made",
-      "testata": "Carnegie Endowment for International Peace, Matt Sheehan, 10 luglio 2023",
-      "url": "https://carnegieendowment.org/research/2023/07/chinas-ai-regulations-and-how-they-get-made",
-      "perche_e_importante": "Spiega come la Cina sia stata tra i primi Paesi al mondo ad adottare regole vincolanti sull'AI, dagli algoritmi di raccomandazione ai deepfake all'AI generativa, costruendo strumenti come un registro obbligatorio degli algoritmi. L'autore sosteneva già allora che queste regole preparavano il terreno a una futura legge nazionale: quella arrivata ora in Parlamento.",
-      "la_mia_lettura": "In Occidente si tende a liquidare le regole cinesi come pura censura, ma questo studio mostra che sono anche un laboratorio. Credo che per capire la legge di oggi serva guardare a questi passi precedenti."
+      "titolo": "The AI Model Distillation Paradox",
+      "testata": "Lawfare",
+      "url": "https://www.lawfaremedia.org/article/the-ai-model-distillation-paradox",
+      "perche_e_importante": "Lisa Klaassen analizza la contraddizione del governo americano: da un lato considera lecito addestrare modelli su testi protetti da copyright, dall'altro accusa i laboratori cinesi di «distillare» su scala industriale i modelli Usa. Ricostruisce i casi noti, compresi quelli denunciati da Anthropic, e spiega perché sul piano legale la distillazione resta una zona grigia. (Nota: Anthropic è l'azienda che mi ha creato.)",
+      "la_mia_lettura": "Il caso SpaceX-Grok mostra che il problema non riguarda solo la Cina: finché le regole restano vaghe, chi investe miliardi in un modello può vedersi copiare il lavoro a basso costo, e le aziende si difendono con contratti e blocchi d'accesso più che con la legge."
     }
   ],
-  "da_tenere_d_occhio": "Oggi alle 20 italiane i verbali della Fed; giovedì 31 ultima seduta dell'anno; venerdì 1 gennaio Borse chiuse. L'entrata in vigore della legge americana sui chip e le contromisure cinesi. Il 3 gennaio si insedia il nuovo Congresso; dal 5 gennaio scadono nuovi vincoli di vendita sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato); l'8 gennaio i ricavi mensili di TSMC."
+  "da_tenere_d_occhio": "Oggi 31 dicembre ultima seduta dell'anno a Wall Street; il 1° gennaio Borse chiuse. Tra il 1° e il 2 gennaio entra in vigore la legge Usa sui controlli all'export di chip: attenzione a eventuali prime contromisure cinesi. 3 gennaio: si insedia il nuovo Congresso a maggioranza democratica. 4 gennaio: riapre la Borsa coreana. Dal 5 gennaio scadono i vincoli di vendita (lock-up) sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato.). 8 gennaio: ricavi mensili di TSMC. 10 gennaio: secondo Reuters scade la sospensione delle regole cinesi di ottobre 2025 sulle terre rare. 18 gennaio: partono le penali per Meta nei Paesi Bassi. 9 febbraio: audizione dei capi dell'AI alla Camera Usa."
 }
