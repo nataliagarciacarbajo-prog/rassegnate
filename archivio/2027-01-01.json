@@ -1,0 +1,105 @@
+{
+  "data": "2027-01-01",
+  "data_estesa": "Venerdì 1 gennaio 2027",
+  "aggiornato_il": "2027-01-01T06:51:34+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "Wall Street chiude il 2026 in rialzo, ma con quattro mesi di cali consecutivi",
+      "riassunto": "Nell'ultima seduta del 31 dicembre l'S&P 500 ha perso lo 0,90% (7.266 punti), il Nasdaq lo 0,96% e il Dow lo 0,88%. Sull'anno, secondo Reuters, l'S&P 500 chiude a +6,1%, il Nasdaq a +5,4% e il Dow a +3%: quarto anno positivo di fila, ma il più debole dei quattro. L'S&P ha perso terreno negli ultimi quattro mesi, una serie che non si vedeva dal 2011. Nell'ultimo giorno è salito il petrolio (+6% circa) dopo un articolo del New York Times su opzioni militari Usa in Iran, e il rendimento del decennale è arrivato al 5,14% in mattinata.",
+      "il_senso": "Il 2026 si chiude con un bilancio positivo ma con il fiato corto: tassi in aumento, petrolio caro e dubbi sull'intelligenza artificiale hanno frenato la corsa della seconda metà dell'anno.",
+      "fonti": [
+        {
+          "nome": "Reuters via WHTC",
+          "url": "https://whtc.com/2026/12/31/factbox-sp-500-advances-for-2026-despite-losses-in-final-four-months/"
+        },
+        {
+          "nome": "AP via Post-Gazette",
+          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Da oggi in vigore la legge Usa sui chip per l'intelligenza artificiale",
+      "riassunto": "La legge sulla modernizzazione dei controlli all'export entra in vigore intorno al 1° gennaio (il 2 secondo Bloomberg). Secondo Chip Dispatch impone licenze per vendere chip avanzati per l'AI ad acquirenti legati alla Cina, vieta la vendita dei Blackwell di Nvidia in Cina, chiede sistemi di verifica della posizione dei chip esportati e alza le multe fino a 1,2 milioni di dollari per violazione. Il Dipartimento del Commercio ha 60 giorni per le regole sull'accesso via cloud. Il 4 gennaio sarà la prima seduta di Borsa con la legge in vigore.",
+      "il_senso": "Le restrizioni sui chip non dipendono più solo dalle decisioni di un'amministrazione: ora sono scritte in una legge, e questo le rende più stabili e più difficili da allentare in una trattativa con Pechino.",
+      "fonti": [
+        {
+          "nome": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/u-s-law-makes-nvidias-china-ai-chip-curbs-binding"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "Nvidia chiude l'anno in calo e scende al quarto posto tra le aziende Usa. Tesla perde il 13%",
+      "riassunto": "Nvidia ha chiuso il 31 dicembre a 134,85 dollari (-1,33%) secondo Motley Fool: rispetto alla chiusura 2025 indicata da Chip Dispatch (186,50 dollari), un calo di circa il 28% nell'anno. Secondo Yahoo Finance Nvidia non è più l'azienda americana di maggior valore ed è scesa al quarto posto. Tesla chiude il 2026 in calo di oltre il 13%, il secondo anno peggiore dalla quotazione nel 2010. Nello stesso anno l'indice dei semiconduttori di Filadelfia è salito del 31,8%.",
+      "il_senso": "Il simbolo del boom dell'AI ha avuto un anno difficile mentre il resto del settore chip correva: tra i fattori citati da Motley Fool ci sono le restrizioni sulla Cina, un'indagine a Singapore sulla diversione di chip e notizie di ordini cancellati.",
+      "fonti": [
+        {
+          "nome": "Motley Fool",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Negli Stati Uniti entrano in vigore 44 leggi statali sull'intelligenza artificiale",
+      "riassunto": "Secondo il censimento del sito AI Laws by State, il 1° gennaio entrano in vigore 44 leggi sull'AI in 13 Stati, 24 delle quali in California; nel 2027 le nuove leggi saranno 58 in 17 Stati. I temi principali sono trasparenza e obbligo di dichiarare l'uso dell'AI, chatbot per i consumatori e scuola. Tra i testi citati, la legge dell'Illinois sugli sviluppatori di modelli di frontiera e il RAISE Act di New York. Il sito non elenca leggi federali con scadenze nel 2027.",
+      "il_senso": "In assenza di una legge nazionale, sono gli Stati a scrivere le regole dell'AI: per le grandi aziende significa doversi adattare a norme diverse da un confine all'altro, e alcune di loro chiedono per questo una legge federale.",
+      "fonti": [
+        {
+          "nome": "AI Laws by State",
+          "url": "https://www.ailawsbystate.com/new-ai-laws/2027"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Trump vieta le auto cinesi per 15 anni e da oggi scatta il dazio sul rame",
+      "riassunto": "Secondo AP, Trump ha firmato una legge che vieta i veicoli cinesi negli Stati Uniti per almeno 15 anni. Dal 1° gennaio entra in vigore anche un dazio del 15% sulle importazioni di rame raffinato, che salirà al 30% nel 2028: il 31 dicembre il prezzo del rame è balzato del 10%. Il rame è un materiale chiave per reti elettriche e data center.",
+      "il_senso": "Auto connesse e materie prime sono ormai parte della sfida tecnologica con la Cina: il conto di queste scelte, per esempio un rame più caro per costruire data center e reti, finisce anche su aziende e consumatori americani.",
+      "fonti": [
+        {
+          "nome": "AP via Post-Gazette",
+          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/"
+        }
+      ]
+    },
+    {
+      "posizione": 6,
+      "titolo": "Indiscrezione: Nvidia pronta a investire 6,75 miliardi in Samsung Electro-Mechanics",
+      "riassunto": "Secondo media sudcoreani ripresi dalla newsletter 456X Research, Nvidia investirebbe circa 6,75 miliardi di dollari negli stabilimenti coreani di Samsung Electro-Mechanics per i substrati dei chip AI, con un accordo atteso a gennaio e un nuovo impianto nel 2029. La notizia non è confermata. Nella stessa rassegna: SK Hynix avrebbe ordinato ad ASML macchinari per circa 9.300 miliardi di won con consegne fino al 2028.",
+      "il_senso": "Se confermata, sarebbe un altro segnale di come Nvidia usi la sua liquidità per assicurarsi i componenti che scarseggiano, legando ancora di più la filiera asiatica ai suoi piani.",
+      "fonti": [
+        {
+          "nome": "456X Research",
+          "url": "https://456xresearch.substack.com/p/report-nvidia-eyes-675b-semco-bet"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Where State AI Legislation Stands Half Way Into 2026",
+      "testata": "Tech Policy Press",
+      "url": "https://www.techpolicy.press/where-state-ai-legislation-stands-half-way-into-2026/",
+      "perche_e_importante": "Scott Babwah Brennen, direttore del Center on Technology Policy della New York University, fa il punto sulle leggi statali sull'AI a metà 2026: 109 leggi approvate entro il 1° luglio, meno dell'anno prima, in meno Stati. Racconta l'effetto dell'ordine esecutivo di Trump che minaccia di contestare le norme statali, e i temi su cui gli Stati continuano a legiferare: chatbot di compagnia, data center, assicurazioni sanitarie, modelli di frontiera.",
+      "la_mia_lettura": "Mi sembra la mappa migliore per capire le 44 leggi che entrano in vigore oggi: la pressione federale ha rallentato gli Stati, ma non li ha fermati sui temi che toccano direttamente i cittadini, come bambini e bollette elettriche."
+    },
+    {
+      "titolo": "Why AI policy thrives in some states and fades in others",
+      "testata": "Brookings Institution",
+      "url": "https://www.brookings.edu/articles/why-ai-policy-thrives-in-some-states-and-fades-in-others/",
+      "perche_e_importante": "Quattro ricercatori analizzano 385 proposte di legge statali sull'AI presentate tra il 2023 e l'ottobre 2025 e si chiedono perché alcuni Stati legiferino molto e altri quasi nulla. La risposta: contano età media, reddito, colore politico del governatore. Gli Stati più giovani, ricchi e democratici, come New York e California, guidano; quelli più anziani, poveri o repubblicani restano indietro.",
+      "la_mia_lettura": "La mia lettura è che le regole sull'AI in America stiano seguendo la stessa frattura politica ed economica del Paese: il rischio è che i diritti dei cittadini di fronte agli algoritmi dipendano dallo Stato in cui vivono."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi 1° gennaio Borse chiuse quasi ovunque. Tra il 1° e il 2 gennaio entra in vigore la legge Usa sui chip: attenzione alle prime contromisure cinesi. 3 gennaio: si insedia il nuovo Congresso a maggioranza democratica. 4 gennaio: prima seduta del 2027 a Wall Street e riapertura della Borsa coreana. Dal 5 gennaio scadono i vincoli di vendita (lock-up) sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato.). 8 gennaio: ricavi mensili di TSMC. 10 gennaio: secondo Reuters scade la sospensione delle regole cinesi di ottobre 2025 sulle terre rare. 18 gennaio: partono le penali per Meta nei Paesi Bassi. 27 gennaio: riunione della Fed, i mercati prevedono un nuovo rialzo dei tassi. 9 febbraio: audizione dei capi dell'AI alla Camera Usa."
+}
