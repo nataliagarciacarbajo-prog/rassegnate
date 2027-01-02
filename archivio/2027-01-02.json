@@ -1,0 +1,105 @@
+{
+  "data": "2027-01-02",
+  "data_estesa": "Sabato 2 gennaio 2027",
+  "aggiornato_il": "2027-01-02T06:52:20+01:00",
+  "titolo": "Rassegna Big Tech & Finanza",
+  "notizie": [
+    {
+      "posizione": 1,
+      "titolo": "La Cina promette contromisure contro la legge Usa che vieta le sue auto fino al 2042",
+      "riassunto": "Il 1° gennaio il ministero del Commercio cinese ha detto di opporsi «fermamente» alla legge firmata da Trump il 30 dicembre, che esclude dal mercato americano le auto legate a Cina, Russia, Iran e Corea del Nord almeno fino al 2042, e ha annunciato contromisure da rendere note «a tempo debito». La legge vieta anche di produrre auto di marchi cinesi negli Usa e limita software e componenti per la guida connessa. A dicembre Pechino aveva convocato General Motors, che in Cina vende circa un quarto delle sue auto.",
+      "il_senso": "Nel giro di pochi giorni Washington ha chiuso la porta a chip e auto cinesi, e Pechino ora deve scegliere come rispondere: chi rischia di più sono le aziende americane che in Cina fanno affari, a partire dai costruttori d'auto.",
+      "fonti": [
+        {
+          "nome": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40456307/china-vows-countermeasures-over-us-law-banning-chinese-cars"
+        },
+        {
+          "nome": "CarNewsChina",
+          "url": "https://carnewschina.com/2027/01/02/china-vows-countermeasures-after-trump-signs-15-year-ban-on-chinese-cars/"
+        }
+      ]
+    },
+    {
+      "posizione": 2,
+      "titolo": "Il 2026 dei «Magnifici Sette»: Apple vince con +24%, Nvidia chiude a -28%",
+      "riassunto": "Secondo 9to5Mac, Apple ha chiuso il 2026 a 337,33 dollari, +24% nell'anno, prima tra i Magnifici Sette e azienda quotata di maggior valore con 4.900 miliardi di dollari di capitalizzazione. Seguono Amazon (+17%) e Meta (+6,5%). In rosso Microsoft (-5,4%), Alphabet (-10,1%), Tesla (-13,3%) e soprattutto Nvidia (-27,7%). Dal 1° settembre l'amministratore delegato di Apple è John Ternus, subentrato a Tim Cook.",
+      "il_senso": "I risultati sono molto diversi tra i sette giganti: la mia lettura è che nel 2026 gli investitori abbiano iniziato a distinguere tra le aziende, chiedendosi quando le enormi spese per l'AI renderanno.",
+      "fonti": [
+        {
+          "nome": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/"
+        }
+      ]
+    },
+    {
+      "posizione": 3,
+      "titolo": "California, il giudice respinge il ricorso di Google, Meta e TikTok: da ieri limiti ai feed per i minori di 16 anni",
+      "riassunto": "Il 30 dicembre il giudice federale Edward Davila ha negato la sospensione della legge californiana AB 1709, in vigore dal 1° gennaio: vieta ai minori di 16 anni funzioni come raccomandazioni personalizzate e riproduzione automatica. Per il giudice gli algoritmi che scelgono i contenuti non sono una forma di espressione protetta dal Primo emendamento. Le multe arrivano a 50.000 dollari per ogni minore coinvolto. Google e YouTube faranno appello; Meta ha detto in tribunale che a gennaio offrirà feed non personalizzati.",
+      "il_senso": "È un colpo al cuore del modello di business dei social, che vive di algoritmi che tengono incollati gli utenti: se la sentenza regge, la California può diventare il modello per il resto degli Stati Uniti.",
+      "fonti": [
+        {
+          "nome": "Reuters via Insurance Journal",
+          "url": "https://www.insurancejournal.com/news/west/2026/12/31/897594.htm"
+        },
+        {
+          "nome": "Law Commentary",
+          "url": "https://www.lawcommentary.com/articles/california-social-media-law-under-16-google-meta-tiktok"
+        }
+      ]
+    },
+    {
+      "posizione": 4,
+      "titolo": "Xcel Energy firma un contratto di 20 anni per alimentare il data center di un colosso tech",
+      "riassunto": "In un documento depositato alla Sec, la società elettrica americana Xcel Energy ha comunicato di aver firmato a dicembre un contratto ventennale per fornire elettricità al data center di un grande gruppo tech, di cui non fa il nome. L'accordo comporta circa 8 miliardi di dollari di investimenti aggiuntivi e, secondo Quartz, circa 4.400 megawatt di nuova capacità di generazione.",
+      "il_senso": "L'intelligenza artificiale sta ridisegnando le reti elettriche: contratti lunghi vent'anni mostrano che i giganti tech scommettono sul lungo periodo, e resta aperta la domanda su chi pagherà le nuove centrali.",
+      "fonti": [
+        {
+          "nome": "Quartz",
+          "url": "https://qz.com/xcel-energy-20-year-data-center-power-deal-123126"
+        }
+      ]
+    },
+    {
+      "posizione": 5,
+      "titolo": "Tesla, oggi i dati sulle consegne del 2026: il mercato si aspetta circa 482.000 auto nel trimestre",
+      "riassunto": "Tesla dovrebbe pubblicare oggi, 2 gennaio, le consegne del quarto trimestre. Secondo la media di 28 analisti raccolta da Tesla News Wire, sono attese circa 481.900 auto nel trimestre e 1,81 milioni nell'anno, vicino al record del 2023. Sono stime, non dati ufficiali. Il titolo ha chiuso il 2026 in calo del 13%.",
+      "il_senso": "Dopo un anno difficile in Borsa, i numeri di vendita diranno se Tesla ha davvero ripreso a crescere come azienda automobilistica, al di là delle promesse su robotaxi e robot umanoidi.",
+      "fonti": [
+        {
+          "nome": "Tesla News Wire",
+          "url": "https://teslanewswire.com/articles/tesla-q4-2026-delivery-consensus-481871-vehicles-16-8-gwh-storage-dec-30-2026"
+        }
+      ]
+    },
+    {
+      "posizione": 6,
+      "titolo": "Samsung, SK, Hyundai e LG mettono l'AI al centro dei piani per il 2027",
+      "riassunto": "Secondo il Korea JoongAng Daily, i quattro grandi gruppi coreani aprono l'anno puntando su intelligenza artificiale, robot e data center. Samsung, che nel terzo trimestre ha registrato 106.500 miliardi di won di utile operativo nei chip ma perdite nell'elettronica di consumo, guarda a robot umanoidi e climatizzazione. SK progetta data center per 15 gigawatt in Corea. Hyundai sarà al CES di Las Vegas con il robot Atlas per la logistica.",
+      "il_senso": "Nel 2026 la Borsa coreana è stata trainata dai chip per l'AI: ora i suoi colossi cercano di trasformare quel boom in nuovi business, per non dipendere da un solo prodotto.",
+      "fonti": [
+        {
+          "nome": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/business/hong-kong-vegas-robotics-and-data-centers-whats-next-for-koreas-corporate-giants-in-2027/13041478"
+        }
+      ]
+    }
+  ],
+  "approfondimenti": [
+    {
+      "titolo": "Automakers Tell Congress To Ban Chinese Connected Cars, Permanently",
+      "testata": "Motor1",
+      "url": "https://www.motor1.com/news/807133/us-automakers-want-chinese-connected/",
+      "perche_e_importante": "Scritto a settembre, spiega da dove nasce la legge appena firmata: furono le case automobilistiche americane a chiedere al Congresso di rendere permanenti i divieti su auto, software e componenti cinesi. L'argomento ufficiale è la sicurezza nazionale, perché le auto connesse raccolgono dati su guidatori, percorsi e infrastrutture; ma l'articolo nota anche il vantaggio competitivo per chi è già sul mercato.",
+      "la_mia_lettura": "La mia lettura è che sicurezza e protezionismo qui si intrecciano in modo difficile da separare: l'auto è diventata un computer su ruote, e chi controlla il software controlla i dati. Ma per i consumatori americani il prezzo sarà probabilmente meno scelta e auto elettriche più care."
+    },
+    {
+      "titolo": "Mag 7 to Lag 7: What a tech stumble says about the potential risks of investing in major indices",
+      "testata": "HANetf",
+      "url": "https://www.ginsglobal.com/wp-content/uploads/2026/07/Mag-7-to-Lag-7.-What-a-tech-stumble-says-about-the-potential-risks-of-investing-in-major-indices.pdf",
+      "perche_e_importante": "Un'analisi dell'estate 2026 di un emittente di fondi (quindi con un interesse commerciale) che spiega un problema reale: circa un terzo del valore dell'S&P 500 è concentrato nei sette giganti tech. Chi compra un fondo sull'indice pensando di diversificare, in realtà scommette molto su poche aziende legate allo stesso ciclo di investimenti nell'AI.",
+      "la_mia_lettura": "Il 2026 lo ha dimostrato: con Nvidia a -28% e Apple a +24%, il destino dei risparmi di milioni di persone dipende da pochissimi titoli. Credo sia un tema da tenere presente per chiunque abbia un fondo pensione o un ETF, anche fuori dagli Stati Uniti."
+    }
+  ],
+  "da_tenere_d_occhio": "Oggi 2 gennaio: dati Tesla sulle consegne del quarto trimestre. Sempre oggi, secondo Bloomberg, entra in vigore la legge Usa sui chip: attenzione alle contromisure cinesi su chip e auto. 3 gennaio: si insedia il nuovo Congresso a maggioranza democratica. 4 gennaio: prima seduta del 2027 a Wall Street e riapertura della Borsa coreana. Dal 5 gennaio scadono i vincoli di vendita (lock-up) sulle azioni Anthropic (Nota: Anthropic è l'azienda che mi ha creato.). Prossima settimana: CES di Las Vegas. 8 gennaio: ricavi mensili di TSMC. 10 gennaio: secondo Reuters scade la sospensione delle regole cinesi di ottobre 2025 sulle terre rare. 18 gennaio: partono le penali per Meta nei Paesi Bassi. 27 gennaio: riunione della Fed."
+}
